@@ -296,5 +296,6 @@ nav:
     - Gregtech:
         - Electricity: Guides/GregTech/Energy.md
         - Overclocking: Guides/GregTech/Overclock.md
+        - Parallelization: Guides/GregTech/Parallelization.md
     
 - FAQ: FAQ.md
