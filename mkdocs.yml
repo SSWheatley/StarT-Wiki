@@ -300,4 +300,6 @@ nav:
         - Parallelization: Guides/GregTech/Parallelization.md
         - Single Block Machines: Guides/GregTech/Single-Block-Machines.md
     
+- Tools: Tools.md
+
 - FAQ: FAQ.md
