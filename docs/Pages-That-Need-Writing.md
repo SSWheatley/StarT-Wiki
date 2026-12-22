@@ -17,7 +17,6 @@ These pages are empty or barely started. Want to help? Pick one and read [Contri
 
 ## Resources
 
-- [Drilling Rigs](Resources/Resource-Production-Machines-Lines/Drilling%20Rigs.md)
 - [Industrial Barrel](Resources/Resource-Production-Machines-Lines/Industrial-Barrel.md)
 - [Rock Filtration](Resources/Resource-Production-Machines-Lines/Rock-Filtration.md)
 - [Wood Distillation](Resources/Resource-Production-Machines-Lines/Wood-Distilation.md)
