@@ -297,5 +297,6 @@ nav:
         - Electricity: Guides/GregTech/Energy.md
         - Overclocking: Guides/GregTech/Overclock.md
         - Parallelization: Guides/GregTech/Parallelization.md
+        - Single Block Machines: Guides/GregTech/Single-Block-Machines.md
     
 - FAQ: FAQ.md
