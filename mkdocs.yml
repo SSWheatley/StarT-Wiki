@@ -133,6 +133,7 @@ nav:
         - Barrel: Resources/Resource-Production-Machines-Lines/Industrial-Barrel.md
 
 - Power Gen:
+    - Generators: Energy-Generation/Generators.md
     - Create Power: 'Energy-Generation/Carbon-Brushes-and-Magnets.md'
     - Dynamos: 'Energy-Generation/Dynamos.md'
 
