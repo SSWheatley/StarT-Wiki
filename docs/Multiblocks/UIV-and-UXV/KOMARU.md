@@ -1,0 +1,86 @@
+---
+title: K.O.M.A.R.U
+author: SSWheatley
+---
+
+# K.O.M.A.R.U
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+The K.O.M.A.R.U (Kaleidoscopically Omnipotent Mystically Ascendant Rift Umbilicus) is a huge gateway into the **rift**. By itself it makes nothing. Its **modules** do the work.
+
+| | |
+|---|---|
+| **Get at** | <UIV>**UIV**</UIV> |
+| **Runs** | Its modules |
+| **Size** | 63 wide, 63 tall, 63 deep |
+
+## Good to know
+
+- Has room for **20 basic** and **4 advanced** modules.
+- Basic: Magmatic Drilling, Voidic Refinement and Rimula Extraction Units.
+- Advanced: Riftic Infusion Assemblying and Riftic Enhancing Units.
+- The modules have no Energy Hatch. The frame feeds them, through one **Laser Target Hatch**.
+
+## Building it
+
+!!! abstract "Controller recipe (Riftic Infusion Assemblying Unit)"
+
+    | Item | Amount |
+    | --- | --- |
+    | Hyper Voidic Graviton Aborition Steel Frame | 3 |
+    | Multi-threaded Component Synthesis Forge | 1 |
+    | Byteforce Unified Incomparable Logistics Depot | 1 |
+    | Superior Particulate Isolation Nexus | 1 |
+    | Ascendant Engraving Matrix | 1 |
+    | Gravitational Compression Chamber | 1 |
+    | Komaru Gravitational Stabilisers | 8 |
+    | Komaru Rift Caller | 4 |
+    | Komaru Plating | 21 |
+    | Maxwell (Placeable Maxwell plush) | 1 |
+    | Poomba (Placeable Maxwell plush) | 1 |
+    | Mars (Placeable Maxwell plush) | 1 |
+    | Vasilisa (Placeable Maxwell plush) | 1 |
+    | Valenok (Placeable Maxwell plush) | 1 |
+    | Neutrindium Soldering Alloy | 2,304 mB |
+    | Hyper Voidic Graviton Aborition Steel | 2,160 mB |
+    | Primordial Shadowyrm | 1,152 mB |
+
+    **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
+
+    **Research:** scan a Komaru Plating in a Research Station with 444 CWU/t.
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Draconic-Assembly Grating | 5,751 positions |
+    | Primordial Shadowyrm Frame | 4,895 |
+    | Superdense Machine Casing | 3,620 |
+    | Draconicware Casing | 560 |
+    | Draco-Breath Resilient Fusion Glass | 1,896 |
+    | Reinforced Melodium Casing | 904 |
+    | Auxiliary Boosted Fusion Casing MK II | 1,349 |
+    | Abyssal Alloy Coil Block | 324 |
+    | <UIV>**UIV**</UIV> Rotor Holder | 24 |
+    | Draneko Casing | 1,512 |
+    | Superdense Assembly Control Casing | 984 |
+    | Advanced Fusion Coil | 2,338 |
+    | Abyssal Inductor Hull | 848 |
+    | Advanced Assembly Casing | 612 |
+    | Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 13 |
+    | Gravitationally Strained Stabilization Casing | 52 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| Laser Target Hatch | exactly 1 |
+| Input Bus | up to 1 |
+| Input Hatch | up to 1 |
+| Basic modules | up to 20 |
+| Advanced modules | up to 4 |
+| Redstone Variadic Interface | as many as you need |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.
