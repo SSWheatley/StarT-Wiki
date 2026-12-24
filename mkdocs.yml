@@ -126,6 +126,7 @@ nav:
         - Oxygen: 'Resources/Resource-Production/Oxygen.md'
     - Resource Producing Machines:
         - Sieving: Resources/Resource-Production-Machines-Lines/Sieving.md
+        - Rock Filtration: Resources/Resource-Production-Machines-Lines/Rock-Filtration.md
         - Geode Filtration: Resources/Resource-Production-Machines-Lines/GeodeFiltration.md
         - Void Extraction: Resources/Resource-Production-Machines-Lines/Void-Extraction.md
         - Air Distilation: Resources/Resource-Production-Machines-Lines/Air-Distilation.md
