@@ -17,8 +17,8 @@ The overview table (output, lubricant, boost fluid) is on the [Generators page](
 | Machine | Runs at | Built from | Burns |
 |---|---|---|---|
 | **Combustion Generator** | <LV>**LV**</LV>, <MV>**MV**</MV>, <HV>**HV**</HV> | Same tier hull | Combustion fuels |
-| **Large Combustion Engine** | <EV>**EV**</EV> | <EV>**EV**</EV> parts | Combustion fuels |
-| **Extreme Combustion Engine** | <IV>**IV**</IV> | <IV>**IV**</IV> parts | Combustion fuels |
+| **Large Combustion Engine** | <EV>**EV**</EV> | <EV>**EV**</EV> parts, <IV>**IV**</IV> circuit | Combustion fuels |
+| **Extreme Combustion Engine** | <IV>**IV**</IV> | <IV>**IV**</IV> parts, <LuV>**LuV**</LuV> circuit | Combustion fuels |
 | **Unreal Combustion Module** (UCM) | <LuV>**LuV**</LuV> | <LuV>**LuV**</LuV> parts | Combustion fuels |
 | **Supreme Combustion Module** (SCM) | <ZPM>**ZPM**</ZPM> | <ZPM>**ZPM**</ZPM> parts | Combustion fuels |
 | **Supreme Rocket Module** (SRM) | <UV>**UV**</UV> | <UV>**UV**</UV> hull, <ZPM>**ZPM**</ZPM> Rotor Holders | Rocket fuels |
