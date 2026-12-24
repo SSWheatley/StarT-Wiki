@@ -17,7 +17,6 @@ These pages are empty or barely started. Want to help? Pick one and read [Contri
 
 ## Resources
 
-- [Wood Distillation](Resources/Resource-Production-Machines-Lines/Wood-Distilation.md)
 
 ## GregTech and chemistry
 
