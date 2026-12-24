@@ -9,7 +9,6 @@ These pages are empty or barely started. Want to help? Pick one and read [Contri
 
 ## Power
 
-- [Combustion Engine](Energy-Generation/Combustion-Engine.md)
 - [Steam Turbine](Energy-Generation/Steam%20Turbine.md)
 - [Gas Turbine](Energy-Generation/Gas%20Turbine.md)
 - [Plasma Turbine](Energy-Generation/Plasma%20Turbine.md)

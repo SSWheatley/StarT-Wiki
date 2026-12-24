@@ -136,6 +136,7 @@ nav:
 
 - Power Gen:
     - Generators: Energy-Generation/Generators.md
+    - Combustion Engine: Energy-Generation/Combustion-Engine.md
     - Solar Panels: 'Energy-Generation/Solar Panels.md'
     - Create Power: 'Energy-Generation/Carbon-Brushes-and-Magnets.md'
     - Dynamos: 'Energy-Generation/Dynamos.md'
