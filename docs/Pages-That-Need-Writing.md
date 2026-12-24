@@ -19,7 +19,6 @@ These pages are empty or barely started. Want to help? Pick one and read [Contri
 
 ## GregTech and chemistry
 
-- [LV Multiblocks](Guides/GregTech/Multiblocks/LV/LV-Multis.md)
 - [Machine Covers](Guides/GregTech/Machine-Covers.md)
 - [Machine GUI](Guides/GregTech/Machine%20GUI.md)
 
