@@ -7,12 +7,6 @@ author: SSWheatley
 
 These pages are empty or barely started. Want to help? Pick one and read [Contributing to this Wiki](Contributing-to-This-Wiki.md).
 
-## Power
-
-
-## Resources
-
-
 ## GregTech and chemistry
 
 - [Machine Covers](Guides/GregTech/Machine-Covers.md)
