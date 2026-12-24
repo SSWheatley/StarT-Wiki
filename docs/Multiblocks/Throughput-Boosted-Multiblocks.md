@@ -22,18 +22,18 @@ The Energy Hatch can be any amperage, so a 16A hatch gives two more overclocks t
 
 | Machine | Get at | Runs | Upgrade to |
 |---|---|---|---|
-| [Industrial Extraction Chamber (IEC)](#industrial-extraction-chamber-iec) | <HV>HV</HV> | Extractor | Large Extraction Machine |
-| [Ore Processing Factory (OPF)](#ore-processing-factory-opf) | <HV>HV</HV> | Ore Processing | Ore Processing Plant |
-| [Large Cutter (LCt)](#large-cutter-lct) | <EV>EV</EV> | Cutter | Large Cutting Saw |
-| [Distillery Column (DC)](#distillery-column-dc) | <IV>IV</IV> | Distillery | Large Fractionating Distillery |
-| [Industrial Brewing Station (IBS)](#industrial-brewing-station-ibs) | <IV>IV</IV> | Brewery | Large Brewing Vat |
-| [Hardened Industrial Furnace (HIF)](#hardened-industrial-furnace-hif) | <IV>IV</IV> | Electric Blast Furnace | Rotary Hearth Furnace |
-| [Arctic Chilling Unit (ACU)](#arctic-chilling-unit-acu) | <LuV>LuV</LuV> | Vacuum Freezer | Bulk Blast Chiller |
-| [Thermal Decomposition Array (TDA)](#thermal-decomposition-array-tda) | <LuV>LuV</LuV> | Pyrolyse Oven | - |
-| [Fractional Disruption Furnace (SDF)](#fractional-disruption-furnace-sdf) | <LuV>LuV</LuV> | Cracker | - |
-| [Compression Gas Siphon (CGS)](#compression-gas-siphon-cgs) | <LuV>LuV</LuV> | Gas Collector, Void Gas Collector | Exotic Gas Siphon |
-| [Industrial Accumulation Vessel (IAV)](#industrial-accumulation-vessel-iav) | <LuV>LuV</LuV> | Industrial Barrel (aqueous and magmatic) | Ultra Barrel |
-| [Chambered Alloy Transmuter (CAT)](#chambered-alloy-transmuter-cat) | <ZPM>ZPM</ZPM> | Alloy Blast Smelter | Hellfire Alloy Materializer |
+| [Industrial Extraction Chamber (IEC)](Throughput-Boosted/Industrial-Extraction-Chamber.md) | <HV>HV</HV> | Extractor | Large Extraction Machine |
+| [Ore Processing Factory (OPF)](Throughput-Boosted/Ore-Processing-Factory.md) | <HV>HV</HV> | Ore Processing | Ore Processing Plant |
+| [Large Cutter (LCt)](Throughput-Boosted/Large-Cutter.md) | <EV>EV</EV> | Cutter | Large Cutting Saw |
+| [Distillery Column (DC)](Throughput-Boosted/Distillery-Column.md) | <IV>IV</IV> | Distillery | Large Fractionating Distillery |
+| [Industrial Brewing Station (IBS)](Throughput-Boosted/Industrial-Brewing-Station.md) | <IV>IV</IV> | Brewery | Large Brewing Vat |
+| [Hardened Industrial Furnace (HIF)](Throughput-Boosted/Hardened-Industrial-Furnace.md) | <IV>IV</IV> | Electric Blast Furnace | Rotary Hearth Furnace |
+| [Arctic Chilling Unit (ACU)](Throughput-Boosted/Arctic-Chilling-Unit.md) | <LuV>LuV</LuV> | Vacuum Freezer | Bulk Blast Chiller |
+| [Thermal Decomposition Array (TDA)](Throughput-Boosted/Thermal-Decomposition-Array.md) | <LuV>LuV</LuV> | Pyrolyse Oven | - |
+| [Fractional Disruption Furnace (SDF)](Throughput-Boosted/Fractional-Disruption-Furnace.md) | <LuV>LuV</LuV> | Cracker | - |
+| [Compression Gas Siphon (CGS)](Throughput-Boosted/Compression-Gas-Siphon.md) | <LuV>LuV</LuV> | Gas Collector, Void Gas Collector | Exotic Gas Siphon |
+| [Industrial Accumulation Vessel (IAV)](Throughput-Boosted/Industrial-Accumulation-Vessel.md) | <LuV>LuV</LuV> | Industrial Barrel (aqueous and magmatic) | Ultra Barrel |
+| [Chambered Alloy Transmuter (CAT)](Throughput-Boosted/Chambered-Alloy-Transmuter.md) | <ZPM>ZPM</ZPM> | Alloy Blast Smelter | Hellfire Alloy Materializer |
 
 !!! note "Reading the material lists"
     Casing counts are the total number of casing positions. Every hatch or bus you place takes one of those positions, so you need fewer casings than listed. Each machine also needs a Maintenance Hatch and one Energy Hatch.
