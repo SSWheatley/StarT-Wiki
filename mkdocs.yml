@@ -116,6 +116,16 @@ nav:
   - Contributing to this Wiki: 'Contributing-to-This-Wiki.md'
   - Pages That Need Writing: Pages-That-Need-Writing.md
 
+- Progression:
+    - Progression/index.md
+    - Getting Started: Progression/Getting-Started.md
+    - LV and MV: Progression/LV-and-MV.md
+    - HV to IV: Progression/HV-to-IV.md
+    - LuV and ZPM: Progression/LuV-and-ZPM.md
+    - UV and UHV: Progression/UV-and-UHV.md
+    - UEV and UIV: Progression/UEV-and-UIV.md
+    - UXV: Progression/UXV.md
+
 - Resource Gen:
     - 'Resources/index.md'
     - Resource Production:
@@ -143,6 +153,7 @@ nav:
     - Solar Panels: 'Energy-Generation/Solar Panels.md'
     - Create Power: 'Energy-Generation/Carbon-Brushes-and-Magnets.md'
     - Dynamos: 'Energy-Generation/Dynamos.md'
+    - Nuclear Fission: Energy-Generation/Nuclear-Fission.md
 
 - Chemical Lines:
     - Chemical-Lines/index.md
@@ -180,6 +191,10 @@ nav:
         - Phthalic Acid: Chemical-Lines/Acids/Phthalic-Acid.md
         - Perchloric Acid: Chemical-Lines/Acids/Perchloric-Acid.md
         - Carbonic Acid: Chemical-Lines/Acids/Carbonic-Acid.md
+
+    - Metals:
+        - Platinum Line: Chemical-Lines/Metals/Platinum-Line.md
+        - Naquadah Line: Chemical-Lines/Metals/Naquadah-Line.md
 
 - Multiblocks:
     - Machine List: Multiblocks/Machine-List.md
@@ -314,7 +329,17 @@ nav:
         - Overclocking: Guides/GregTech/Overclock.md
         - Parallelization: Guides/GregTech/Parallelization.md
         - Single Block Machines: Guides/GregTech/Single-Block-Machines.md
+        - Multiblock Basics: Guides/GregTech/Multiblock-Basics.md
+        - Circuits: Guides/GregTech/Circuits.md
+        - Heating Coils: Guides/GregTech/Heating-Coils.md
+        - Fusion: Guides/GregTech/Fusion.md
+
+    - Stargates and Dimensions: Guides/Stargates-and-Dimensions.md
+    - gCrops: Guides/gCrops.md
+    - Bacteria: Guides/Bacteria.md
     
 - Tools: Tools.md
+
+- Acronyms: Acronyms.md
 
 - FAQ: FAQ.md
