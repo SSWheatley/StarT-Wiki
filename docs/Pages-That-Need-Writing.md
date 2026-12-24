@@ -23,7 +23,6 @@ These pages are empty or barely started. Want to help? Pick one and read [Contri
 - [LV Multiblocks](Guides/GregTech/Multiblocks/LV/LV-Multis.md)
 - [Machine Covers](Guides/GregTech/Machine-Covers.md)
 - [Machine GUI](Guides/GregTech/Machine%20GUI.md)
-- [PEDOT:PSS](Chemical-Lines/Plastics/PEDOT-PSS.md)
 
 ## AE2
 
