@@ -9,7 +9,6 @@ These pages are empty or barely started. Want to help? Pick one and read [Contri
 
 ## Power
 
-- [Plasma Turbine](Energy-Generation/Plasma%20Turbine.md)
 
 ## Resources
 
