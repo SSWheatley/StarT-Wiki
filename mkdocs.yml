@@ -318,6 +318,7 @@ nav:
         - Filters: Guides/LaserIO/Filters.md
 
     - AE2: Guides/Applied-Energistics-2/AE2-Introduction.md 
+    - Assembler Matrix: Guides/Applied-Energistics-2/Assembler-Matrix.md
 
     - Transportation:
         - Energy: Guides/Transportation-Methods/Energy.md
