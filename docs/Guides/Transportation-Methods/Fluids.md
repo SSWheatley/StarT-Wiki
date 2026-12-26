@@ -34,7 +34,7 @@ Besides just being a crafting material, GregTech's **Electric Pumps** (as well a
 1. 1.28 buckets / second.
 
 !!! info ""
-    For more details, visit the [GregTech Machine Covers](/StarT-Wiki/Guides/GregTech/Machine-Cover/) page.
+    For more details, visit the [GregTech Machine Covers](../GregTech/Machine-Covers.md) page.
 
 ### Applied Energistics 2
 

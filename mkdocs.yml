@@ -114,6 +114,17 @@ nav:
   - Patch Notes: Patch-Notes.md
   - Challenges: Challenges.md
   - Contributing to this Wiki: 'Contributing-to-This-Wiki.md'
+  - Pages That Need Writing: Pages-That-Need-Writing.md
+
+- Progression:
+    - Progression/index.md
+    - Getting Started: Progression/Getting-Started.md
+    - LV and MV: Progression/LV-and-MV.md
+    - HV to IV: Progression/HV-to-IV.md
+    - LuV and ZPM: Progression/LuV-and-ZPM.md
+    - UV and UHV: Progression/UV-and-UHV.md
+    - UEV and UIV: Progression/UEV-and-UIV.md
+    - UXV: Progression/UXV.md
 
 - Resource Gen:
     - 'Resources/index.md'
@@ -125,6 +136,7 @@ nav:
         - Oxygen: 'Resources/Resource-Production/Oxygen.md'
     - Resource Producing Machines:
         - Sieving: Resources/Resource-Production-Machines-Lines/Sieving.md
+        - Rock Filtration: Resources/Resource-Production-Machines-Lines/Rock-Filtration.md
         - Geode Filtration: Resources/Resource-Production-Machines-Lines/GeodeFiltration.md
         - Void Extraction: Resources/Resource-Production-Machines-Lines/Void-Extraction.md
         - Air Distilation: Resources/Resource-Production-Machines-Lines/Air-Distilation.md
@@ -133,8 +145,15 @@ nav:
         - Barrel: Resources/Resource-Production-Machines-Lines/Industrial-Barrel.md
 
 - Power Gen:
+    - Generators: Energy-Generation/Generators.md
+    - Combustion Engine: Energy-Generation/Combustion-Engine.md
+    - Gas Turbine: 'Energy-Generation/Gas Turbine.md'
+    - Steam Turbine: 'Energy-Generation/Steam Turbine.md'
+    - Plasma Turbine: 'Energy-Generation/Plasma Turbine.md'
+    - Solar Panels: 'Energy-Generation/Solar Panels.md'
     - Create Power: 'Energy-Generation/Carbon-Brushes-and-Magnets.md'
     - Dynamos: 'Energy-Generation/Dynamos.md'
+    - Nuclear Fission: Energy-Generation/Nuclear-Fission.md
 
 - Chemical Lines:
     - Chemical-Lines/index.md
@@ -173,8 +192,23 @@ nav:
         - Perchloric Acid: Chemical-Lines/Acids/Perchloric-Acid.md
         - Carbonic Acid: Chemical-Lines/Acids/Carbonic-Acid.md
 
+    - Metals:
+        - Platinum Line: Chemical-Lines/Metals/Platinum-Line.md
+        - Naquadah Line: Chemical-Lines/Metals/Naquadah-Line.md
+
 - Multiblocks:
+    - Machine List: Multiblocks/Machine-List.md
+    - Primitive and Steam Multiblocks: Multiblocks/Primitive-and-Steam/index.md
+    - LV to EV Multiblocks: Multiblocks/LV-to-EV/index.md
     - LV Multiblocks: Guides/GregTech/Multiblocks/LV/LV-Multis.md
+    - HV Perfect Overclock Multiblocks: Multiblocks/Perfect-Overclock-Multiblocks.md
+    - Throughput Boosted Multiblocks: Multiblocks/Throughput-Boosted-Multiblocks.md
+    - IV Large Parallel Multiblocks: Multiblocks/IV-Large-Parallel/index.md
+    - IV and LuV Multiblocks: Multiblocks/IV-and-LuV/index.md
+    - ZPM and UV Multiblocks: Multiblocks/ZPM-and-UV/index.md
+    - UHV and UEV Multiblocks: Multiblocks/UHV-and-UEV/index.md
+    - UIV and UXV Multiblocks: Multiblocks/UIV-and-UXV/index.md
+    - UIV Threaded Multiblocks: Multiblocks/UIV-Threaded/index.md
     - Contest Submissions:
         - Multiblocks/Contest/index.md
         - "ULV":
@@ -284,6 +318,7 @@ nav:
         - Filters: Guides/LaserIO/Filters.md
 
     - AE2: Guides/Applied-Energistics-2/AE2-Introduction.md 
+    - Assembler Matrix: Guides/Applied-Energistics-2/Assembler-Matrix.md
 
     - Transportation:
         - Energy: Guides/Transportation-Methods/Energy.md
@@ -293,5 +328,19 @@ nav:
     - Gregtech:
         - Electricity: Guides/GregTech/Energy.md
         - Overclocking: Guides/GregTech/Overclock.md
+        - Parallelization: Guides/GregTech/Parallelization.md
+        - Single Block Machines: Guides/GregTech/Single-Block-Machines.md
+        - Multiblock Basics: Guides/GregTech/Multiblock-Basics.md
+        - Circuits: Guides/GregTech/Circuits.md
+        - Heating Coils: Guides/GregTech/Heating-Coils.md
+        - Fusion: Guides/GregTech/Fusion.md
+
+    - Stargates and Dimensions: Guides/Stargates-and-Dimensions.md
+    - gCrops: Guides/gCrops.md
+    - Bacteria: Guides/Bacteria.md
     
+- Tools: Tools.md
+
+- Acronyms: Acronyms.md
+
 - FAQ: FAQ.md

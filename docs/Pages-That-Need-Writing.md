@@ -1,0 +1,29 @@
+---
+title: Pages That Need Writing
+author: SSWheatley
+---
+
+# Pages That Need Writing
+
+These pages are empty or barely started. Want to help? Pick one and read [Contributing to this Wiki](Contributing-to-This-Wiki.md).
+
+## GregTech and chemistry
+
+- [Machine Covers](Guides/GregTech/Machine-Covers.md)
+- [Machine GUI](Guides/GregTech/Machine%20GUI.md)
+
+## AE2
+
+- [Introduction](Guides/Applied-Energistics-2/AE2-Introduction.md)
+- [Autocrafting](Guides/Applied-Energistics-2/Autocrafting.md)
+- [Channels](Guides/Applied-Energistics-2/Channels.md)
+- [Storage](Guides/Applied-Energistics-2/Storage.md)
+
+## Other guides
+
+- [Create Rotation](Guides/Create/Rotation.md)
+- [EMI Recipe Tree](Guides/EMI-&-JEI/EMI%20Recipe%20Tree.md)
+- [Looking Up Recipes](Guides/EMI-&-JEI/Looking%20Up%20Recipes.md)
+- [Modular Routers](Guides/Modular-Routers/Modular%20Routers.md)
+- [Thermal Machines](Guides/Thermal-Series/Useful%20Machines.md)
+- [Quality of Life](Guides/QoL.md)
