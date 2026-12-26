@@ -1,0 +1,69 @@
+---
+title: Abyssal Akreyriadix Stabiliser
+author: SSWheatley
+---
+
+# Abyssal Akreyriadix Stabiliser (AAS)
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+The Abyssal Akreyriadix Stabiliser refines **Akreyriadic** materials, and also runs the older Akreyrium recipes.
+
+| | |
+|---|---|
+| **Get at** | <UIV>**UIV**</UIV> |
+| **Runs** | Abyssal Akreyriadix Stabilisation, Folding Akreyrium Stabilisation |
+| **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc) |
+| **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
+| **Size** | 27 wide, 9 tall, 11 deep |
+| **Upgrade from** | [Folding Akreyrium Stabiliser](../ZPM-and-UV/Folding-Akreyrium-Stabiliser.md) |
+
+## Building it
+
+!!! abstract "Controller recipe (Assembly Line)"
+
+    | Item | Amount |
+    | --- | --- |
+    | <UIV>**UIV**</UIV> Machine Hull | 1 |
+    | <UIV>**UIV**</UIV> Circuit | 12 |
+    | UEPIC Chip | 192 |
+    | Small Primordial Shadowyrm Gear | 8 |
+    | Normal Nyanium Fluid Pipe | 32 |
+    | Nether Star Lens | 16 |
+    | Echo Shard Lens | 16 |
+    | <UIV>**UIV**</UIV> Field Generator | 4 |
+    | <UIV>**UIV**</UIV> Fluid Regulator | 4 |
+    | <UIV>**UIV**</UIV> Sensor | 4 |
+    | Primordial Shadowyrm Rotor | 2 |
+    | Abyssal Alloy | 9,216 mB |
+    | Dragon Breath | 75,000 mB |
+
+    **Time:** 80 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
+
+    **Research:** scan a Folding Akreyrium Stabiliser in a Research Station at 15,728,640 EU/t with 216 CWU/t.
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Meowgnificent Nyanium Machine Casing | 157 |
+    | Draconyallium Frame | 45 |
+    | Draco-Breath Resilient Fusion Glass | 56 positions |
+    | Draconicware Casing | 56 |
+    | Draconic-Assembly Grating | 40 |
+    | Unbendable Dragonsteel Casing | 37 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| Energy Hatch | 1 or 2 |
+| Input Bus | 2 positions, shared with Input Hatch |
+| Output Bus | up to 2 |
+| Input Hatch | 2 positions, shared with Input Bus |
+| Output Hatch | up to 2 |
+| Maintenance Hatch | exactly 1 |
+| Parallel Hatch | up to 1 |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.

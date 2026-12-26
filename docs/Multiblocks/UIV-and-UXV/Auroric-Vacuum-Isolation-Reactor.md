@@ -1,0 +1,85 @@
+---
+title: Auroric Vacuum Isolation Reactor
+author: SSWheatley
+---
+
+# Auroric Vacuum Isolation Reactor (AVIR)
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+The Auroric Vacuum Isolation Reactor is the **vacuum chemistry** machine with Parallel Hatches.
+
+| | |
+|---|---|
+| **Get at** | <UIV>**UIV**</UIV> |
+| **Runs** | Vacuum Chemical Reaction Chamber |
+| **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc) |
+| **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
+| **Size** | 33 wide, 15 tall, 7 deep |
+| **Upgrade from** | [Dual-Chambered Vacuum Complex](../UHV-and-UEV/Dual-Chambered-Vacuum-Complex.md) |
+
+## Good to know
+
+- **Vacuum matters.** Recipes need no vacuum (0 to 80%), partial (80 to 100%) or full (100%).
+- The vacuum drops by half when a recipe finishes, then climbs again.
+- Your **Vacuum Pump** sets how fast it climbs, and how high it can go. Use the same tier for every pump.
+
+| Vacuum Pump | Most vacuum | Speed |
+| --- | --- | --- |
+| <ZPM>**ZPM**</ZPM> | 80% | 5 |
+| <UV>**UV**</UV> | 85% | 10 |
+| <UHV>**UHV**</UHV> | 90% | 15 |
+| <UEV>**UEV**</UEV> | 95% | 20 |
+| <UIV>**UIV**</UIV> | 100% | 25 |
+
+## Building it
+
+!!! abstract "Controller recipe (Assembly Line)"
+
+    | Item | Amount |
+    | --- | --- |
+    | Primordial Shadowyrm Frame | 8 |
+    | Dual-Chambered Vacuum Complex | 4 |
+    | <UIV>**UIV**</UIV> Circuit | 4 |
+    | <UIV>**UIV**</UIV> Electric Pump | 16 |
+    | <UIV>**UIV**</UIV> Fluid Regulator | 4 |
+    | Quadruple Nyanium Fluid Pipe | 16 |
+    | Huge Nyanium Fluid Pipe | 4 |
+    | Naquadated Soldering Alloy | 9,216 mB |
+    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 4,320 mB |
+    | Perfluoroelastomer Rubber | 3,168 mB |
+
+    **Time:** 400 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
+
+    **Research:** scan a Dual-Chambered Vacuum Complex in a Research Station at 3,932,160 EU/t with 200 CWU/t.
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Primordial Shadowyrm Frame | 156 |
+    | Aberration Casing | 847 |
+    | Absolute Annihilation Casing | 500 positions |
+    | Draco-Breath Resilient Fusion Glass | 66 |
+    | Nyanium Heat Escape Casing | 3 |
+    | Meowgnificent Nyanium Machine Casing | 56 |
+    | Vacuum Pumps (all the same tier) | 8 |
+    | Rhenotax Coil | 16 |
+    | Nyanium Pipe Casing | 50 |
+    | Nyinsane Engine Intake Casing | 5 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| Energy Hatch | 1 or 2 |
+| Input Bus | up to 2 |
+| Output Bus | up to 2 |
+| Input Hatch | up to 8 |
+| Output Hatch | up to 2 |
+| Maintenance Hatch | exactly 1 |
+| Parallel Hatch | up to 1 |
+| Redstone Variadic Interface | up to 4 |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.

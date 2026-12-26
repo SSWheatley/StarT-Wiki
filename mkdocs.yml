@@ -114,6 +114,7 @@ nav:
   - Patch Notes: Patch-Notes.md
   - Challenges: Challenges.md
   - Contributing to this Wiki: 'Contributing-to-This-Wiki.md'
+  - Pages That Need Writing: Pages-That-Need-Writing.md
 
 - Resource Gen:
     - 'Resources/index.md'
@@ -125,6 +126,7 @@ nav:
         - Oxygen: 'Resources/Resource-Production/Oxygen.md'
     - Resource Producing Machines:
         - Sieving: Resources/Resource-Production-Machines-Lines/Sieving.md
+        - Rock Filtration: Resources/Resource-Production-Machines-Lines/Rock-Filtration.md
         - Geode Filtration: Resources/Resource-Production-Machines-Lines/GeodeFiltration.md
         - Void Extraction: Resources/Resource-Production-Machines-Lines/Void-Extraction.md
         - Air Distilation: Resources/Resource-Production-Machines-Lines/Air-Distilation.md
@@ -133,6 +135,12 @@ nav:
         - Barrel: Resources/Resource-Production-Machines-Lines/Industrial-Barrel.md
 
 - Power Gen:
+    - Generators: Energy-Generation/Generators.md
+    - Combustion Engine: Energy-Generation/Combustion-Engine.md
+    - Gas Turbine: 'Energy-Generation/Gas Turbine.md'
+    - Steam Turbine: 'Energy-Generation/Steam Turbine.md'
+    - Plasma Turbine: 'Energy-Generation/Plasma Turbine.md'
+    - Solar Panels: 'Energy-Generation/Solar Panels.md'
     - Create Power: 'Energy-Generation/Carbon-Brushes-and-Magnets.md'
     - Dynamos: 'Energy-Generation/Dynamos.md'
 
@@ -174,7 +182,18 @@ nav:
         - Carbonic Acid: Chemical-Lines/Acids/Carbonic-Acid.md
 
 - Multiblocks:
+    - Machine List: Multiblocks/Machine-List.md
+    - Primitive and Steam Multiblocks: Multiblocks/Primitive-and-Steam/index.md
+    - LV to EV Multiblocks: Multiblocks/LV-to-EV/index.md
     - LV Multiblocks: Guides/GregTech/Multiblocks/LV/LV-Multis.md
+    - HV Perfect Overclock Multiblocks: Multiblocks/Perfect-Overclock-Multiblocks.md
+    - Throughput Boosted Multiblocks: Multiblocks/Throughput-Boosted-Multiblocks.md
+    - IV Large Parallel Multiblocks: Multiblocks/IV-Large-Parallel/index.md
+    - IV and LuV Multiblocks: Multiblocks/IV-and-LuV/index.md
+    - ZPM and UV Multiblocks: Multiblocks/ZPM-and-UV/index.md
+    - UHV and UEV Multiblocks: Multiblocks/UHV-and-UEV/index.md
+    - UIV and UXV Multiblocks: Multiblocks/UIV-and-UXV/index.md
+    - UIV Threaded Multiblocks: Multiblocks/UIV-Threaded/index.md
     - Contest Submissions:
         - Multiblocks/Contest/index.md
         - "ULV":
@@ -293,5 +312,9 @@ nav:
     - Gregtech:
         - Electricity: Guides/GregTech/Energy.md
         - Overclocking: Guides/GregTech/Overclock.md
+        - Parallelization: Guides/GregTech/Parallelization.md
+        - Single Block Machines: Guides/GregTech/Single-Block-Machines.md
     
+- Tools: Tools.md
+
 - FAQ: FAQ.md
