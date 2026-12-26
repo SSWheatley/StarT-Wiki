@@ -293,5 +293,6 @@ nav:
     - Gregtech:
         - Electricity: Guides/GregTech/Energy.md
         - Overclocking: Guides/GregTech/Overclock.md
+        - Circuits for Haph Lines: Guides/GregTech/Haph-Line-Circuits.md
     
 - FAQ: FAQ.md
