@@ -114,6 +114,7 @@ nav:
   - Patch Notes: Patch-Notes.md
   - Challenges: Challenges.md
   - Contributing to this Wiki: 'Contributing-to-This-Wiki.md'
+  - Pages That Need Writing: Pages-That-Need-Writing.md
 
 - Resource Gen:
     - 'Resources/index.md'
@@ -133,6 +134,7 @@ nav:
         - Barrel: Resources/Resource-Production-Machines-Lines/Industrial-Barrel.md
 
 - Power Gen:
+    - Generators: Energy-Generation/Generators.md
     - Create Power: 'Energy-Generation/Carbon-Brushes-and-Magnets.md'
     - Dynamos: 'Energy-Generation/Dynamos.md'
 
@@ -174,6 +176,9 @@ nav:
         - Carbonic Acid: Chemical-Lines/Acids/Carbonic-Acid.md
 
 - Multiblocks:
+    - Machine List: Multiblocks/Machine-List.md
+    - Perfect Overclock Multiblocks: Multiblocks/Perfect-Overclock-Multiblocks.md
+    - Throughput Boosted Multiblocks: Multiblocks/Throughput-Boosted-Multiblocks.md
     - LV Multiblocks: Guides/GregTech/Multiblocks/LV/LV-Multis.md
     - Contest Submissions:
         - Multiblocks/Contest/index.md
@@ -293,5 +298,9 @@ nav:
     - Gregtech:
         - Electricity: Guides/GregTech/Energy.md
         - Overclocking: Guides/GregTech/Overclock.md
+        - Parallelization: Guides/GregTech/Parallelization.md
+        - Single Block Machines: Guides/GregTech/Single-Block-Machines.md
     
+- Tools: Tools.md
+
 - FAQ: FAQ.md
