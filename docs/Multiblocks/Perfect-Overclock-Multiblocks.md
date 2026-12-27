@@ -27,23 +27,23 @@ A full cube has 25 casing positions besides the controller, and every hatch or b
 
 | Machine | Casing | Parallel Hatch version |
 |---|---|---|
-| Large Bender [LBd] | Birmabright Casing | Large Material Press |
-| Large Centrifuge [LCn] | Tumbaga Casing | Large Centrifugal Unit |
-| Large Electrolyzer [LE] | Duralumin Casing | Large Electrolysis Chamber |
-| Large Extruder [LE] | Beryllium-Aluminium Casing | Large Extrusion Machine |
-| Large Forming Press [LFP] | Elgiloy Casing | Large Material Press |
-| Large Lathe [LL] | Beryllium Bronze Casing | Large Cutting Saw |
-| Large Macerator [LMc] | Blue Steel Casing | Large Maceration Tower |
-| Large Mixer [LMx] | Kovar Casing | Large Mixing Vessel |
-| Large Ore Washer [LOW] | Hydronalium Casing | Large Chemical Bath |
-| Large Sifter [LSr] | Zamak Casing | Large Sifting Funnel |
-| Large Thermal Centrifuge [LTC] | Silicon Bronze Casing | Large Centrifugal Unit |
-| Large Wiremill [LWM] | Sterling Silver Casing | Large Wire Factory |
-| Large Autoclave [LA] | Silicone Rubber Casing | Large Crystallization Chamber |
-| Large Pulverizer [LPv] | Galvanized Steel Casing | Large Maceration Tower |
-| Large Arc Furnace [LAFn] | Black Steel Casing | Large Arc Smelter |
-| Large Electromagnetic Separator [LEMS] | Manganin Casing | Large Electromagnet |
-| Large Rock Crusher [LRC] | Red Steel Casing | - |
+| [Large Bender](HV-Perfect-Overclock/Large-Bender.md) [LBd] | Birmabright Casing | Large Material Press |
+| [Large Centrifuge](HV-Perfect-Overclock/Large-Centrifuge.md) [LCn] | Tumbaga Casing | Large Centrifugal Unit |
+| [Large Electrolyzer](HV-Perfect-Overclock/Large-Electrolyzer.md) [LE] | Duralumin Casing | Large Electrolysis Chamber |
+| [Large Extruder](HV-Perfect-Overclock/Large-Extruder.md) [LE] | Beryllium-Aluminium Casing | Large Extrusion Machine |
+| [Large Forming Press](HV-Perfect-Overclock/Large-Forming-Press.md) [LFP] | Elgiloy Casing | Large Material Press |
+| [Large Lathe](HV-Perfect-Overclock/Large-Lathe.md) [LL] | Beryllium Bronze Casing | Large Cutting Saw |
+| [Large Macerator](HV-Perfect-Overclock/Large-Macerator.md) [LMc] | Blue Steel Casing | Large Maceration Tower |
+| [Large Mixer](HV-Perfect-Overclock/Large-Mixer.md) [LMx] | Kovar Casing | Large Mixing Vessel |
+| [Large Ore Washer](HV-Perfect-Overclock/Large-Ore-Washer.md) [LOW] | Hydronalium Casing | Large Chemical Bath |
+| [Large Sifter](HV-Perfect-Overclock/Large-Sifter.md) [LSr] | Zamak Casing | Large Sifting Funnel |
+| [Large Thermal Centrifuge](HV-Perfect-Overclock/Large-Thermal-Centrifuge.md) [LTC] | Silicon Bronze Casing | Large Centrifugal Unit |
+| [Large Wiremill](HV-Perfect-Overclock/Large-Wiremill.md) [LWM] | Sterling Silver Casing | Large Wire Factory |
+| [Large Autoclave](HV-Perfect-Overclock/Large-Autoclave.md) [LA] | Silicone Rubber Casing | Large Crystallization Chamber |
+| [Large Pulverizer](HV-Perfect-Overclock/Large-Pulverizer.md) [LPv] | Galvanized Steel Casing | Large Maceration Tower |
+| [Large Arc Furnace](HV-Perfect-Overclock/Large-Arc-Furnace.md) [LAFn] | Black Steel Casing | Large Arc Smelter |
+| [Large Electromagnetic Separator](HV-Perfect-Overclock/Large-Electromagnetic-Separator.md) [LEMS] | Manganin Casing | Large Electromagnet |
+| [Large Rock Crusher](HV-Perfect-Overclock/Large-Rock-Crusher.md) [LRC] | Red Steel Casing | - |
 
 !!! note
     The Electrolyzer and Extruder cubes share the abbreviation LE in game.

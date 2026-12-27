@@ -183,9 +183,17 @@ nav:
 
 - Multiblocks:
     - Machine List: Multiblocks/Machine-List.md
-    - Perfect Overclock Multiblocks: Multiblocks/Perfect-Overclock-Multiblocks.md
-    - Throughput Boosted Multiblocks: Multiblocks/Throughput-Boosted-Multiblocks.md
+    - Primitive and Steam Multiblocks: Multiblocks/Primitive-and-Steam/index.md
+    - LV to EV Multiblocks: Multiblocks/LV-to-EV/index.md
     - LV Multiblocks: Guides/GregTech/Multiblocks/LV/LV-Multis.md
+    - HV Perfect Overclock Multiblocks: Multiblocks/Perfect-Overclock-Multiblocks.md
+    - Throughput Boosted Multiblocks: Multiblocks/Throughput-Boosted-Multiblocks.md
+    - IV Large Parallel Multiblocks: Multiblocks/IV-Large-Parallel/index.md
+    - IV and LuV Multiblocks: Multiblocks/IV-and-LuV/index.md
+    - ZPM and UV Multiblocks: Multiblocks/ZPM-and-UV/index.md
+    - UHV and UEV Multiblocks: Multiblocks/UHV-and-UEV/index.md
+    - UIV and UXV Multiblocks: Multiblocks/UIV-and-UXV/index.md
+    - UIV Threaded Multiblocks: Multiblocks/UIV-Threaded/index.md
     - Contest Submissions:
         - Multiblocks/Contest/index.md
         - "ULV":

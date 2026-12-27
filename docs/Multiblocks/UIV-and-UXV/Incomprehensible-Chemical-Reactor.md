@@ -1,0 +1,69 @@
+---
+title: Incomprehensible Chemical Reactor
+author: SSWheatley
+---
+
+# Incomprehensible Chemical Reactor (ICR)
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+The Incomprehensible Chemical Reactor runs **Large Chemical Reactor** recipes with Boosting, Bulking and Parallel Hatches together.
+
+| | |
+|---|---|
+| **Get at** | <UIV>**UIV**</UIV> |
+| **Runs** | Large Chemical Reactor |
+| **Overclock** | Chemical, better with better coils |
+| **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
+| **Size** | 14 wide, 7 tall, 7 deep |
+
+## Good to know
+
+- **Coils set the speed.** Cupronickel runs at 75%, and each better coil adds 25% speed and takes 5% off the energy.
+- **Boosting:** with enough items for 4 recipes, it runs all 4 in 1.6x the time, for 0.95x the EU/t.
+- **Bulking:** pick 4, 8, 16, 32 or 64 recipes at once in the controller. Each batch takes a little less time than running them one by one.
+
+## Building it
+
+!!! abstract "Controller recipe (Assembly Line)"
+
+    | Item | Amount |
+    | --- | --- |
+    | <UIV>**UIV**</UIV> Machine Hull | 1 |
+    | <UIV>**UIV**</UIV> Electric Motor | 4 |
+    | Abyssal Alloy Rotor | 1 |
+    | Large Nyanium Fluid Pipe | 2 |
+    | <UIV>**UIV**</UIV> Circuit | 4 |
+    | Naquadated Soldering Alloy | 1,872 mB |
+    | Dragon Breath | 750 mB |
+
+    **Time:** 60 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
+
+    **Research:** scan an Extreme Chemical Reactor in a Research Station at 15,728,640 EU/t with 192 CWU/t.
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Cattomolymer Casing | 198 positions |
+    | Nyanium Heat Escape Casing | 36 |
+    | Nyanium Frame | 24 |
+    | Nyinsane Engine Intake Casing | 27 |
+    | Nyanium Firebox Casing | 8 |
+    | Nyanium Pipe Casing | 66 |
+    | Heating Coils (any type, all the same) | 36 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| Energy Hatch | 1 or 2 |
+| Input Bus | up to 8 |
+| Output Bus | up to 8 |
+| Input Hatch | up to 8 |
+| Output Hatch | up to 8 |
+| Maintenance Hatch | exactly 1 |
+| Parallel Hatch | up to 1 |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.

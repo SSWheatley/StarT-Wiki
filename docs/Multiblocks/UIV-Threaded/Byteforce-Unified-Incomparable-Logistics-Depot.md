@@ -1,0 +1,81 @@
+---
+title: Byteforce Unified Incomparable Logistics Depot
+author: SSWheatley
+---
+
+# Byteforce Unified Incomparable Logistics Depot (BUILD)
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+Builds things: **assembler, circuit assembler and ME assembler** recipes in one machine.
+
+| | |
+|---|---|
+| **Get at** | <UIV>**UIV**</UIV> |
+| **Runs** | Assembler, Circuit Assembler, ME Assembler |
+| **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
+| **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
+| **Size** | 21 wide, 9 tall, 11 deep |
+| **Upgrade from** | [Large Assembling Factory](../IV-Large-Parallel/Large-Assembling-Factory.md), [Large Circuit Assembling Facility](../IV-Large-Parallel/Large-Circuit-Assembling-Facility.md), [Large ME Assembler](../IV-and-LuV/Large-ME-Assembler.md) |
+
+## Good to know
+
+- **Bulking:** pick 4, 8, 16, 32 or 64 recipes at once in the controller. Each batch takes a little less time than running them one by one.
+- Put **Thread Helixes** in the threading slots to get points, then spend the points in the **Threading Controller**.
+- See [how threading works](index.md#how-threading-works) for what the points do.
+
+## Building it
+
+!!! abstract "Controller recipe (Assembly Line)"
+
+    | Item | Amount |
+    | --- | --- |
+    | Expetidalloy D-17 Frame | 1 |
+    | <UXV>**UXV**</UXV> Circuit | 48 |
+    | <UIV>**UIV**</UIV> Assembler | 8 |
+    | <UIV>**UIV**</UIV> Circuit Assembler | 8 |
+    | <UIV>**UIV**</UIV> ME Assembler | 8 |
+    | Prisma-Helical Nucleus | 12 |
+    | <UIV>**UIV**</UIV> Robot Arm | 24 |
+    | <UIV>**UIV**</UIV> Sensor | 16 |
+    | <UIV>**UIV**</UIV> Computational Matrix | 24 |
+    | <UIV>**UIV**</UIV> Conveyor Module | 4 |
+    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | Expetidalloy D-17 Screw | 32 |
+    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | Perfluoroelastomer Rubber | 285,964 mB |
+    | Naquadated Soldering Alloy | 221,184 mB |
+
+    **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
+
+    **Research:** scan a <UIV>**UIV**</UIV> Assembler in a Research Station at 3,932,160 EU/t with 240 CWU/t.
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Advanced Assembly Casing | 862 positions |
+    | Draconic-Assembly Grating | 156 |
+    | Threading blocks (your choice, they set the threading stats) | 12 |
+    | Draco-Breath Resilient Fusion Glass | 54 |
+    | Nyanium Pipe Casing | 183 |
+    | Advanced Fusion Coil | 72 |
+    | Threading Controller | 1 |
+    | <UIV>**UIV**</UIV> Rotor Holder | 5 |
+    | Superdense Assembly Machine Casing | 78 |
+    | Superdense Assembly Control Casing | 33 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| Energy Hatch | exactly 1 |
+| Input Bus | up to 20 |
+| Output Bus | up to 20 |
+| Input Hatch | up to 20 |
+| Output Hatch | up to 20 |
+| Maintenance Hatch | exactly 1 |
+| Parallel Hatch | up to 1 |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.

@@ -1,0 +1,55 @@
+---
+title: Large Rock Crusher
+author: SSWheatley
+---
+
+# Large Rock Crusher (LRC)
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+The Large Rock Crusher is the **3x3x3 cube** version of the Rock Crusher. It is cheap to build and uses **perfect overclocks**, so extra power is never wasted.
+
+| | |
+|---|---|
+| **Get at** | <HV>**HV**</HV> |
+| **Runs** | Rock Crusher |
+| **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
+| **Size** | 3 wide, 3 tall, 3 deep |
+
+## Good to know
+
+- Only one **2A Energy Hatch** fits. A 4A or 16A hatch does not.
+- Every spare tier of power makes it **4x faster**, for no extra energy per item.
+- Does not take a Parallel Hatch.
+
+## Building it
+
+!!! abstract "Controller recipe (Canner)"
+
+    | Item | Amount |
+    | --- | --- |
+    | <HV>**HV**</HV> Rock Crusher | 1 |
+    | Multiblock Upgrade Kit | 1 |
+
+    Takes 1 s at 120 EU/t. With Create you can also use the kit on the machine by hand, or with a Deployer.
+
+    The kit is made in an <HV>**HV**</HV> Assembler. See [Building one](../Perfect-Overclock-Multiblocks.md#building-one).
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Red Steel Casing | 25 positions (at least 5 casings) |
+    | Air (in the middle) | 1 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| 2A Energy Hatch | exactly 1 |
+| Input and Output Buses | as many as you need |
+| Input and Output Hatches | as many as you need |
+| Maintenance Hatch | exactly 1 |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.

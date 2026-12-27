@@ -1,0 +1,95 @@
+---
+title: Fornaxs Infernal Rotary Engine
+author: SSWheatley
+---
+
+# Fornaxs Infernal Rotary Engine (FIRE)
+<small>**Guide by:** SSWheatley</small>
+
+!!! quote ""
+
+Fornaxs Infernal Rotary Engine (FIRE) is the boosted **Hell Forge**, and keeps its heat better.
+
+| | |
+|---|---|
+| **Get at** | <UIV>**UIV**</UIV> |
+| **Runs** | Infernal Forging |
+| **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc) |
+| **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
+| **Size** | 21 wide, 40 tall, 21 deep |
+| **Upgrade from** | [Hell Forge](../UHV-and-UEV/Hell-Forge.md) |
+
+## Good to know
+
+- **Boosting:** with enough items for 4 recipes, it runs all 4 in 1.6x the time, for 0.95x the EU/t.
+- Pump in **heating fluids** to heat the crucible. Each one has a highest temperature it can reach.
+- It loses 3 MK every 10 seconds, and 72 MK more while it is **not running**.
+- Every 450 MK over what the recipe needs **doubles** how many recipes run at once.
+- It heats itself to 925 MK, so you only need fluids above that.
+
+| Heating fluid | Heats up to |
+| --- | --- |
+| Flamewake Solvent | 900 MK |
+| Cinderbrew Solvent | 1,350 MK |
+| Emberheart Nectar | 1,800 MK |
+| Corefire Nectar | 2,250 MK |
+| Igniferous Elixir | 2,700 MK |
+| Infernum Elixir | 3,150 MK |
+| Blazing Phlogiston | 3,600 MK |
+| Hellfire Essence | 4,050 MK |
+
+## Building it
+
+!!! abstract "Controller recipe (Riftic Infusion Assemblying Unit)"
+
+    | Item | Amount |
+    | --- | --- |
+    | Hyper Voidic Graviton Aborition Steel Frame | 3 |
+    | <UXV>**UXV**</UXV> Circuit | 8 |
+    | <UIV>**UIV**</UIV> High Strength Panel | 24 |
+    | Nonuple Nyanium Fluid Pipe | 12 |
+    | <UIV>**UIV**</UIV> Field Generator | 12 |
+    | <UIV>**UIV**</UIV> Fluid Regulator | 8 |
+    | Primordial Shadowyrm Rotor | 12 |
+    | Hyper Voidic Graviton Aborition Steel Screw | 32 |
+    | Neutrindium Soldering Alloy | 17,280 mB |
+    | Borealic Concentrate | 5,400 mB |
+    | Pure Dragon Breath | 22,500 mB |
+    | Riftic Concentrate | 28,500 mB |
+    | Corefire Nectar | 1,000,000 mB |
+
+    **Time:** 90 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
+
+    **Research:** scan a Hell Forge in a Research Station with 500 CWU/t.
+
+??? abstract "Material list"
+
+    | Block | Amount |
+    | --- | --- |
+    | Aberration Casing | 672 |
+    | Absolute Temperature Smelting Casing | 1,988 positions |
+    | Primordial Shadowyrm Frame | 184 |
+    | Dragonsteel Glass | 224 |
+    | Nyinsane Engine Intake Casing | 84 |
+    | Nyanium Firebox Casing | 80 |
+    | Infernally Reinforced Casing | 360 |
+    | Heat Vent | 226 |
+    | Nyanium Pipe Casing | 112 |
+    | Meowgnificent Nyanium Machine Casing | 36 |
+    | Enderium Glass | 4 |
+    | Stabilization Enscribed, Runically Inscribed Casing | 8 |
+    | Soul Of The Flame | 1 |
+
+**Hatches and buses**
+
+| Part | How many |
+| --- | --- |
+| Energy Hatch | 1 or 2 |
+| Input Bus | up to 2 |
+| Output Bus | up to 2 |
+| Input Hatch | up to 8 |
+| Output Hatch | up to 2 |
+| Maintenance Hatch | exactly 1 |
+| Redstone Variadic Interface | up to 4 |
+
+Hatches and buses take up casing positions, so you need fewer casings than the list says.
