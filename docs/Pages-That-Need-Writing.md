@@ -7,26 +7,10 @@ author: SSWheatley
 
 These pages are empty or barely started. Want to help? Pick one and read [Contributing to this Wiki](Contributing-to-This-Wiki.md).
 
-## Power
-
-- [Combustion Engine](Energy-Generation/Combustion-Engine.md)
-- [Steam Turbine](Energy-Generation/Steam%20Turbine.md)
-- [Gas Turbine](Energy-Generation/Gas%20Turbine.md)
-- [Plasma Turbine](Energy-Generation/Plasma%20Turbine.md)
-- [Solar Panels](Energy-Generation/Solar%20Panels.md)
-
-## Resources
-
-- [Industrial Barrel](Resources/Resource-Production-Machines-Lines/Industrial-Barrel.md)
-- [Rock Filtration](Resources/Resource-Production-Machines-Lines/Rock-Filtration.md)
-- [Wood Distillation](Resources/Resource-Production-Machines-Lines/Wood-Distilation.md)
-
 ## GregTech and chemistry
 
-- [LV Multiblocks](Guides/GregTech/Multiblocks/LV/LV-Multis.md)
 - [Machine Covers](Guides/GregTech/Machine-Covers.md)
 - [Machine GUI](Guides/GregTech/Machine%20GUI.md)
-- [PEDOT:PSS](Chemical-Lines/Plastics/PEDOT-PSS.md)
 
 ## AE2
 

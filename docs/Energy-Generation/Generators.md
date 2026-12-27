@@ -61,16 +61,16 @@ Turns steam into EU. Boilers make the steam.
 | Single block | <LV>LV</LV> to <HV>HV</HV> | 32 / 128 / 512 (1A) | same | Steam |
 | Large Steam Turbine | <HV>HV</HV> | 1,024 | Depends on rotor and holder | Rotor, Rotor Holder (<HV>HV</HV>+), Steam |
 
-See [Turbine rotors and holders](#turbine-rotors-and-holders). The pack also adds hotter steams from Thermal boilers as turbine fuel.
+See [Turbine rotors and holders](#turbine-rotors-and-holders). The pack also adds hotter steams, which give more EU per bucket. See the [Steam Turbine](Steam%20Turbine.md#steam-and-boilers) page.
 
 Large Boilers make steam, not EU:
 
-| Boiler | Controller circuit | Max steam (mB/t) |
-|---|---|---|
-| Large Bronze Boiler | <LV>LV</LV> | 800 |
-| Large Steel Boiler | <HV>HV</HV> | 1,600 |
-| Large Titanium Boiler | <EV>EV</EV> | 3,200 |
-| Large Tungstensteel Boiler | <IV>IV</IV> | 6,400 |
+| Boiler | Controller circuit | Max steam (mB/t) | Makes |
+|---|---|---|---|
+| Large Bronze Boiler | <LV>LV</LV> | 800 | Steam |
+| Large Steel Boiler | <HV>HV</HV> | 1,600 | Warm Steam |
+| Large Titanium Boiler | <EV>EV</EV> | 3,200 | Hot Steam |
+| Large Tungstensteel Boiler | <IV>IV</IV> | 6,400 | Extremely Hot Steam |
 
 ## Gas
 
