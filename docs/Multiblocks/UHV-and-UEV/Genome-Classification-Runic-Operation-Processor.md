@@ -33,7 +33,7 @@ The Genome Classification Runic Operation Processor takes **genomes** out of a p
     | ![](../../assets/textures/gtceu/icon/uhv_robot_arm.png){align=center width=25} <UHV>**UHV**</UHV> Robot Arm | 4 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 4 |
     | ![](../../assets/textures/gtceu/icon/uhv_sensor.png){align=center width=25} <UHV>**UHV**</UHV> Sensor | 4 |
-    | ![](../../assets/textures/pack/gtceu/netherite_foil_ream.png){align=center width=25} Pure Netherite Foil Ream | 8 |
+    | ![](../../assets/textures/pack/gtceu/pure_netherite_foil_ream.png){align=center width=25} Pure Netherite Foil Ream | 8 |
     | ![](../../assets/textures/pack/gtceu/small_neutronium_gear.png){align=center width=25} Small Neutronium Gear | 4 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 4,608 mB |
     | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 3,456 mB |
