@@ -258,5 +258,24 @@ You build it from **Chest Walls**, a **Colossal Chest** block and **Interfaces**
 
         1 Hopper above 1 wall of that tier.
 
+### Blocks for a full-size chest
+
+The biggest chest is 5x5x5. It is hollow, so leave the 3x3x3 space inside empty. Every tier needs the same **98 blocks**, all of the same tier:
+
+| Tier | Colossal Chest | Chest Walls | Total blocks | Slots |
+|---|---|---|---|---|
+| Wood | 1 | 97 | 98 | 3,375 |
+| Copper | 1 | 97 | 98 | 5,625 |
+| Iron | 1 | 97 | 98 | 6,750 |
+| Silver | 1 | 97 | 98 | 9,000 |
+| Gold | 1 | 97 | 98 | 10,125 |
+| Diamond | 1 | 97 | 98 | 13,500 |
+| Obsidian | 1 | 97 | 98 | 13,500 |
+
+Each **Interface** you add replaces 1 Chest Wall. For example, with 2 Interfaces you need 95 Chest Walls.
+
+!!! tip "Build the tier you want straight away"
+    The **Upgrade Tool** swaps a built chest to a higher tier, but you must carry all 98 blocks of the new tier. It gives the old blocks back.
+
 !!! tip "Lots of one item?"
     Use a **Super Chest I** instead. It is a single block that holds **4,000,000** of one item. Craft it with 4 LV circuits, 4 Steel Plates and 1 Steel Crate.
