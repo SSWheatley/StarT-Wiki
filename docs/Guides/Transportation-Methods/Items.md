@@ -22,7 +22,7 @@
 Besides just being a crafting material, **GregTech Conveyors** and **Robot Arms** can be installed on the sides of GregTech machines as ***machine covers***, allowing them to push/pull items from nearby inventorires without taking up space. **Robot Arms** operate at the same speed as **Conveyors**, but offer additional configuration options. <lv>**LV Conveyors**</lv> and <lv>**LV Robot Arms**</lv> transfer 8 items/second, with the higher tiers providing increasingly higher transfer rates up to a maximum of 1024 items/second at <luv>LuV</luv>.
 
 !!! info ""
-    For more details, visit the [GregTech Machine Covers](/docs/Guides/GregTech/Machine-Covers.md) page.
+    For more details, visit the [GregTech Machine Covers](../GregTech/Machine-Covers.md) page.
 
 ### Pipez
 
