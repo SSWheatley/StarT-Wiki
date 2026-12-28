@@ -25,24 +25,24 @@ flowchart TD
         direction TD
         NitricNM@{ shape: lean-r, label: "90b Nitric Acid" }
         SulfuricNM@{ shape: lean-r, label: "30b Sulfuric Acid" }
-        NMProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/mixer_nitration_mixture.png", label: "Mixer", pos: "t", w: 200, h: 200, constraint: "on" }
+        NMProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/mixer_nitration_mixture.png", label: "Mixer", pos: "t", w: 200, h: 200, constraint: "on" }
 
         ChlorineCB@{ shape: lean-r, label: "180b Chlorine" }
         BenzeneCB@{ shape: lean-r, label: "90b Benzene" }
-        CBProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_chlorobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        CBProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_chlorobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         CBHydrochloric@{ shape: lean-l, label: "90b Hydrochloric Acid" }
 
-        NCBProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_nitrochlorobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        NCBProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_nitrochlorobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
         CopperDCB@{ shape: lean-r, label: "5x Copper Dust" }
         HydrogenDCB@{ shape: lean-r, label: "90b Hydrogen" }
-        DCBProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_dichlorobenzidine_9.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        DCBProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_dichlorobenzidine_9.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
         AmmoniaDAB@{ shape: lean-r, label: "90b Ammonia"}
-        DABProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_diaminobenzidine.png", label: "LCR (Zinc NC)", pos: "t", w: 200, h: 200, constraint: "on" }
+        DABProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_diaminobenzidine.png", label: "LCR (Zinc NC)", pos: "t", w: 200, h: 200, constraint: "on" }
         DABHydrochloric@{ shape: lean-l, label: "90b Hydrochloric Acid"}
 
-        DSProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/distillery_distill_dilute_sulfuric_to_sulfuric_acid_2.png", label: "Distillery", pos: "t", w: 200, h: 200, constraint: "on" }
+        DSProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/distillery_distill_dilute_sulfuric_to_sulfuric_acid_2.png", label: "Distillery", pos: "t", w: 200, h: 200, constraint: "on" }
 
         NitricNM --> NMProcess
         SulfuricNM --> NMProcess
@@ -76,15 +76,15 @@ flowchart TD
             direction TD
             NaphthalenePhthalic@{ shape: lean-r, label: "38b Naphthalene"}
             PotassiumPhthalic@{ shape: lean-r, label: "2x Potassium Dust"}
-            PhthalicProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_phthalic_acid_from_naphthalene_9.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            PhthalicProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_phthalic_acid_from_naphthalene_9.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
             OxygenSulfuric@{ shape: lean-r, label: "72b Oxygen"}
-            SulfuricProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_sulfuric_acid_from_sulfide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            SulfuricProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_sulfuric_acid_from_sulfide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
             PhenolDI@{ shape: lean-r, label: "90b Phenol"}
             SulfuricDI@{ shape: lean-r, label: "15b Sulfuric Acid"}
-            DIProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_diphenyl_isophtalate.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
-            DSAProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/distillery_distill_dilute_sulfuric_to_sulfuric_acid_2.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            DIProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_diphenyl_isophtalate.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            DSAProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/distillery_distill_dilute_sulfuric_to_sulfuric_acid_2.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
 
             NaphthalenePhthalic & PotassiumPhthalic --> PhthalicProcess
@@ -106,7 +106,7 @@ flowchart TD
 
     subgraph SubPolybenzimidazole [" "]
         direction TD
-        PBIProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_polybenzimidazole.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        PBIProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PBI_img/large_chemical_reactor_polybenzimidazole.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         PBI@{ shape: lean-l, label: "45.45b Polybenzimidazole"}
         PBIPhenol@{ shape: lean-l, label: "45b Phenol"}
 

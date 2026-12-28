@@ -19,11 +19,11 @@ A plastic you will need to make in <LUV>Luv</LUV> to make <ZPM>ZPM</ZPM> energy 
 flowchart TD
     %%{init: { 'theme': 'neutral', 'themeVariables': { 'edgeLabelBackground': 'transparent', 'secondaryColor': 'transparent', 'tertiaryColor': 'transparent', 'labelBkgBackground' : 'transparent' }}}%%
 
-    A@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/large_chemical_reactor_sodium_sulfide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+    A@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/large_chemical_reactor_sodium_sulfide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
-    B@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/large_chemical_reactor_dichlorobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+    B@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/large_chemical_reactor_dichlorobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
-    C@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/large_chemical_reactor_polyphenylene_sulfide_from_oxygen.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+    C@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/large_chemical_reactor_polyphenylene_sulfide_from_oxygen.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
     D@{ shape: lean-r, label: "1x Sulfur Dust" }
 
@@ -37,7 +37,7 @@ flowchart TD
 
     J@{ shape: lean-l, label: "1.5b Polyphenylene Sulfide" }
 
-    K@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/electrolyzer_decomposition_electrolyzing_salt.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+    K@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PPS_img/electrolyzer_decomposition_electrolyzing_salt.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
     D --> A
     K --2x Sodium Dust--> A

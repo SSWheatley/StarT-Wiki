@@ -25,19 +25,19 @@ flowchart TD
     subgraph NMethyl2Pyrrolidone [" "]
         direction TB
         AmmoniaML@{ shape: lean-r, label: "36b Ammonia" }
-        MLProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_methylamine.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        MLProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_methylamine.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         MLWater@{ shape: lean-l, label: "36b Water" }
 
         Benzene14B@{ shape: lean-r, label: "18b Benzene" }
         Oxygen14B@{ shape: lean-r, label: "72b Oxygen" }
         Hydrogen14B@{ shape: lean-r, label: "216b Hydrogen" }
-        14BProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/chemical_skip_14_butanediol_skip.png", label: "Chem Plant <br /> (Palladium on Carbon Catalyst)", pos: "t", w: 200, h: 200, constraint: "on" }
+        14BProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/chemical_skip_14_butanediol_skip.png", label: "Chem Plant <br /> (Palladium on Carbon Catalyst)", pos: "t", w: 200, h: 200, constraint: "on" }
         
         OxygenYB@{ shape: lean-r, label: "72b Oxygen" }
-        YBProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_y_butyrolactone.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        YBProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_y_butyrolactone.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         YBWater@{ shape: lean-l, label: "72b Water" }
 
-        NM2PProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_nmp.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        NM2PProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_nmp.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         NM2PWater@{ shape: lean-l, label: "36b Water" }
 
         AmmoniaML --> MLProcess 
@@ -63,7 +63,7 @@ flowchart TD
         BenzeneBTD@{ shape: lean-r, label: "99.36b Benzene" }
         OxygenBTD@{ shape: lean-r, label: "711.36b Oxygen" }
         AceticAcidBTD@{ shape: lean-r, label: "72b Acetic Acid" }
-        BTDProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/chemical_skip_benzophenone_3344_tetracarboxylic_dianhydridenediol_skip.png", label: "Chem Plant", pos: "t", w: 200, h: 200, constraint: "on" }
+        BTDProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/chemical_skip_benzophenone_3344_tetracarboxylic_dianhydridenediol_skip.png", label: "Chem Plant", pos: "t", w: 200, h: 200, constraint: "on" }
         BTDCarbonDioxide@{ shape: lean-l, label: "18b Carbon Dioxide" }
         BTDWater@{ shape: lean-l, label: "296.64b Water" }
         BTDHydrogen@{ shape: lean-l, label: "216b Hydrogen" }
@@ -86,11 +86,11 @@ flowchart TD
         direction TB
 
         NitricAcidPA@{ shape: lean-r, label: "36b Nitric Acid" }
-        PAProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_polyamic_acid.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        PAProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_polyamic_acid.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         PAHydrogen@{ shape: lean-l, label: "72b Hydrogen" }
 
         AmmoniaPolyimide@{ shape: lean-r, label: "54b Ammonia" }
-        PolyimideProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_polyimide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        PolyimideProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_polyimide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         PolyimideWater@{ shape: lean-l, label: "189b Water" }
         PolyimideNitrousOxide@{ shape: lean-l, label: "27b Nitrous Oxide" }
         PI@{ shape: lean-l, label: "108b Polyimide" }
@@ -110,17 +110,17 @@ flowchart TD
         direction TB
         NitricAcidNM@{ shape: lean-r, label: "18b Nitric Acid" }
         SulfuricAcidNM@{ shape: lean-r, label: "12b Sulfuric Acid" }
-        NMProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/mixer_nitration_mixture.png", label: "Mixer", pos: "t", w: 200, h: 200, constraint: "on" }
+        NMProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/mixer_nitration_mixture.png", label: "Mixer", pos: "t", w: 200, h: 200, constraint: "on" }
 
         BenzeneNBZ@{ shape: lean-r, label: "45b Benzene" }
         DistilledWaterNBZ@{ shape: lean-r, label: "18b Distilled Water" }
-        NBZProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_nitrobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        NBZProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_nitrobenzene.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
-        SRProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/distillery_distill_dilute_sulfuric_to_sulfuric_acid.png", label: "Distillery", pos: "t", w: 200, h: 200, constraint: "on" }
+        SRProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/distillery_distill_dilute_sulfuric_to_sulfuric_acid.png", label: "Distillery", pos: "t", w: 200, h: 200, constraint: "on" }
 
         HydrogenMP@{ shape: lean-r, label: "624b Hydrogen" }
         AmmoniaMP@{ shape: lean-r, label: "24b Ammonia" }
-        MPProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_m_phelyenediamine.png", label: "LCR (Nickel Catalyst)", pos: "t", w: 200, h: 200, constraint: "on" }
+        MPProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Polyimide_img/large_chemical_reactor_m_phelyenediamine.png", label: "LCR (Nickel Catalyst)", pos: "t", w: 200, h: 200, constraint: "on" }
         MPWater@{ shape: lean-l, label: "144b Water" }
 
         NitricAcidNM & SulfuricAcidNM --> NMProcess

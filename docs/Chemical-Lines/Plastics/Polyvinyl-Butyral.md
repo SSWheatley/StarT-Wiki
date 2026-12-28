@@ -19,9 +19,9 @@ A fairly simple <hv>HV</hv> plastic, used only to make greenhouses, useful if yo
 flowchart LR 
     %%{init: { 'theme': 'neutral', 'themeVariables': { 'edgeLabelBackground': 'transparent', 'secondaryColor': 'transparent', 'tertiaryColor': 'transparent', 'labelBkgBackground' : 'transparent' }}}%%
 
-    A@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVB_img/large_chemical_reactor_butraldehyde.png", label: "LCR (HV)", pos: "t", w: 200, h: 200, constraint: "on" }
+    A@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVB_img/large_chemical_reactor_butraldehyde.png", label: "LCR (HV)", pos: "t", w: 200, h: 200, constraint: "on" }
 
-    B@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVB_img/large_chemical_reactor_polyvinyl_butyral.png", label: "LCR (HV)", pos: "t", w: 200, h: 200, constraint: "on" }
+    B@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVB_img/large_chemical_reactor_polyvinyl_butyral.png", label: "LCR (HV)", pos: "t", w: 200, h: 200, constraint: "on" }
     
     C@{ shape: lean-r, label: "1b Propene" }
 

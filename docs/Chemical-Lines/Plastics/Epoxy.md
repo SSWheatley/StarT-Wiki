@@ -25,25 +25,25 @@ flowchart TD
 
     subgraph P1 [" "]
         direction LR
-        E@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/distillery_distill_dilute_hcl_to_hydrochloric_acid.png", label: "Distillery", pos: "t", w: 200, h: 200, constraint: "on" }
+        E@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/distillery_distill_dilute_hcl_to_hydrochloric_acid.png", label: "Distillery", pos: "t", w: 200, h: 200, constraint: "on" }
     end
     class P1 invisible
 
     subgraph P2 [" "]
         direction LR
-        D@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/electrolyzer_salt_water_electrolysis.png", label: "Electrolyser", pos: "t", w: 200, h: 200, constraint: "on" }
+        D@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/electrolyzer_salt_water_electrolysis.png", label: "Electrolyser", pos: "t", w: 200, h: 200, constraint: "on" }
     end
     class P2 invisible
 
     subgraph P3 [" "]
         direction LR
-        C@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/electrolyzer_decomposition_electrolyzing_hydrochloric_acid.png", label: "Electrolyser", pos: "t", w: 200, h: 200, constraint: "on" }
+        C@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/electrolyzer_decomposition_electrolyzing_hydrochloric_acid.png", label: "Electrolyser", pos: "t", w: 200, h: 200, constraint: "on" }
     end 
     class P3 invisible
     
     subgraph  P4 [" "]
         direction LR
-        B@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/large_chemical_reactor_epichlorohydrin_shortcut_water.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        B@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/large_chemical_reactor_epichlorohydrin_shortcut_water.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         H@{ shape: lean-r, label: "4b/500mb Chlorine" }
         I@{ shape: lean-r, label: "1b Propene" }
         K@{ shape: lean-r, label: "1b Water" }
@@ -54,7 +54,7 @@ flowchart TD
     class P4 invisible
 
     subgraph P5 [" "]
-        A@{ img: "https://start-dev-team.github.io//StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/large_chemical_reactor_epoxy_shortcut.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        A@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/Epoxy_img/large_chemical_reactor_epoxy_shortcut.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         F@{ shape: lean-r, label: "1b Acetone" }
         G@{ shape: lean-r, label: "2b Phenol" }
         J@{ shape: lean-l, label: "1b Epoxy" }

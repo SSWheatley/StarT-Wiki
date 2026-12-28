@@ -22,9 +22,9 @@ A plastic that you can optionally make in <mv>MV</mv>, immediately as you make P
         flowchart LR
             %%{init: { 'theme': 'neutral', 'themeVariables': { 'edgeLabelBackground': 'transparent', 'secondaryColor': 'transparent', 'tertiaryColor': 'transparent', 'labelBkgBackground' : 'transparent' }}}%%
 
-            A@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVC_img/chemical_reactor_vinyl_chloride_from_chlorine.png", label: "Chemical Reactor (LV)", pos: "t", w: 200, h: 200, constraint: "on" }
+            A@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVC_img/chemical_reactor_vinyl_chloride_from_chlorine.png", label: "Chemical Reactor (LV)", pos: "t", w: 200, h: 200, constraint: "on" }
 
-            B@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVC_img/electrolyzer_decomposition_electrolyzing_hydrochloric_acid.png", label: "Electrolyser", pos: "t", w: 200, h: 200, constraint: "on" }
+            B@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVC_img/electrolyzer_decomposition_electrolyzing_hydrochloric_acid.png", label: "Electrolyser", pos: "t", w: 200, h: 200, constraint: "on" }
 
             C@{ shape: lean-r, label: "1/2b Chlorine" }
 
@@ -55,7 +55,7 @@ A plastic that you can optionally make in <mv>MV</mv>, immediately as you make P
         flowchart LR 
             %%{init: { 'theme': 'neutral', 'themeVariables': { 'edgeLabelBackground': 'transparent', 'secondaryColor': 'transparent', 'tertiaryColor': 'transparent', 'labelBkgBackground' : 'transparent' }}}%%
 
-            A@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVC_img/chemical_reactor_vinyl_chloride_from_hydrochloric.png", label: "Chemical Reactor (LV)", pos: "t", w: 200, h: 200, constraint: "on" }
+            A@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PVC_img/chemical_reactor_vinyl_chloride_from_hydrochloric.png", label: "Chemical Reactor (LV)", pos: "t", w: 200, h: 200, constraint: "on" }
 
             C@{ shape: lean-r, label: "1b Oxygen" }
 

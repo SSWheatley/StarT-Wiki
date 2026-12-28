@@ -27,7 +27,7 @@ flowchart TD
             direction TB
             CarbonDioxideSA@{ shape: lean-r, label: "2b Carbon Dioxide" }
             SodiumHydroxideSA@{ shape: lean-r, label: "12x Sodium Hydroxide Dust" }
-            SAProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_soda_ash_from_carbon_dioxide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            SAProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_soda_ash_from_carbon_dioxide.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
             SAWater@{ shape: lean-l, label: "2b Water" }
 
             
@@ -41,9 +41,9 @@ flowchart TD
             BenzeneHQ@{ shape: lean-r, label: "2b Benzene" }
             OxygenHQ@{ shape: lean-r, label: "2b Oxygen" }
             PropeneHQ@{ shape: lean-r, label: "2b Propene" }
-            HQProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_hydroquinone_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            HQProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_hydroquinone_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
 
-            PropeneR@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/electrolyzer_acetone_electrolysis.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            PropeneR@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/electrolyzer_acetone_electrolysis.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
             RCarbon@{ shape: lean-l, label: "3x Carbon" }
             RWater@{ shape: lean-l, label: "2b Water" }
 
@@ -54,7 +54,7 @@ flowchart TD
         end
         class SubHydroquinonedust invisible
 
-        DHProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_disodium_salt_of_hydroquinone_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        DHProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_disodium_salt_of_hydroquinone_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         DHCarbonic@{ shape: lean-l, label: "2b Carbonic Acid" }
 
         HQProcess --28x Hydroquinone Dust--> DHProcess
@@ -67,7 +67,7 @@ flowchart TD
     
     subgraph SubPEEK [" "]
         direction TB
-        PEEKProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_peek_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        PEEKProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_peek_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         PEEK@{ shape: lean-l, label: "9.8b Polyether Ether Ketone" }
         PEEKSodiumFluoride@{ shape: lean-l, label: "8x Sodium Fluoride Dust" }
 
@@ -83,7 +83,7 @@ flowchart TD
             direction TB
             BenzeneFB@{ shape: lean-r, label: "2b Benzene" }
             FluorineFB@{ shape: lean-r, label: "4b Fluorine" }
-            FBProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_fluorobenzene_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            FBProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_fluorobenzene_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
             HydrofluoricAcidFB@{ shape: lean-l, label: "2b Hydrofluoric Acid" }
 
             BenzeneFB & FluorineFB --> FBProcess
@@ -95,15 +95,15 @@ flowchart TD
             direction TB
             BenzeneBT@{ shape: lean-r, label: "2b Toluene" }
             ChlorineBT@{ shape: lean-r, label: "6b Chlorine" }
-            BTProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_benzotrichloride_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            BTProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_benzotrichloride_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
             BTHydrogen@{ shape: lean-l, label: "6b Hydrogen" }
 
             WaterBC@{ shape: lean-r, label: "2b Water" }
-            BCProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_benzoyl_chloride_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            BCProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_benzoyl_chloride_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
             HydrochloricBC@{ shape: lean-l, label: "4b Hydrochloric Acid" }
 
             FluorineFC@{ shape: lean-r, label: "2b Fluorine" }
-            FCProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_4_fluorobenzoyl_chloride_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+            FCProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_4_fluorobenzoyl_chloride_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
             FCHydrogen@{ shape: lean-l, label: "2b Hydrogen" }
 
             BenzeneBT & ChlorineBT --> BTProcess
@@ -119,7 +119,7 @@ flowchart TD
         end
         class SubFluorobenzoylChloride invisible
         
-        DBPProcess@{ img: "https://start-dev-team.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_44_difluorobenzophenone_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
+        DBPProcess@{ img: "https://sswheatley.github.io/StarT-Wiki/Chemical-Lines/Plastics/PEEK_img/large_chemical_reactor_44_difluorobenzophenone_process.png", label: "LCR", pos: "t", w: 200, h: 200, constraint: "on" }
         DBPHydrochloric@{ shape: lean-l, label: "2b Hydrochloric Acid" }
 
         FBProcess --2b Fluorobenzene--> DBPProcess
