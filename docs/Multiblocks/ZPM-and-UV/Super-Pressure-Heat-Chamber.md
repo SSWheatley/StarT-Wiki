@@ -25,15 +25,15 @@ The Super Pressure Heat Chamber cooks **Stargate materials** under heat and pres
 
     | Item | Amount |
     | --- | --- |
-    | Heat Chamber | 1 |
-    | <UHV>**UHV**</UHV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/heat_chamber.png){align=center width=25} Heat Chamber | 1 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 4 |
     | Double Void Plate | 1 |
-    | Double Titanium Carbide Plate | 1 |
-    | <UV>**UV**</UV> Field Generator | 1 |
-    | UHPIC Chip | 288 |
-    | 1x Prismalium Wire | 48 |
-    | HSS-E | 6,912 mB |
-    | Niobium Titanium | 1,728 mB |
+    | ![](../../assets/textures/gtceu/icon/double_titanium_carbide_plate.png){align=center width=25} Double Titanium Carbide Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/uv_field_generator.png){align=center width=25} <UV>**UV**</UV> Field Generator | 1 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 288 |
+    | ![](../../assets/textures/gtceu/icon/prismalium_single_wire.png){align=center width=25} 1x Prismalium Wire | 48 |
+    | ![](../../assets/textures/gtceu/fluids/hsse.png){align=center width=25} HSS-E | 6,912 mB |
+    | ![](../../assets/textures/gtceu/fluids/niobium_titanium.png){align=center width=25} Niobium Titanium | 1,728 mB |
 
     **Time:** 160 s | **Power:** 245,760 EU/t (<UV>**UV**</UV>)
 
@@ -43,14 +43,14 @@ The Super Pressure Heat Chamber cooks **Stargate materials** under heat and pres
 
     | Block | Amount |
     | --- | --- |
-    | Enriched Naquadah Firebox Casing | 96 |
-    | Reinforced Enriched Naquadah Machine Casing | 249 |
-    | HSLA Steel Frame | 70 |
-    | Stress Proof Casing | 208 positions |
-    | Enriched Naquadah Heat Escape Casing | 3 |
-    | Enriched Naquadah Pipe Casing | 33 |
-    | Ultra High Pressure and Temperature Resistant Signalum Casing | 133 |
-    | Supreme Engine Intake Casing | 9 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 96 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 249 |
+    | ![](../../assets/textures/gtceu/icon/hsla_steel_frame.png){align=center width=25} HSLA Steel Frame | 70 |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 208 positions |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_heat_escape_casing.png){align=center width=25} Enriched Naquadah Heat Escape Casing | 3 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 33 |
+    | ![](../../assets/textures/pack/kubejs/signalum_casing.png){align=center width=25} Ultra High Pressure and Temperature Resistant Signalum Casing | 133 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 9 |
 
 **Hatches and buses**
 

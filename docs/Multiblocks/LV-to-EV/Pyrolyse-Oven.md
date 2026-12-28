@@ -29,18 +29,18 @@ The Pyrolyse Oven makes **charcoal, coke and Creosote** much faster than a Coke 
 
     | Item | Amount |
     | --- | --- |
-    | <MV>**MV**</MV> Electric Piston | 2 |
-    | <MV>**MV**</MV> Circuit | 3 |
-    | 4x Cupronickel Wire | 2 |
-    | <MV>**MV**</MV> Machine Hull | 1 |
-    | <MV>**MV**</MV> Electric Pump | 1 |
+    | ![](../../assets/textures/gtceu/icon/mv_electric_piston.png){align=center width=25} <MV>**MV**</MV> Electric Piston | 2 |
+    | ![](../../assets/textures/pack/kubejs/mv_universal_circuit.png){align=center width=25} <MV>**MV**</MV> Circuit | 3 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_quadruple_wire.png){align=center width=25} 4x Cupronickel Wire | 2 |
+    | ![](../../assets/textures/gtceu/icon/mv_machine_hull.png){align=center width=25} <MV>**MV**</MV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/mv_electric_pump.png){align=center width=25} <MV>**MV**</MV> Electric Pump | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | <ULV>**ULV**</ULV> Machine Casing | 17 positions (at least 6 casings) |
-    | Heating Coils (any type, all the same) | 16 |
+    | ![](../../assets/textures/gtceu/icon/ulv_machine_casing.png){align=center width=25} <ULV>**ULV**</ULV> Machine Casing | 17 positions (at least 6 casings) |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 16 |
 
 **Hatches and buses**
 

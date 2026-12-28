@@ -30,15 +30,15 @@ The second Fusion Reactor, for heavier **fusion** recipes.
 
     | Item | Amount |
     | --- | --- |
-    | Fusion Coil Block | 1 |
-    | <UV>**UV**</UV> Circuit | 4 |
-    | Double Naquadria Plate | 1 |
-    | Double Europium Plate | 1 |
-    | <LuV>**LuV**</LuV> Field Generator | 2 |
-    | UHPIC Chip | 96 |
-    | 1x Uranium Rhodium Dinaquadide Wire | 32 |
-    | Soldering Alloy | 1,152 mB |
-    | Vanadium Gallium | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/fusion_coil.png){align=center width=25} Fusion Coil Block | 1 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/double_naquadria_plate.png){align=center width=25} Double Naquadria Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_europium_plate.png){align=center width=25} Double Europium Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/luv_field_generator.png){align=center width=25} <LuV>**LuV**</LuV> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/icon/uranium_rhodium_dinaquadide_single_wire.png){align=center width=25} 1x Uranium Rhodium Dinaquadide Wire | 32 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/vanadium_gallium.png){align=center width=25} Vanadium Gallium | 1,152 mB |
 
     **Time:** 67.5 s | **Power:** 122,880 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -48,9 +48,9 @@ The second Fusion Reactor, for heavier **fusion** recipes.
 
     | Block | Amount |
     | --- | --- |
-    | Fusion Machine Casing MK II | 96 positions |
-    | Fusion Glass or Fusion Machine Casing MK II | 31 |
-    | Fusion Coil Block | 4 |
+    | ![](../../assets/textures/gtceu/icon/fusion_casing_mk2.png){align=center width=25} Fusion Machine Casing MK II | 96 positions |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass or Fusion Machine Casing MK II | 31 |
+    | ![](../../assets/textures/gtceu/icon/fusion_coil.png){align=center width=25} Fusion Coil Block | 4 |
     | Fusion Reflector | 28 |
 
 **Hatches and buses**

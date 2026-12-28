@@ -24,16 +24,16 @@ The Exotic Tectonic Formation Apparatus makes **rocks**, including exotic ones a
 
     | Item | Amount |
     | --- | --- |
-    | Large Material Press | 1 |
-    | <UV>**UV**</UV> Electric Piston | 8 |
-    | Heat Vent | 4 |
-    | Silicon Bronze Frame | 4 |
-    | <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/large_material_press.png){align=center width=25} Large Material Press | 1 |
+    | ![](../../assets/textures/gtceu/icon/uv_electric_piston.png){align=center width=25} <UV>**UV**</UV> Electric Piston | 8 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 4 |
+    | ![](../../assets/textures/gtceu/icon/silicon_bronze_frame.png){align=center width=25} Silicon Bronze Frame | 4 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
     | Ultradense Tritan Steel Plate | 2 |
-    | Titanium Carbide Plate | 8 |
-    | HSLA Steel Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/titanium_carbide_plate.png){align=center width=25} Titanium Carbide Plate | 8 |
+    | ![](../../assets/textures/gtceu/icon/hsla_steel_plate.png){align=center width=25} HSLA Steel Plate | 4 |
     | Tritan Steel | 1,296 mB |
-    | Soldering Alloy | 3,744 mB |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 3,744 mB |
 
     **Time:** 120 s | **Power:** 245,760 EU/t (<UV>**UV**</UV>)
 
@@ -43,10 +43,10 @@ The Exotic Tectonic Formation Apparatus makes **rocks**, including exotic ones a
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 194 positions |
-    | Tritanic Blasting Casing | 89 |
-    | Silicon Bronze Frame | 24 |
-    | Naquadah Coil Block | 5 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 194 positions |
+    | ![](../../assets/textures/pack/kubejs/tritanic_blasting_casing.png){align=center width=25} Tritanic Blasting Casing | 89 |
+    | ![](../../assets/textures/gtceu/icon/silicon_bronze_frame.png){align=center width=25} Silicon Bronze Frame | 24 |
+    | ![](../../assets/textures/gtceu/icon/naquadah_coil_block.png){align=center width=25} Naquadah Coil Block | 5 |
 
 **Hatches and buses**
 

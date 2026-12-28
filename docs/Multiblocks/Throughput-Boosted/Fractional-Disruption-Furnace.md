@@ -30,22 +30,22 @@ The Fractional Disruption Furnace is a boosted **Cracker**.
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Electric Pump | 2 |
-    | <LuV>**LuV**</LuV> Circuit | 2 |
-    | 8x Graphene Cable | 2 |
-    | Cracker | 1 |
-    | HSS-G Coil Block | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/graphene_octal_cable.png){align=center width=25} 8x Graphene Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/cracker.png){align=center width=25} Cracker | 1 |
+    | ![](../../assets/textures/gtceu/icon/hssg_coil_block.png){align=center width=25} HSS-G Coil Block | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Secure Pallaridium Machine Casing | 130 positions |
-    | Birmabright Frame | 24 |
-    | Pallaridium Firebox Casing | 12 |
-    | Heating Coils (any type, all the same) | 48 |
-    | Unreal Engine Intake Casing | 2 |
-    | Pallaridium Pipe Casing | 11 |
+    | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 130 positions |
+    | ![](../../assets/textures/gtceu/icon/birmabright_frame.png){align=center width=25} Birmabright Frame | 24 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_firebox_casing.png){align=center width=25} Pallaridium Firebox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 48 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_engine_intake_casing.png){align=center width=25} Unreal Engine Intake Casing | 2 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 11 |
 
 **Hatches and buses**
 

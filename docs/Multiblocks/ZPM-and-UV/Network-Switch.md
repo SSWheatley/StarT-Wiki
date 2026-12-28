@@ -29,15 +29,15 @@ The Network Switch joins the **computation** of several arrays together, and sha
 
     | Item | Amount |
     | --- | --- |
-    | Computer Casing | 1 |
-    | <ZPM>**ZPM**</ZPM> Emitter | 4 |
-    | <ZPM>**ZPM**</ZPM> Sensor | 4 |
-    | <UV>**UV**</UV> Circuit | 4 |
-    | 2x Enriched Naquadah Trinium Europium Duranide Wire | 32 |
-    | Tritanium Foil | 128 |
-    | Optical Fiber Cable | 8 |
-    | Soldering Alloy | 576 mB |
-    | Polybenzimidazole | 576 mB |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/zpm_emitter.png){align=center width=25} <ZPM>**ZPM**</ZPM> Emitter | 4 |
+    | ![](../../assets/textures/gtceu/icon/zpm_sensor.png){align=center width=25} <ZPM>**ZPM**</ZPM> Sensor | 4 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/enriched_naquadah_trinium_europium_duranide_double_wire.png){align=center width=25} 2x Enriched Naquadah Trinium Europium Duranide Wire | 32 |
+    | ![](../../assets/textures/gtceu/icon/tritanium_foil.png){align=center width=25} Tritanium Foil | 128 |
+    | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 8 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 576 mB |
+    | ![](../../assets/textures/gtceu/fluids/polybenzimidazole.png){align=center width=25} Polybenzimidazole | 576 mB |
 
     **Time:** 60 s | **Power:** 100,000 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -47,8 +47,8 @@ The Network Switch joins the **computation** of several arrays together, and sha
 
     | Block | Amount |
     | --- | --- |
-    | Advanced Computer Casing | 1 |
-    | Computer Casing | 25 positions (at least 7 casings) |
+    | ![](../../assets/textures/gtceu/icon/advanced_computer_casing.png){align=center width=25} Advanced Computer Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 25 positions (at least 7 casings) |
 
 **Hatches and buses**
 

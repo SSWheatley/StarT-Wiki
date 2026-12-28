@@ -29,8 +29,8 @@ The Large Rock Crusher is the **3x3x3 cube** version of the Rock Crusher. It is 
 
     | Item | Amount |
     | --- | --- |
-    | <HV>**HV**</HV> Rock Crusher | 1 |
-    | Multiblock Upgrade Kit | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_rock_crusher.png){align=center width=25} <HV>**HV**</HV> Rock Crusher | 1 |
+    | ![](../../assets/textures/pack/kubejs/multiblock_upgrade_kit.png){align=center width=25} Multiblock Upgrade Kit | 1 |
 
     Takes 1 s at 120 EU/t. With Create you can also use the kit on the machine by hand, or with a Deployer.
 
@@ -40,7 +40,7 @@ The Large Rock Crusher is the **3x3x3 cube** version of the Rock Crusher. It is 
 
     | Block | Amount |
     | --- | --- |
-    | Red Steel Casing | 25 positions (at least 5 casings) |
+    | ![](../../assets/textures/pack/kubejs/red_steel_casing.png){align=center width=25} Red Steel Casing | 25 positions (at least 5 casings) |
     | Air (in the middle) | 1 |
 
 **Hatches and buses**

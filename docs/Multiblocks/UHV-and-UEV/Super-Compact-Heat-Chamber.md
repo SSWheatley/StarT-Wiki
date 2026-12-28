@@ -29,15 +29,15 @@ The Super-Compact Heat Chamber is a boosted **Heat Chamber**.
 
     | Item | Amount |
     | --- | --- |
-    | Heat Chamber | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 4 |
-    | Double Prismalium Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/heat_chamber.png){align=center width=25} Heat Chamber | 1 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/double_prismalium_plate.png){align=center width=25} Double Prismalium Plate | 1 |
     | Double Ancient-Netherite Plate | 1 |
-    | <UHV>**UHV**</UHV> Field Generator | 1 |
-    | UEPIC Chip | 160 |
-    | 1x Stellarium Wire | 48 |
-    | Trinaquadalloy | 6,912 mB |
-    | Tritanium | 1,728 mB |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 1 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 160 |
+    | ![](../../assets/textures/gtceu/icon/stellarium_single_wire.png){align=center width=25} 1x Stellarium Wire | 48 |
+    | ![](../../assets/textures/gtceu/fluids/trinaquadalloy.png){align=center width=25} Trinaquadalloy | 6,912 mB |
+    | ![](../../assets/textures/gtceu/fluids/tritanium.png){align=center width=25} Tritanium | 1,728 mB |
 
     **Time:** 200 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
 
@@ -47,12 +47,12 @@ The Super-Compact Heat Chamber is a boosted **Heat Chamber**.
 
     | Block | Amount |
     | --- | --- |
-    | Thermal Fluctuation Proof Enderium Casing | 74 |
-    | Neutronium Frame | 32 |
-    | High Temperature Smelting Casing | 32 positions (at least 22 casings) |
-    | Zalloy Coil Block | 34 |
-    | Supreme Engine Intake Casing | 8 |
-    | Enriched Naquadah Firebox Casing | 16 |
+    | ![](../../assets/textures/pack/kubejs/enderium_casing.png){align=center width=25} Thermal Fluctuation Proof Enderium Casing | 74 |
+    | ![](../../assets/textures/gtceu/icon/neutronium_frame.png){align=center width=25} Neutronium Frame | 32 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 32 positions (at least 22 casings) |
+    | ![](../../assets/textures/pack/kubejs/zalloy_coil_block.png){align=center width=25} Zalloy Coil Block | 34 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 8 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 16 |
 
 **Hatches and buses**
 

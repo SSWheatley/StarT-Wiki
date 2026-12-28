@@ -29,15 +29,15 @@ The Omega Pressure Heat Chamber is a boosted **Super Pressure Heat Chamber**.
 
     | Item | Amount |
     | --- | --- |
-    | Super Pressure Heat Chamber | 1 |
-    | <UIV>**UIV**</UIV> Circuit | 4 |
-    | Double Stellarium Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/super_pressure_heat_chamber.png){align=center width=25} Super Pressure Heat Chamber | 1 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/double_stellarium_plate.png){align=center width=25} Double Stellarium Plate | 1 |
     | Double Nyanium Plate | 1 |
-    | <UEV>**UEV**</UEV> Field Generator | 1 |
-    | UEPIC Chip | 288 |
+    | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 1 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 288 |
     | 1x Ancient Runicalium Wire | 48 |
     | Ancient-Netherite | 6,912 mB |
-    | Calamatium | 1,728 mB |
+    | ![](../../assets/textures/gtceu/fluids/calamatium.png){align=center width=25} Calamatium | 1,728 mB |
 
     **Time:** 240 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)
 
@@ -47,14 +47,14 @@ The Omega Pressure Heat Chamber is a boosted **Super Pressure Heat Chamber**.
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 72 |
-    | Reinforced Enriched Naquadah Machine Casing | 137 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 72 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 137 |
     | Void Frame | 48 |
-    | Extreme Temperature Smelting Casing | 48 positions |
-    | Enriched Naquadah Heat Escape Casing | 4 |
-    | Enriched Naquadah Pipe Casing | 12 |
-    | Ultra High Pressure and Temperature Resistant Signalum Casing | 48 |
-    | Enriched Naquadah Firebox Casing | 16 |
+    | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 48 positions |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_heat_escape_casing.png){align=center width=25} Enriched Naquadah Heat Escape Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/signalum_casing.png){align=center width=25} Ultra High Pressure and Temperature Resistant Signalum Casing | 48 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 16 |
 
 **Hatches and buses**
 

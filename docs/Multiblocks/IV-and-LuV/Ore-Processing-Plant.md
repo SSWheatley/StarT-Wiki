@@ -26,21 +26,21 @@ The Ore Processing Plant is the first ore machine that takes a **Parallel Hatch*
 
     | Item | Amount |
     | --- | --- |
-    | Tungsten Carbide Gear | 2 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | Tungsten Carbide Plate | 3 |
-    | <IV>**IV**</IV> Machine Hull | 1 |
-    | 1x Platinum Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_gear.png){align=center width=25} Tungsten Carbide Gear | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_plate.png){align=center width=25} Tungsten Carbide Plate | 3 |
+    | ![](../../assets/textures/gtceu/icon/iv_machine_hull.png){align=center width=25} <IV>**IV**</IV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Robust Tungstensteel Machine Casing | 52 positions |
-    | Tungstensteel Pipe Casing | 4 |
-    | Tungstensteel Gearbox Casing | 4 |
-    | Tungstensteel Firebox Casing | 12 |
-    | Bronze Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 52 positions |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_gearbox.png){align=center width=25} Tungstensteel Gearbox Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_firebox_casing.png){align=center width=25} Tungstensteel Firebox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/bronze_machine_casing.png){align=center width=25} Bronze Machine Casing | 4 |
 
 **Hatches and buses**
 

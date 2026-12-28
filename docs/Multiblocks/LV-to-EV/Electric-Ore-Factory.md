@@ -25,21 +25,21 @@ The Electric Ore Factory is the electric all-in-one **ore processing** machine. 
 
     | Item | Amount |
     | --- | --- |
-    | Bronze Gear | 2 |
-    | <LV>**LV**</LV> Circuit | 1 |
-    | Steel Plate | 3 |
-    | <LV>**LV**</LV> Machine Hull | 1 |
-    | 1x Tin Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/bronze_gear.png){align=center width=25} Bronze Gear | 2 |
+    | ![](../../assets/textures/pack/kubejs/lv_universal_circuit.png){align=center width=25} <LV>**LV**</LV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/steel_plate.png){align=center width=25} Steel Plate | 3 |
+    | ![](../../assets/textures/gtceu/icon/lv_machine_hull.png){align=center width=25} <LV>**LV**</LV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/tin_single_cable.png){align=center width=25} 1x Tin Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Solid Machine Casing | 52 positions |
-    | Steel Pipe Casing | 4 |
-    | Steel Gearbox Casing | 4 |
-    | Steel Firebox Casing | 12 |
-    | Bronze Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 52 positions |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/steel_gearbox.png){align=center width=25} Steel Gearbox Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/bronze_machine_casing.png){align=center width=25} Bronze Machine Casing | 4 |
 
 **Hatches and buses**
 

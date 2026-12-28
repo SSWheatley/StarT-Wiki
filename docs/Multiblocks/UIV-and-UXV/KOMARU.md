@@ -35,9 +35,9 @@ The K.O.M.A.R.U (Kaleidoscopically Omnipotent Mystically Ascendant Rift Umbilicu
     | Superior Particulate Isolation Nexus | 1 |
     | Ascendant Engraving Matrix | 1 |
     | Gravitational Compression Chamber | 1 |
-    | Komaru Gravitational Stabilisers | 8 |
-    | Komaru Rift Caller | 4 |
-    | Komaru Plating | 21 |
+    | ![](../../assets/textures/pack/kubejs/komaru_gravitational_stabilisers.png){align=center width=25} Komaru Gravitational Stabilisers | 8 |
+    | ![](../../assets/textures/pack/kubejs/komaru_rift_caller.png){align=center width=25} Komaru Rift Caller | 4 |
+    | ![](../../assets/textures/pack/kubejs/komaru_plating.png){align=center width=25} Komaru Plating | 21 |
     | Maxwell (Placeable Maxwell plush) | 1 |
     | Poomba (Placeable Maxwell plush) | 1 |
     | Mars (Placeable Maxwell plush) | 1 |
@@ -55,22 +55,22 @@ The K.O.M.A.R.U (Kaleidoscopically Omnipotent Mystically Ascendant Rift Umbilicu
 
     | Block | Amount |
     | --- | --- |
-    | Draconic-Assembly Grating | 5,751 positions |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 5,751 positions |
     | Primordial Shadowyrm Frame | 4,895 |
-    | Superdense Machine Casing | 3,620 |
-    | Draconicware Casing | 560 |
-    | Draco-Breath Resilient Fusion Glass | 1,896 |
-    | Reinforced Melodium Casing | 904 |
-    | Auxiliary Boosted Fusion Casing MK II | 1,349 |
-    | Abyssal Alloy Coil Block | 324 |
+    | ![](../../assets/textures/pack/kubejs/superdense_machine_casing.png){align=center width=25} Superdense Machine Casing | 3,620 |
+    | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 560 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 1,896 |
+    | ![](../../assets/textures/pack/kubejs/melodium_casing.png){align=center width=25} Reinforced Melodium Casing | 904 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_boosted_fusion_casing_mk2.png){align=center width=25} Auxiliary Boosted Fusion Casing MK II | 1,349 |
+    | ![](../../assets/textures/pack/kubejs/abyssal_alloy_coil_block.png){align=center width=25} Abyssal Alloy Coil Block | 324 |
     | <UIV>**UIV**</UIV> Rotor Holder | 24 |
-    | Draneko Casing | 1,512 |
-    | Superdense Assembly Control Casing | 984 |
-    | Advanced Fusion Coil | 2,338 |
-    | Abyssal Inductor Hull | 848 |
-    | Advanced Assembly Casing | 612 |
-    | Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 13 |
-    | Gravitationally Strained Stabilization Casing | 52 |
+    | ![](../../assets/textures/pack/kubejs/draneko_casing.png){align=center width=25} Draneko Casing | 1,512 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_control_casing.png){align=center width=25} Superdense Assembly Control Casing | 984 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 2,338 |
+    | ![](../../assets/textures/pack/kubejs/abyssal_inductor_hull.png){align=center width=25} Abyssal Inductor Hull | 848 |
+    | ![](../../assets/textures/pack/kubejs/advanced_assembly_casing.png){align=center width=25} Advanced Assembly Casing | 612 |
+    | ![](../../assets/textures/pack/kubejs/core_casing.png){align=center width=25} Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 13 |
+    | ![](../../assets/textures/pack/kubejs/gravitationally_strained_stabilization_casing.png){align=center width=25} Gravitationally Strained Stabilization Casing | 52 |
 
 **Hatches and buses**
 

@@ -26,19 +26,19 @@ The Large Centrifugal Unit is the big version of the **Centrifuge and Thermal Ce
 
     | Item | Amount |
     | --- | --- |
-    | Molybdenum Disilicide Spring | 2 |
-    | Huge Stainless Steel Fluid Pipe | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Centrifuge | 1 |
-    | <IV>**IV**</IV> Electric Motor | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_spring.png){align=center width=25} Molybdenum Disilicide Spring | 2 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_huge_fluid_pipe.png){align=center width=25} Huge Stainless Steel Fluid Pipe | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_centrifuge.png){align=center width=25} <IV>**IV**</IV> Centrifuge | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_motor.png){align=center width=25} <IV>**IV**</IV> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Vibration-Safe Casing | 57 positions (at least 40 casings) |
-    | Steel Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/vibration_safe_casing.png){align=center width=25} Vibration-Safe Casing | 57 positions (at least 40 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 4 |
 
 **Hatches and buses**
 

@@ -28,17 +28,17 @@ The Manifold Centrifuge runs **centrifuge recipes** the normal ones cannot, incl
 
     | Item | Amount |
     | --- | --- |
-    | <UHV>**UHV**</UHV> Machine Hull | 1 |
-    | <UHV>**UHV**</UHV> Circuit | 24 |
-    | UEPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/icon/uhv_machine_hull.png){align=center width=25} <UHV>**UHV**</UHV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 24 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 96 |
     | Double Thacoloy NQ-42X Plate | 18 |
-    | Large Neutronium Fluid Pipe | 16 |
-    | Pure Netherite Foil | 16 |
-    | <UHV>**UHV**</UHV> Super Magnetic Core | 6 |
-    | <UHV>**UHV**</UHV> Electric Pump | 4 |
-    | <UHV>**UHV**</UHV> Emitter | 6 |
-    | Polyether Ether Ketone | 4,000 mB |
-    | Utopian Akreyrium | 1,250 mB |
+    | ![](../../assets/textures/gtceu/icon/neutronium_large_fluid_pipe.png){align=center width=25} Large Neutronium Fluid Pipe | 16 |
+    | ![](../../assets/textures/gtceu/icon/pure_netherite_foil.png){align=center width=25} Pure Netherite Foil | 16 |
+    | ![](../../assets/textures/pack/kubejs/uhv_super_magnetic_core.png){align=center width=25} <UHV>**UHV**</UHV> Super Magnetic Core | 6 |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 4 |
+    | ![](../../assets/textures/gtceu/icon/uhv_emitter.png){align=center width=25} <UHV>**UHV**</UHV> Emitter | 6 |
+    | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 4,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 1,250 mB |
 
     **Time:** 120 s | **Power:** 491,520 EU/t (<UV>**UV**</UV>)
 
@@ -48,14 +48,14 @@ The Manifold Centrifuge runs **centrifuge recipes** the normal ones cannot, incl
 
     | Block | Amount |
     | --- | --- |
-    | Quake Proof Casing | 68 |
-    | Fusion Glass | 15 positions |
+    | ![](../../assets/textures/pack/kubejs/quake_proof_casing.png){align=center width=25} Quake Proof Casing | 68 |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 15 positions |
     | Thacoloy NQ-42X Frame | 40 |
-    | Vibration-Safe Casing | 17 |
-    | Reinforced Enriched Naquadah Machine Casing | 30 |
-    | <UV>**UV**</UV> Machine Casing | 12 |
-    | Enriched Naquadah Pipe Casing | 17 |
-    | Enriched Naquadah Gearbox Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/vibration_safe_casing.png){align=center width=25} Vibration-Safe Casing | 17 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 30 |
+    | ![](../../assets/textures/gtceu/icon/uv_machine_casing.png){align=center width=25} <UV>**UV**</UV> Machine Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 17 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_gearbox.png){align=center width=25} Enriched Naquadah Gearbox Casing | 8 |
 
 **Hatches and buses**
 

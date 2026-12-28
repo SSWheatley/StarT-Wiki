@@ -29,20 +29,20 @@ The Mechanical Sieve **sieves** blocks for you using power.
 
     | Item | Amount |
     | --- | --- |
-    | <ULV>**ULV**</ULV> Circuit | 2 |
+    | ![](../../assets/textures/pack/kubejs/ulv_universal_circuit.png){align=center width=25} <ULV>**ULV**</ULV> Circuit | 2 |
     | Sieve (any) | 1 |
-    | Brass Plate | 2 |
-    | <LV>**LV**</LV> Electric Piston | 1 |
-    | <LV>**LV**</LV> Electric Motor | 2 |
-    | <LV>**LV**</LV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/brass_plate.png){align=center width=25} Brass Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/lv_electric_piston.png){align=center width=25} <LV>**LV**</LV> Electric Piston | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_electric_motor.png){align=center width=25} <LV>**LV**</LV> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/lv_machine_hull.png){align=center width=25} <LV>**LV**</LV> Machine Hull | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Treated Wood Reinforced Casing | 56 positions |
-    | Treated Wood Frame | 28 |
-    | Treated Wood Reinforced Mesh | 9 |
+    | ![](../../assets/textures/pack/kubejs/treatedwood_casing.png){align=center width=25} Treated Wood Reinforced Casing | 56 positions |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_frame.png){align=center width=25} Treated Wood Frame | 28 |
+    | ![](../../assets/textures/pack/kubejs/meshblock.png){align=center width=25} Treated Wood Reinforced Mesh | 9 |
 
 **Hatches and buses**
 

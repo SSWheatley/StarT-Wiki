@@ -27,17 +27,17 @@ The Large Stone Barrel makes **pebbles, stones and lava**.
 
     | Item | Amount |
     | --- | --- |
-    | Stone | 4 |
-    | Treated Wood Stick | 2 |
-    | Wrought Iron Plate | 2 |
-    | Stone Barrel | 1 |
+    | ![](../../assets/textures/minecraft/icon/stone.png){align=center width=25} Stone | 4 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_rod.png){align=center width=25} Treated Wood Stick | 2 |
+    | ![](../../assets/textures/gtceu/icon/wrought_iron_plate.png){align=center width=25} Wrought Iron Plate | 2 |
+    | ![](../../assets/textures/exnihilosequentia/icon/stone_barrel.png){align=center width=25} Stone Barrel | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Stone | 23 positions |
-    | Stone Bricks | 9 |
+    | ![](../../assets/textures/minecraft/icon/stone.png){align=center width=25} Stone | 23 positions |
+    | ![](../../assets/textures/minecraft/icon/stone_bricks.png){align=center width=25} Stone Bricks | 9 |
 
 **Hatches and buses**
 

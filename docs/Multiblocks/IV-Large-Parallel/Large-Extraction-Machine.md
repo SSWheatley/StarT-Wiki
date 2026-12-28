@@ -26,20 +26,20 @@ The Large Extraction Machine is the big version of the **Extractor and Canner**.
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Electric Pump | 2 |
-    | Tempered Glass | 1 |
-    | <IV>**IV**</IV> Extractor | 1 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Canner | 1 |
-    | <IV>**IV**</IV> Electric Piston | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_extractor.png){align=center width=25} <IV>**IV**</IV> Extractor | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_canner.png){align=center width=25} <IV>**IV**</IV> Canner | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Watertight Casing | 41 positions (at least 25 casings) |
-    | Steel Pipe Casing | 2 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 41 positions (at least 25 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 2 |
 
 **Hatches and buses**
 

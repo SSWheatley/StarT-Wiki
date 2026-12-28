@@ -29,17 +29,17 @@ The Electric Blast Furnace (EBF) smelts the metals a furnace cannot, starting wi
 
     | Item | Amount |
     | --- | --- |
-    | Blast Furnace | 3 |
-    | <LV>**LV**</LV> Circuit | 3 |
-    | Heat Proof Invar Machine Casing | 1 |
-    | 1x Tin Cable | 2 |
+    | ![](../../assets/textures/minecraft/icon/blast_furnace.png){align=center width=25} Blast Furnace | 3 |
+    | ![](../../assets/textures/pack/kubejs/lv_universal_circuit.png){align=center width=25} <LV>**LV**</LV> Circuit | 3 |
+    | ![](../../assets/textures/gtceu/icon/heatproof_machine_casing.png){align=center width=25} Heat Proof Invar Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/tin_single_cable.png){align=center width=25} 1x Tin Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Heat Proof Invar Machine Casing | 16 positions (at least 9 casings) |
-    | Heating Coils (any type, all the same) | 16 |
+    | ![](../../assets/textures/gtceu/icon/heatproof_machine_casing.png){align=center width=25} Heat Proof Invar Machine Casing | 16 positions (at least 9 casings) |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 16 |
 
 **Hatches and buses**
 

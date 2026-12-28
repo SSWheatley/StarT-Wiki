@@ -32,16 +32,16 @@ Separates things: **sifter and centrifuge** recipes in one machine.
     | Item | Amount |
     | --- | --- |
     | Vastaqalloy CR-4200X Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 32 |
-    | <UIV>**UIV**</UIV> Centrifuge | 8 |
-    | <UIV>**UIV**</UIV> Thermal Centrifuge | 8 |
-    | <UIV>**UIV**</UIV> Sifter | 8 |
-    | Prisma-Helical Nucleus | 8 |
-    | <UIV>**UIV**</UIV> Electric Motor | 24 |
-    | <UIV>**UIV**</UIV> Sensor | 16 |
-    | <UIV>**UIV**</UIV> Transmission Assembly | 24 |
-    | <UIV>**UIV**</UIV> Emitter | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
+    | ![](../../assets/textures/gtceu/icon/uiv_centrifuge.png){align=center width=25} <UIV>**UIV**</UIV> Centrifuge | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_thermal_centrifuge.png){align=center width=25} <UIV>**UIV**</UIV> Thermal Centrifuge | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sifter.png){align=center width=25} <UIV>**UIV**</UIV> Sifter | 8 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_motor.png){align=center width=25} <UIV>**UIV**</UIV> Electric Motor | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_transmission_assembly.png){align=center width=25} <UIV>**UIV**</UIV> Transmission Assembly | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Vastaqalloy CR-4200X Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,16 +55,16 @@ Separates things: **sifter and centrifuge** recipes in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Tectonic Defiance Casing | 560 positions |
+    | ![](../../assets/textures/pack/kubejs/tectonic_defiance_casing.png){align=center width=25} Tectonic Defiance Casing | 560 positions |
     | Melastrium MOX Frame | 204 |
     | Threading Controller | 1 |
-    | Draconic-Assembly Grating | 72 |
-    | Draco-Breath Resilient Fusion Glass | 40 |
-    | Nyinsane Engine Intake Casing | 122 |
-    | Nyanium Pipe Casing | 114 |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 72 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 40 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 122 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 114 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
-    | Auxiliary Boosted Fusion Casing MK II | 40 |
-    | Advanced Fusion Coil | 32 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_boosted_fusion_casing_mk2.png){align=center width=25} Auxiliary Boosted Fusion Casing MK II | 40 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 32 |
 
 **Hatches and buses**
 

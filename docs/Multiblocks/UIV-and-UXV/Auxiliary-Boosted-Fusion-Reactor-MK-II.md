@@ -30,12 +30,12 @@ The second **auxiliary boosted** Fusion Reactor. It can run several fusion recip
 
     | Item | Amount |
     | --- | --- |
-    | Auxiliary Fusion Coil MK II | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 4 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk2.png){align=center width=25} Auxiliary Fusion Coil MK II | 1 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 4 |
     | Draconic Eye | 1 |
     | Double Abyssal Alloy Plate | 1 |
-    | <UEV>**UEV**</UEV> Field Generator | 2 |
-    | UIPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 2 |
+    | ![](../../assets/textures/pack/kubejs/uipic_chip.png){align=center width=25} UIPIC Chip | 96 |
     | 1x Rhenium Super-Composite Alloy Wire | 32 |
     | Naquadated Soldering Alloy | 1,152 mB |
     | Polonium-Bismide | 1,152 mB |
@@ -48,11 +48,11 @@ The second **auxiliary boosted** Fusion Reactor. It can run several fusion recip
 
     | Block | Amount |
     | --- | --- |
-    | Auxiliary Boosted Fusion Casing MK II | 145 positions |
-    | Draco-Breath Resilient Fusion Glass or Auxiliary Boosted Fusion Casing MK II | 66 |
-    | Advanced Fusion Coil | 20 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_boosted_fusion_casing_mk2.png){align=center width=25} Auxiliary Boosted Fusion Casing MK II | 145 positions |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass or Auxiliary Boosted Fusion Casing MK II | 66 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 20 |
     | Fusion Reflector | 36 |
-    | Auxiliary Fusion Coil MK II | 184 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk2.png){align=center width=25} Auxiliary Fusion Coil MK II | 184 |
 
 **Hatches and buses**
 

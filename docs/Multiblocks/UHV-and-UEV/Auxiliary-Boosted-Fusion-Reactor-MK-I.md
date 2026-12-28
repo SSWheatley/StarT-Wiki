@@ -31,15 +31,15 @@ The first **auxiliary boosted** Fusion Reactor. It can run several fusion recipe
 
     | Item | Amount |
     | --- | --- |
-    | Auxiliary Fusion Coil MK I | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 4 |
-    | Gravi-Star | 1 |
-    | Double Zircalloy 4 Plate | 1 |
-    | <UV>**UV**</UV> Field Generator | 2 |
-    | UEPIC Chip | 96 |
-    | 1x Ruthenium Trinium Americium Neutronate Wire | 32 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |
-    | Europium | 1,152 mB |
+    | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk1.png){align=center width=25} Auxiliary Fusion Coil MK I | 1 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/gravi_star.png){align=center width=25} Gravi-Star | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_zircalloy_4_plate.png){align=center width=25} Double Zircalloy 4 Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/uv_field_generator.png){align=center width=25} <UV>**UV**</UV> Field Generator | 2 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_single_wire.png){align=center width=25} 1x Ruthenium Trinium Americium Neutronate Wire | 32 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/europium.png){align=center width=25} Europium | 1,152 mB |
 
     **Time:** 82.5 s | **Power:** 1,966,080 EU/t (<UHV>**UHV**</UHV>)
 
@@ -49,11 +49,11 @@ The first **auxiliary boosted** Fusion Reactor. It can run several fusion recipe
 
     | Block | Amount |
     | --- | --- |
-    | Auxiliary Boosted Fusion Casing MK I | 129 positions |
-    | Reinforced Fusion Glass or Auxiliary Boosted Fusion Casing MK I | 58 |
-    | Fusion Coil Block | 12 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_boosted_fusion_casing_mk1.png){align=center width=25} Auxiliary Boosted Fusion Casing MK I | 129 positions |
+    | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass or Auxiliary Boosted Fusion Casing MK I | 58 |
+    | ![](../../assets/textures/gtceu/icon/fusion_coil.png){align=center width=25} Fusion Coil Block | 12 |
     | Fusion Reflector | 36 |
-    | Auxiliary Fusion Coil MK I | 120 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk1.png){align=center width=25} Auxiliary Fusion Coil MK I | 120 |
 
 **Hatches and buses**
 

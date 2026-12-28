@@ -27,24 +27,24 @@ The Enlarged gCrop Harvesting Plant is a bigger **gCrop harvester**. It takes al
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <EV>**EV**</EV> Field Generator | 1 |
-    | <EV>**EV**</EV> Emitter | 1 |
-    | <EV>**EV**</EV> Robot Arm | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_field_generator.png){align=center width=25} <EV>**EV**</EV> Field Generator | 1 |
+    | ![](../../assets/textures/gtceu/icon/ev_emitter.png){align=center width=25} <EV>**EV**</EV> Emitter | 1 |
+    | ![](../../assets/textures/gtceu/icon/ev_robot_arm.png){align=center width=25} <EV>**EV**</EV> Robot Arm | 1 |
     | <EV>**EV**</EV> gCrop Harvester | 1 |
-    | 1x Aluminium Cable | 1 |
-    | Double Titanium Tungsten Carbide Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/aluminium_single_cable.png){align=center width=25} 1x Aluminium Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_titanium_tungsten_carbide_plate.png){align=center width=25} Double Titanium Tungsten Carbide Plate | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Blue Steel Frame | 32 |
-    | Watertight Casing | 36 positions (at least 30 casings) |
-    | Laminated Glass | 47 |
-    | Soul Infused Casing | 10 |
-    | Farmland | 10 |
-    | Water | 5 |
+    | ![](../../assets/textures/gtceu/icon/blue_steel_frame.png){align=center width=25} Blue Steel Frame | 32 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 36 positions (at least 30 casings) |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 47 |
+    | ![](../../assets/textures/pack/kubejs/soul_infused_casing.png){align=center width=25} Soul Infused Casing | 10 |
+    | ![](../../assets/textures/minecraft/icon/farmland.png){align=center width=25} Farmland | 10 |
+    | ![](../../assets/textures/minecraft/fluids/water.png){align=center width=25} Water | 5 |
 
 **Hatches and buses**
 

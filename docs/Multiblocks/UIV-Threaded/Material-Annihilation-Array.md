@@ -32,16 +32,16 @@ Takes things apart: **ore processing, arc furnace and macerator** recipes in one
     | Item | Amount |
     | --- | --- |
     | Zeroidic Trinate-steel Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 32 |
-    | <UIV>**UIV**</UIV> Macerator | 8 |
-    | <UIV>**UIV**</UIV> Arc Furnace | 8 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
+    | ![](../../assets/textures/gtceu/icon/uiv_macerator.png){align=center width=25} <UIV>**UIV**</UIV> Macerator | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_arc_furnace.png){align=center width=25} <UIV>**UIV**</UIV> Arc Furnace | 8 |
     | Bulk Ore Processing Array | 16 |
-    | Prisma-Helical Nucleus | 8 |
-    | <UIV>**UIV**</UIV> Electric Piston | 24 |
-    | <UIV>**UIV**</UIV> Conveyor Module | 16 |
-    | <UIV>**UIV**</UIV> Super Magnetic Core | 24 |
-    | <UIV>**UIV**</UIV> Robot Arm | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_piston.png){align=center width=25} <UIV>**UIV**</UIV> Electric Piston | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_super_magnetic_core.png){align=center width=25} <UIV>**UIV**</UIV> Super Magnetic Core | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Zeroidic Trinate-steel Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Tungsten Disulfide | 285,964 mB |
@@ -55,13 +55,13 @@ Takes things apart: **ore processing, arc furnace and macerator** recipes in one
 
     | Block | Amount |
     | --- | --- |
-    | Absolute Annihilation Casing | 1,090 positions |
-    | Nyanium Pipe Casing | 113 |
-    | Nyanium Gearbox Casing | 140 |
-    | Absolute Annihilators | 75 |
+    | ![](../../assets/textures/pack/kubejs/absolute_annihilation_casing.png){align=center width=25} Absolute Annihilation Casing | 1,090 positions |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 113 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_gearbox.png){align=center width=25} Nyanium Gearbox Casing | 140 |
+    | ![](../../assets/textures/pack/kubejs/absolute_annihilators.png){align=center width=25} Absolute Annihilators | 75 |
     | Zeroidic Trinate-steel Frame | 123 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
-    | Atomic Convergence Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/atomic_convergence_casing.png){align=center width=25} Atomic Convergence Casing | 4 |
     | Threading Controller | 1 |
 
 **Hatches and buses**

@@ -31,16 +31,16 @@ The Compact Assembly Line is a boosted **Assembly Line**.
 
     | Item | Amount |
     | --- | --- |
-    | Assembly Line | 4 |
-    | <UHV>**UHV**</UHV> Circuit | 8 |
-    | <UV>**UV**</UV> Robot Arm | 8 |
-    | <UHV>**UHV**</UHV> Electric Pump | 2 |
-    | Fine Trinaquadalloy Wire | 32 |
-    | Pure Netherite Screw | 16 |
-    | UHPIC Chip | 96 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 14,688 mB |
+    | ![](../../assets/textures/gtceu/icon/assembly_line.png){align=center width=25} Assembly Line | 4 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 8 |
+    | ![](../../assets/textures/gtceu/icon/uv_robot_arm.png){align=center width=25} <UV>**UV**</UV> Robot Arm | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/fine_trinaquadalloy_wire.png){align=center width=25} Fine Trinaquadalloy Wire | 32 |
+    | ![](../../assets/textures/gtceu/icon/pure_netherite_screw.png){align=center width=25} Pure Netherite Screw | 16 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 14,688 mB |
     | Tungsten Disulfide | 9,504 mB |
-    | Naquadria | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/naquadria.png){align=center width=25} Naquadria | 1,152 mB |
 
     **Time:** 75 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
 
@@ -50,14 +50,14 @@ The Compact Assembly Line is a boosted **Assembly Line**.
 
     | Block | At the smallest size | Each extra slice |
     | --- | --- | --- |
-    | Superdense Machine Casing | 37 positions | 4 |
-    | Fusion Glass | 6 | 2 |
-    | Superdense Assembly Machine Casing | 5 | 1 |
-    | Superdense Assembly Control Casing | 6 | 2 |
-    | Superconducting Coil Block | 3 | 1 |
-    | Input Bus | 4 | 1 |
-    | Output Bus | 1 | - |
-    | Assembly Line Grating | 12 | 4 |
+    | ![](../../assets/textures/pack/kubejs/superdense_machine_casing.png){align=center width=25} Superdense Machine Casing | 37 positions | 4 |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 6 | 2 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_machine_casing.png){align=center width=25} Superdense Assembly Machine Casing | 5 | 1 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_control_casing.png){align=center width=25} Superdense Assembly Control Casing | 6 | 2 |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 3 | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_input_bus.png){align=center width=25} Input Bus | 4 | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_output_bus.png){align=center width=25} Output Bus | 1 | - |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 12 | 4 |
 
 **Hatches and buses**
 

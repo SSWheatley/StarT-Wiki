@@ -30,17 +30,17 @@ The Multi Smelter runs a **lot of furnace or alloy recipes at once**.
 
     | Item | Amount |
     | --- | --- |
-    | Furnace | 3 |
-    | <HV>**HV**</HV> Circuit | 3 |
-    | Heat Proof Invar Machine Casing | 1 |
-    | 1x Copper Cable | 2 |
+    | ![](../../assets/textures/minecraft/icon/furnace.png){align=center width=25} Furnace | 3 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 3 |
+    | ![](../../assets/textures/gtceu/icon/heatproof_machine_casing.png){align=center width=25} Heat Proof Invar Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/copper_single_cable.png){align=center width=25} 1x Copper Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Heat Proof Invar Machine Casing | 16 positions (at least 9 casings) |
-    | Heating Coils (any type, all the same) | 8 |
+    | ![](../../assets/textures/gtceu/icon/heatproof_machine_casing.png){align=center width=25} Heat Proof Invar Machine Casing | 16 positions (at least 9 casings) |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 8 |
 
 **Hatches and buses**
 

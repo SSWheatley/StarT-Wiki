@@ -31,19 +31,19 @@ The Hellfire Alloy Materializer is an **Alloy Blast Smelter with Parallel Hatche
 
     | Item | Amount |
     | --- | --- |
-    | <UHV>**UHV**</UHV> Alloy Smelter | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 12 |
-    | <UHV>**UHV**</UHV> Field Generator | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_alloy_smelter.png){align=center width=25} <UHV>**UHV**</UHV> Alloy Smelter | 1 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 12 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 8 |
     | Dense Ancient-Netherite Plate | 6 |
-    | <UHV>**UHV**</UHV> Robot Arm | 4 |
-    | <UHV>**UHV**</UHV> Fluid Regulator | 12 |
-    | 4x Ruthenium Trinium Americium Neutronate Wire | 12 |
+    | ![](../../assets/textures/gtceu/icon/uhv_robot_arm.png){align=center width=25} <UHV>**UHV**</UHV> Robot Arm | 4 |
+    | ![](../../assets/textures/gtceu/icon/uhv_fluid_regulator.png){align=center width=25} <UHV>**UHV**</UHV> Fluid Regulator | 12 |
+    | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_quadruple_wire.png){align=center width=25} 4x Ruthenium Trinium Americium Neutronate Wire | 12 |
     | Calamatium Rotor | 4 |
     | Cerium Tritelluride Spring | 4 |
     | Calamatium Screw | 8 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 13,824 mB |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 13,824 mB |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 10,368 mB |
-    | Utopian Akreyrium | 12,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 12,000 mB |
     | Perfluoroelastomer Rubber | 8,640 mB |
 
     **Time:** 90 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)
@@ -54,15 +54,15 @@ The Hellfire Alloy Materializer is an **Alloy Blast Smelter with Parallel Hatche
 
     | Block | Amount |
     | --- | --- |
-    | Reinforced Brimstone Casing | 120 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_brimstone_casing.png){align=center width=25} Reinforced Brimstone Casing | 120 |
     | Enriched Estalt Frame | 312 |
-    | Extreme Temperature Smelting Casing | 918 positions (at least 898 casings) |
-    | Enriched Naquadah Firebox Casing | 124 |
-    | Enriched Naquadah Pipe Casing | 213 |
-    | Supreme Engine Intake Casing | 129 |
-    | Heating Coils (any type, all the same) | 147 |
-    | Enriched Naquadah Heat Escape Casing | 68 |
-    | Reinforced Enriched Naquadah Machine Casing | 48 |
+    | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 918 positions (at least 898 casings) |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 124 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 213 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 129 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 147 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_heat_escape_casing.png){align=center width=25} Enriched Naquadah Heat Escape Casing | 68 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 48 |
 
 **Hatches and buses**
 

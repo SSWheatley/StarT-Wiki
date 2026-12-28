@@ -25,15 +25,15 @@ The Heat Chamber uses extreme heat to **purify materials** and run hot reactions
 
     | Item | Amount |
     | --- | --- |
-    | Europium Frame | 1 |
-    | <UV>**UV**</UV> Circuit | 4 |
-    | Double Trinaquadalloy Plate | 1 |
-    | Double Duranium Plate | 1 |
-    | <ZPM>**ZPM**</ZPM> Field Generator | 1 |
-    | UHPIC Chip | 96 |
-    | 1x Dragonsteel Wire | 48 |
-    | HSS-S | 6,912 mB |
-    | Niobium Nitride | 1,728 mB |
+    | ![](../../assets/textures/gtceu/icon/europium_frame.png){align=center width=25} Europium Frame | 1 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/double_trinaquadalloy_plate.png){align=center width=25} Double Trinaquadalloy Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_duranium_plate.png){align=center width=25} Double Duranium Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/zpm_field_generator.png){align=center width=25} <ZPM>**ZPM**</ZPM> Field Generator | 1 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/icon/dragonsteel_single_wire.png){align=center width=25} 1x Dragonsteel Wire | 48 |
+    | ![](../../assets/textures/gtceu/fluids/hsss.png){align=center width=25} HSS-S | 6,912 mB |
+    | ![](../../assets/textures/gtceu/fluids/niobium_nitride.png){align=center width=25} Niobium Nitride | 1,728 mB |
 
     **Time:** 120 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -43,15 +43,15 @@ The Heat Chamber uses extreme heat to **purify materials** and run hot reactions
 
     | Block | Amount |
     | --- | --- |
-    | Thermal Fluctuation Proof Enderium Casing | 328 |
-    | High Temperature Smelting Casing | 95 positions |
-    | Heat Vent | 40 |
-    | Enriched Naquadah Pipe Casing | 77 |
+    | ![](../../assets/textures/pack/kubejs/enderium_casing.png){align=center width=25} Thermal Fluctuation Proof Enderium Casing | 328 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 95 positions |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 40 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 77 |
     | Rhodium Plated Palladium Frame | 48 |
-    | Enriched Naquadah Firebox Casing | 32 |
-    | Supreme Engine Intake Casing | 24 |
-    | Reinforced Enriched Naquadah Machine Casing | 16 |
-    | Naquadah Coil Block | 36 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 32 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 24 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 16 |
+    | ![](../../assets/textures/gtceu/icon/naquadah_coil_block.png){align=center width=25} Naquadah Coil Block | 36 |
 
 **Hatches and buses**
 

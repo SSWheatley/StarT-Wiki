@@ -29,15 +29,15 @@ The Runic Inscriber and Manifold Manipulator writes **runes on top of each other
     | Item | Amount |
     | --- | --- |
     | Void Frame | 1 |
-    | <UHV>**UHV**</UHV> Electric Piston | 8 |
-    | <UHV>**UHV**</UHV> Emitter | 16 |
-    | <UHV>**UHV**</UHV> Fluid Regulator | 2 |
-    | <UEV>**UEV**</UEV> Circuit | 4 |
-    | <UHV>**UHV**</UHV> Field Generator | 8 |
-    | UEPIC Chip | 128 |
-    | HSS-E | 25,920 mB |
-    | HSS-G | 25,920 mB |
-    | HSS-S | 25,920 mB |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_piston.png){align=center width=25} <UHV>**UHV**</UHV> Electric Piston | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_emitter.png){align=center width=25} <UHV>**UHV**</UHV> Emitter | 16 |
+    | ![](../../assets/textures/gtceu/icon/uhv_fluid_regulator.png){align=center width=25} <UHV>**UHV**</UHV> Fluid Regulator | 2 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 8 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 128 |
+    | ![](../../assets/textures/gtceu/fluids/hsse.png){align=center width=25} HSS-E | 25,920 mB |
+    | ![](../../assets/textures/gtceu/fluids/hssg.png){align=center width=25} HSS-G | 25,920 mB |
+    | ![](../../assets/textures/gtceu/fluids/hsss.png){align=center width=25} HSS-S | 25,920 mB |
 
     **Time:** 270 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
 
@@ -47,17 +47,17 @@ The Runic Inscriber and Manifold Manipulator writes **runes on top of each other
 
     | Block | Amount |
     | --- | --- |
-    | Structurally Integral Stellarium Casing | 264 positions |
+    | ![](../../assets/textures/pack/kubejs/stellarium_casing.png){align=center width=25} Structurally Integral Stellarium Casing | 264 positions |
     | Void Frame | 88 |
-    | Reinforced Enriched Naquadah Machine Casing | 349 |
-    | Supreme Engine Intake Casing | 76 |
-    | Enriched Naquadah Pipe Casing | 126 |
-    | Enriched Naquadah Heat Escape Casing | 44 |
-    | Reinforced Fusion Glass | 22 |
-    | Infusion Enhanced Ancient Runicalium Casing | 96 |
-    | Fusion Coil Block | 10 |
-    | Dragonsteel Glass | 2 |
-    | Keelagraver Manipulator & Acuancentrator Capable Runicalium Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 349 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 76 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 126 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_heat_escape_casing.png){align=center width=25} Enriched Naquadah Heat Escape Casing | 44 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass | 22 |
+    | ![](../../assets/textures/pack/kubejs/ancient_runicalium_casing.png){align=center width=25} Infusion Enhanced Ancient Runicalium Casing | 96 |
+    | ![](../../assets/textures/gtceu/icon/fusion_coil.png){align=center width=25} Fusion Coil Block | 10 |
+    | ![](../../assets/textures/thermal_extra/icon/dragonsteel_glass.png){align=center width=25} Dragonsteel Glass | 2 |
+    | ![](../../assets/textures/pack/kubejs/inscribe_casing.png){align=center width=25} Keelagraver Manipulator & Acuancentrator Capable Runicalium Casing | 1 |
 
 **Hatches and buses**
 

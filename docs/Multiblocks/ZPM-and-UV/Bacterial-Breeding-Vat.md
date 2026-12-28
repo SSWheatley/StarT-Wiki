@@ -30,13 +30,13 @@ The Bacterial Breeding Vat **copies bacteria** and makes mutated versions with d
 
     | Item | Amount |
     | --- | --- |
-    | <UV>**UV**</UV> Machine Hull | 1 |
-    | <UV>**UV**</UV> Electric Pump | 4 |
-    | Melodium Rotor | 4 |
-    | <UV>**UV**</UV> Fluid Regulator | 2 |
-    | <UV>**UV**</UV> Circuit | 4 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 1,872 mB |
-    | Naquadria | 576 mB |
+    | ![](../../assets/textures/gtceu/icon/uv_machine_hull.png){align=center width=25} <UV>**UV**</UV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/uv_electric_pump.png){align=center width=25} <UV>**UV**</UV> Electric Pump | 4 |
+    | ![](../../assets/textures/gtceu/icon/melodium_rotor.png){align=center width=25} Melodium Rotor | 4 |
+    | ![](../../assets/textures/gtceu/icon/uv_fluid_regulator.png){align=center width=25} <UV>**UV**</UV> Fluid Regulator | 2 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 1,872 mB |
+    | ![](../../assets/textures/gtceu/fluids/naquadria.png){align=center width=25} Naquadria | 576 mB |
 
     **Time:** 60 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -46,13 +46,13 @@ The Bacterial Breeding Vat **copies bacteria** and makes mutated versions with d
 
     | Block | Amount |
     | --- | --- |
-    | Enriched Naquadah Firebox Casing | 48 |
-    | Trinaquadalloy Frame | 64 |
-    | Reinforced Enriched Naquadah Machine Casing | 142 |
-    | PEEK Casing | 179 positions (at least 164 casings) |
-    | Molybdenum Disilicide Coil Block | 16 |
-    | Chemically Inert PTFE Machine Casing | 21 |
-    | Fusion Glass | 21 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 48 |
+    | ![](../../assets/textures/gtceu/icon/trinaquadalloy_frame.png){align=center width=25} Trinaquadalloy Frame | 64 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 142 |
+    | ![](../../assets/textures/pack/kubejs/peek_casing.png){align=center width=25} PEEK Casing | 179 positions (at least 164 casings) |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 16 |
+    | ![](../../assets/textures/gtceu/icon/inert_machine_casing.png){align=center width=25} Chemically Inert PTFE Machine Casing | 21 |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 21 |
 
 **Hatches and buses**
 

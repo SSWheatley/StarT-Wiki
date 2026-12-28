@@ -41,9 +41,9 @@ The Auroric Vacuum Isolation Reactor is the **vacuum chemistry** machine with Pa
     | --- | --- |
     | Primordial Shadowyrm Frame | 8 |
     | Dual-Chambered Vacuum Complex | 4 |
-    | <UIV>**UIV**</UIV> Circuit | 4 |
-    | <UIV>**UIV**</UIV> Electric Pump | 16 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_pump.png){align=center width=25} <UIV>**UIV**</UIV> Electric Pump | 16 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
     | Quadruple Nyanium Fluid Pipe | 16 |
     | Huge Nyanium Fluid Pipe | 4 |
     | Naquadated Soldering Alloy | 9,216 mB |
@@ -59,15 +59,15 @@ The Auroric Vacuum Isolation Reactor is the **vacuum chemistry** machine with Pa
     | Block | Amount |
     | --- | --- |
     | Primordial Shadowyrm Frame | 156 |
-    | Aberration Casing | 847 |
-    | Absolute Annihilation Casing | 500 positions |
-    | Draco-Breath Resilient Fusion Glass | 66 |
-    | Nyanium Heat Escape Casing | 3 |
-    | Meowgnificent Nyanium Machine Casing | 56 |
+    | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 847 |
+    | ![](../../assets/textures/pack/kubejs/absolute_annihilation_casing.png){align=center width=25} Absolute Annihilation Casing | 500 positions |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 66 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 3 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 56 |
     | Vacuum Pumps (all the same tier) | 8 |
-    | Rhenotax Coil | 16 |
-    | Nyanium Pipe Casing | 50 |
-    | Nyinsane Engine Intake Casing | 5 |
+    | ![](../../assets/textures/pack/kubejs/rhenotax_coil.png){align=center width=25} Rhenotax Coil | 16 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 50 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 5 |
 
 **Hatches and buses**
 

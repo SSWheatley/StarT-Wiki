@@ -25,20 +25,20 @@ The Industrial Fishery catches **fish** in bulk.
 
     | Item | Amount |
     | --- | --- |
-    | 1x Tungsten Cable | 2 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Robot Arm | 2 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_single_cable.png){align=center width=25} 1x Tungsten Cable | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_robot_arm.png){align=center width=25} <IV>**IV**</IV> Robot Arm | 2 |
     | <IV>**IV**</IV> Fisher | 1 |
-    | <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Blue Steel Frame | 32 |
-    | Clean Stainless Steel Casing | 116 positions |
-    | Water | 84 |
-    | Laminated Glass | 21 |
+    | ![](../../assets/textures/gtceu/icon/blue_steel_frame.png){align=center width=25} Blue Steel Frame | 32 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 116 positions |
+    | ![](../../assets/textures/minecraft/fluids/water.png){align=center width=25} Water | 84 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 21 |
 
 **Hatches and buses**
 

@@ -30,15 +30,15 @@ The Ultra Barrel is the best barrel. It has **Boosting, Bulking and Parallel Hat
 
     | Item | Amount |
     | --- | --- |
-    | <UV>**UV**</UV> Robot Arm | 8 |
-    | <UV>**UV**</UV> Electric Pump | 16 |
-    | <UHV>**UHV**</UHV> Circuit | 4 |
-    | <UV>**UV**</UV> Circuit | 16 |
-    | Tritanium Gear | 16 |
-    | 1x Enriched Naquadah Trinium Europium Duranide Wire | 64 |
-    | Polyether Ether Ketone | 2,304 mB |
-    | Soldering Alloy | 1,152 mB |
-    | Lubricant | 576 mB |
+    | ![](../../assets/textures/gtceu/icon/uv_robot_arm.png){align=center width=25} <UV>**UV**</UV> Robot Arm | 8 |
+    | ![](../../assets/textures/gtceu/icon/uv_electric_pump.png){align=center width=25} <UV>**UV**</UV> Electric Pump | 16 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 4 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 16 |
+    | ![](../../assets/textures/gtceu/icon/tritanium_gear.png){align=center width=25} Tritanium Gear | 16 |
+    | ![](../../assets/textures/gtceu/icon/enriched_naquadah_trinium_europium_duranide_single_wire.png){align=center width=25} 1x Enriched Naquadah Trinium Europium Duranide Wire | 64 |
+    | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 2,304 mB |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/lubricant.png){align=center width=25} Lubricant | 576 mB |
 
     **Time:** 100 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
 
@@ -48,12 +48,12 @@ The Ultra Barrel is the best barrel. It has **Boosting, Bulking and Parallel Hat
 
     | Block | Amount |
     | --- | --- |
-    | Polycarbonate Casing | 88 positions (at least 10 casings) |
-    | Reinforced Enriched Naquadah Machine Casing | 197 |
-    | Enriched Naquadah Firebox Casing | 24 |
-    | Sterilizing Filter Casing | 12 |
-    | Reinforced Fusion Glass | 12 |
-    | Enriched Naquadah Pipe Casing | 13 |
+    | ![](../../assets/textures/pack/kubejs/polycarbonate_casing.png){align=center width=25} Polycarbonate Casing | 88 positions (at least 10 casings) |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 197 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 24 |
+    | ![](../../assets/textures/gtceu/icon/sterilizing_filter_casing.png){align=center width=25} Sterilizing Filter Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass | 12 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 13 |
 
 **Hatches and buses**
 

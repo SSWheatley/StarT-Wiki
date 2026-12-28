@@ -28,10 +28,10 @@ The Rimula Extraction Unit pulls **riftic materials** out of the rift. It is a *
 
     | Item | Amount |
     | --- | --- |
-    | Komaru Plating | 2 |
-    | Komaru Rift Caller | 4 |
-    | <UIV>**UIV**</UIV> Sensor | 6 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 4 |
+    | ![](../../assets/textures/pack/kubejs/komaru_plating.png){align=center width=25} Komaru Plating | 2 |
+    | ![](../../assets/textures/pack/kubejs/komaru_rift_caller.png){align=center width=25} Komaru Rift Caller | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 6 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 4 |
     | Neutrindium Soldering Alloy | 17,280 mB |
     | Pure Dragon Breath | 75,000 mB |
     | Borealic Concentrate | 3,456 mB |
@@ -47,11 +47,11 @@ The Rimula Extraction Unit pulls **riftic materials** out of the rift. It is a *
 
     | Block | Amount |
     | --- | --- |
-    | Primordial Ware Casing | 22 positions |
-    | Superdense Assembly Control Casing | 1 |
-    | Primordial Assembly Grating | 7 |
-    | Draco-Breath Resilient Fusion Glass | 2 |
-    | Advanced Fusion Coil | 2 |
+    | ![](../../assets/textures/pack/kubejs/primordial_ware_casing.png){align=center width=25} Primordial Ware Casing | 22 positions |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_control_casing.png){align=center width=25} Superdense Assembly Control Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/primordial_assembly_grating.png){align=center width=25} Primordial Assembly Grating | 7 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 2 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 2 |
 
 **Hatches and buses**
 

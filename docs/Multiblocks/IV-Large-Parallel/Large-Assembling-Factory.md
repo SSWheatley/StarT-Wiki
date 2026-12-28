@@ -29,18 +29,18 @@ The Large Assembling Factory is the big version of the **Assembler**. It takes a
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Robot Arm | 2 |
-    | 1x Platinum Cable | 2 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Assembler | 1 |
-    | <IV>**IV**</IV> Conveyor Module | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_robot_arm.png){align=center width=25} <IV>**IV**</IV> Robot Arm | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_assembler.png){align=center width=25} <IV>**IV**</IV> Assembler | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_conveyor_module.png){align=center width=25} <IV>**IV**</IV> Conveyor Module | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Large-Scale Assembler Casing | 62 positions (at least 40 casings) |
-    | Tempered Glass | 9 |
+    | ![](../../assets/textures/gtceu/icon/large_scale_assembler_casing.png){align=center width=25} Large-Scale Assembler Casing | 62 positions (at least 40 casings) |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 9 |
 
 **Hatches and buses**
 

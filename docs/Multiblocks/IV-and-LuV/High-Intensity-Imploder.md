@@ -29,22 +29,22 @@ The High Intensity Imploder runs a lot of **implosion** recipes at once.
 
     | Item | Amount |
     | --- | --- |
-    | Dense Obsidian Plate | 2 |
-    | Industrial TNT | 1 |
-    | <LuV>**LuV**</LuV> Circuit | 2 |
-    | Implosion Compressor | 1 |
-    | 2x Niobium Titanium Cable | 2 |
-    | <IV>**IV**</IV> Electric Piston | 1 |
+    | ![](../../assets/textures/gtceu/icon/dense_obsidian_plate.png){align=center width=25} Dense Obsidian Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/industrial_tnt.png){align=center width=25} Industrial TNT | 1 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/implosion_compressor.png){align=center width=25} Implosion Compressor | 1 |
+    | ![](../../assets/textures/gtceu/icon/niobium_titanium_double_cable.png){align=center width=25} 2x Niobium Titanium Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Steel Firebox Casing | 24 |
-    | Stress Proof Casing | 58 positions (at least 5 casings) |
-    | Stainless Steel Frame | 12 |
-    | Heating Coils (any type, all the same) | 3 |
-    | Steel Pipe Casing | 20 |
+    | ![](../../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 24 |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 58 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_frame.png){align=center width=25} Stainless Steel Frame | 12 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 3 |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 20 |
 
 **Hatches and buses**
 

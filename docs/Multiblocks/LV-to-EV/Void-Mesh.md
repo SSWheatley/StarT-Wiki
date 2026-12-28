@@ -23,16 +23,16 @@ The Void Mesh catches **mystical essence** from the void winds. The essence is u
 
     | Item | Amount |
     | --- | --- |
-    | Steel Plate | 4 |
-    | String Mesh | 4 |
-    | <MV>**MV**</MV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/steel_plate.png){align=center width=25} Steel Plate | 4 |
+    | ![](../../assets/textures/exnihilosequentia/icon/string_mesh.png){align=center width=25} String Mesh | 4 |
+    | ![](../../assets/textures/pack/kubejs/mv_universal_circuit.png){align=center width=25} <MV>**MV**</MV> Circuit | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Solid Machine Casing | 16 positions (at least 4 casings) |
-    | Treated Wood Reinforced Mesh | 12 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 16 positions (at least 4 casings) |
+    | ![](../../assets/textures/pack/kubejs/meshblock.png){align=center width=25} Treated Wood Reinforced Mesh | 12 |
 
 **Hatches and buses**
 

@@ -30,15 +30,15 @@ The third Fusion Reactor.
 
     | Item | Amount |
     | --- | --- |
-    | Fusion Coil Block | 1 |
-    | <UHV>**UHV**</UHV> Circuit | 4 |
-    | Quantum Star | 1 |
-    | Double Americium 245 Plate | 1 |
-    | <ZPM>**ZPM**</ZPM> Field Generator | 2 |
-    | UHPIC Chip | 128 |
-    | 1x Enriched Naquadah Trinium Europium Duranide Wire | 32 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |
-    | Yttrium Barium Cuprate | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/fusion_coil.png){align=center width=25} Fusion Coil Block | 1 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/quantum_star.png){align=center width=25} Quantum Star | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_americium_plate.png){align=center width=25} Double Americium 245 Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/zpm_field_generator.png){align=center width=25} <ZPM>**ZPM**</ZPM> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 128 |
+    | ![](../../assets/textures/gtceu/icon/enriched_naquadah_trinium_europium_duranide_single_wire.png){align=center width=25} 1x Enriched Naquadah Trinium Europium Duranide Wire | 32 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/yttrium_barium_cuprate.png){align=center width=25} Yttrium Barium Cuprate | 1,152 mB |
 
     **Time:** 75 s | **Power:** 491,520 EU/t (<UV>**UV**</UV>)
 
@@ -48,9 +48,9 @@ The third Fusion Reactor.
 
     | Block | Amount |
     | --- | --- |
-    | Fusion Machine Casing MK III | 96 positions |
-    | Reinforced Fusion Glass or Fusion Machine Casing MK III | 31 |
-    | Fusion Coil Block | 4 |
+    | ![](../../assets/textures/gtceu/icon/fusion_casing_mk3.png){align=center width=25} Fusion Machine Casing MK III | 96 positions |
+    | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass or Fusion Machine Casing MK III | 31 |
+    | ![](../../assets/textures/gtceu/icon/fusion_coil.png){align=center width=25} Fusion Coil Block | 4 |
     | Fusion Reflector | 28 |
 
 **Hatches and buses**

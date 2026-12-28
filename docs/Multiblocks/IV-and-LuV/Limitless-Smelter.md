@@ -29,18 +29,18 @@ The Limitless Smelter is the upgrade to the Multi Smelter. It also does blasting
 
     | Item | Amount |
     | --- | --- |
-    | Multi Smelter | 3 |
-    | <LuV>**LuV**</LuV> Circuit | 3 |
-    | High Temperature Smelting Casing | 1 |
-    | 1x Tungsten Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/multi_smelter.png){align=center width=25} Multi Smelter | 3 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 3 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_single_cable.png){align=center width=25} 1x Tungsten Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Tungsten Frame | 24 |
-    | High Temperature Smelting Casing | 48 positions |
-    | Heating Coils (any type, all the same) | 24 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_frame.png){align=center width=25} Tungsten Frame | 24 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 48 positions |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 24 |
 
 **Hatches and buses**
 

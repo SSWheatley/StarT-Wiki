@@ -32,15 +32,15 @@ The Chambered Alloy Transmuter is a boosted **Alloy Blast Smelter**.
 
     | Item | Amount |
     | --- | --- |
-    | <ZPM>**ZPM**</ZPM> Alloy Smelter | 1 |
-    | <ZPM>**ZPM**</ZPM> Circuit | 2 |
-    | Double Naquadah Plate | 2 |
-    | <ZPM>**ZPM**</ZPM> Emitter | 2 |
-    | Europium Spring | 4 |
-    | 1x Vanadium Gallium Cable | 8 |
-    | Naquadria Screw | 4 |
-    | Soldering Alloy | 1,008 mB |
-    | Polybenzimidazole | 432 mB |
+    | ![](../../assets/textures/gtceu/icon/zpm_alloy_smelter.png){align=center width=25} <ZPM>**ZPM**</ZPM> Alloy Smelter | 1 |
+    | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/double_naquadah_plate.png){align=center width=25} Double Naquadah Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/zpm_emitter.png){align=center width=25} <ZPM>**ZPM**</ZPM> Emitter | 2 |
+    | ![](../../assets/textures/gtceu/icon/europium_spring.png){align=center width=25} Europium Spring | 4 |
+    | ![](../../assets/textures/gtceu/icon/vanadium_gallium_single_cable.png){align=center width=25} 1x Vanadium Gallium Cable | 8 |
+    | ![](../../assets/textures/gtceu/icon/naquadria_screw.png){align=center width=25} Naquadria Screw | 4 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,008 mB |
+    | ![](../../assets/textures/gtceu/fluids/polybenzimidazole.png){align=center width=25} Polybenzimidazole | 432 mB |
 
     **Time:** 20 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -50,12 +50,12 @@ The Chambered Alloy Transmuter is a boosted **Alloy Blast Smelter**.
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 99 positions (at least 5 casings) |
-    | Tungsten Frame | 48 |
-    | Heat Vent | 96 |
-    | Heating Coils (any type, all the same) | 76 |
-    | Enriched Naquadah Pipe Casing | 98 |
-    | Supreme Engine Intake Casing | 16 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 99 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/tungsten_frame.png){align=center width=25} Tungsten Frame | 48 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 96 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 76 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 98 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 16 |
 
 **Hatches and buses**
 

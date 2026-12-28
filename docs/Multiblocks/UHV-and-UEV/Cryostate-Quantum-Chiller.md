@@ -31,15 +31,15 @@ The Cryostate Quantum Chiller is the best **freezer**, with recipes that cool to
     | Item | Amount |
     | --- | --- |
     | Isovol Frame | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 12 |
-    | <UHV>**UHV**</UHV> High Strength Panel | 32 |
-    | Huge Neutronium Fluid Pipe | 8 |
-    | <UHV>**UHV**</UHV> Field Generator | 32 |
-    | <UHV>**UHV**</UHV> Electric Pump | 24 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 12 |
+    | ![](../../assets/textures/pack/kubejs/uhv_high_strength_panel.png){align=center width=25} <UHV>**UHV**</UHV> High Strength Panel | 32 |
+    | ![](../../assets/textures/gtceu/icon/neutronium_huge_fluid_pipe.png){align=center width=25} Huge Neutronium Fluid Pipe | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 32 |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 24 |
     | Isovol Rotor | 4 |
     | Calamatium Screw | 32 |
-    | Liquid Helium | 1,000,000 mB |
-    | Utopian Akreyrium | 60,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/liquid_helium.png){align=center width=25} Liquid Helium | 1,000,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 60,000 mB |
 
     **Time:** 90 s | **Power:** 7,864,320 EU/t (<UEV>**UEV**</UEV>)
 
@@ -49,14 +49,14 @@ The Cryostate Quantum Chiller is the best **freezer**, with recipes that cool to
 
     | Block | Amount |
     | --- | --- |
-    | Enriched Naquadah Firebox Casing | 216 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 216 |
     | Void Frame | 640 |
-    | Reinforced Cryostone Casing | 776 |
-    | Subzero Casing | 497 positions |
-    | Enriched Naquadah Pipe Casing | 535 |
-    | Supreme Engine Intake Casing | 59 |
-    | Heat Vent | 20 |
-    | Cleanroom Glass | 37 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_cryostone_casing.png){align=center width=25} Reinforced Cryostone Casing | 776 |
+    | ![](../../assets/textures/pack/kubejs/subzero_casing.png){align=center width=25} Subzero Casing | 497 positions |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 535 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 59 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 20 |
+    | ![](../../assets/textures/gtceu/icon/cleanroom_glass.png){align=center width=25} Cleanroom Glass | 37 |
 
 **Hatches and buses**
 

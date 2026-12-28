@@ -31,17 +31,17 @@ The Large Fractionating Distillery is the big version of the **Distillation Towe
 
     | Item | Amount |
     | --- | --- |
-    | Large Iridium Fluid Pipe | 4 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Electric Pump | 2 |
-    | Distillation Tower | 1 |
+    | ![](../../assets/textures/gtceu/icon/iridium_large_fluid_pipe.png){align=center width=25} Large Iridium Fluid Pipe | 4 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/distillation_tower.png){align=center width=25} Distillation Tower | 1 |
 
 ??? abstract "Material list"
 
     | Block | At the smallest size | Each extra layer |
     | --- | --- | --- |
-    | Watertight Casing | 49 positions (at least 40 casings) | 8 |
-    | Steel Pipe Casing | 1 | 1 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 49 positions (at least 40 casings) | 8 |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 1 | 1 |
 
 **Hatches and buses**
 

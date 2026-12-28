@@ -42,15 +42,15 @@ The Hell Forge makes materials at millions of degrees. It needs both **power and
     | Item | Amount |
     | --- | --- |
     | Calamatium Frame | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 12 |
-    | <UHV>**UHV**</UHV> High Strength Panel | 32 |
-    | Huge Neutronium Fluid Pipe | 8 |
-    | <UHV>**UHV**</UHV> Field Generator | 32 |
-    | <UHV>**UHV**</UHV> Electric Pump | 24 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 12 |
+    | ![](../../assets/textures/pack/kubejs/uhv_high_strength_panel.png){align=center width=25} <UHV>**UHV**</UHV> High Strength Panel | 32 |
+    | ![](../../assets/textures/gtceu/icon/neutronium_huge_fluid_pipe.png){align=center width=25} Huge Neutronium Fluid Pipe | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 32 |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 24 |
     | Calamatium Rotor | 4 |
     | Isovol Screw | 32 |
     | Flamewake Solvent | 240,000 mB |
-    | Utopian Akreyrium | 60,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 60,000 mB |
 
     **Time:** 140 s | **Power:** 7,864,320 EU/t (<UEV>**UEV**</UEV>)
 
@@ -60,18 +60,18 @@ The Hell Forge makes materials at millions of degrees. It needs both **power and
 
     | Block | Amount |
     | --- | --- |
-    | Noble Mixing Casing | 346 |
+    | ![](../../assets/textures/pack/kubejs/noble_mixing_casing.png){align=center width=25} Noble Mixing Casing | 346 |
     | Astrenalloy NX Frame | 96 |
-    | Signalum Glass | 76 |
-    | Extreme Temperature Smelting Casing | 289 positions |
-    | Heat Vent | 157 |
-    | Enriched Naquadah Pipe Casing | 71 |
-    | Reinforced Brimstone Casing | 306 |
-    | Reinforced Enriched Naquadah Machine Casing | 193 |
-    | Atomic Casing | 108 |
-    | Stabilization Enscribed, Runically Inscribed Casing | 4 |
-    | Shellite Glass | 4 |
-    | Heart of the Flame | 1 |
+    | ![](../../assets/textures/thermal/icon/signalum_glass.png){align=center width=25} Signalum Glass | 76 |
+    | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 289 positions |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 157 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 71 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_brimstone_casing.png){align=center width=25} Reinforced Brimstone Casing | 306 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 193 |
+    | ![](../../assets/textures/gtceu/icon/atomic_casing.png){align=center width=25} Atomic Casing | 108 |
+    | ![](../../assets/textures/pack/kubejs/runic_stabilization_casing.png){align=center width=25} Stabilization Enscribed, Runically Inscribed Casing | 4 |
+    | ![](../../assets/textures/thermal_extra/icon/shellite_glass.png){align=center width=25} Shellite Glass | 4 |
+    | ![](../../assets/textures/pack/kubejs/heart_of_the_flame.png){align=center width=25} Heart of the Flame | 1 |
 
 **Hatches and buses**
 

@@ -32,16 +32,16 @@ Mixes things: **mixer, autoclave and washing** recipes in one machine.
     | Item | Amount |
     | --- | --- |
     | Melastrium MOX Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 32 |
-    | <UIV>**UIV**</UIV> Mixer | 6 |
-    | <UIV>**UIV**</UIV> Autoclave | 6 |
-    | <UIV>**UIV**</UIV> Ore Washer | 6 |
-    | <UIV>**UIV**</UIV> Chemical Bath | 6 |
-    | Prisma-Helical Nucleus | 8 |
-    | <UIV>**UIV**</UIV> Electric Motor | 24 |
-    | <UIV>**UIV**</UIV> Transmission Assembly | 24 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
+    | ![](../../assets/textures/gtceu/icon/uiv_mixer.png){align=center width=25} <UIV>**UIV**</UIV> Mixer | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_autoclave.png){align=center width=25} <UIV>**UIV**</UIV> Autoclave | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_ore_washer.png){align=center width=25} <UIV>**UIV**</UIV> Ore Washer | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_chemical_bath.png){align=center width=25} <UIV>**UIV**</UIV> Chemical Bath | 6 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_motor.png){align=center width=25} <UIV>**UIV**</UIV> Electric Motor | 24 |
+    | ![](../../assets/textures/pack/kubejs/uiv_transmission_assembly.png){align=center width=25} <UIV>**UIV**</UIV> Transmission Assembly | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Melastrium MOX Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,14 +55,14 @@ Mixes things: **mixer, autoclave and washing** recipes in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Atomic Convergence Casing | 779 positions |
+    | ![](../../assets/textures/pack/kubejs/atomic_convergence_casing.png){align=center width=25} Atomic Convergence Casing | 779 positions |
     | Melastrium MOX Frame | 188 |
-    | Auxiliary Boosted Fusion Casing MK II | 200 |
-    | Nyinsane Engine Intake Casing | 120 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_boosted_fusion_casing_mk2.png){align=center width=25} Auxiliary Boosted Fusion Casing MK II | 200 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 120 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
-    | Nyanium Pipe Casing | 32 |
-    | Draco-Breath Resilient Fusion Glass | 56 |
-    | Nyanium Gearbox Casing | 29 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 32 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 56 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_gearbox.png){align=center width=25} Nyanium Gearbox Casing | 29 |
     | Threading Controller | 1 |
 
 **Hatches and buses**

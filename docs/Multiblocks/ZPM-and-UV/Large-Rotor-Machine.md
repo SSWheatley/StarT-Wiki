@@ -24,17 +24,17 @@ The Large Rotor Machine folds foils and rods together under huge force. You need
 
     | Item | Amount |
     | --- | --- |
-    | Shellite Frame | 1 |
-    | <UV>**UV**</UV> Circuit | 4 |
-    | Double Vanadium Gallium Plate | 1 |
-    | Double Red Steel Plate | 1 |
-    | <ZPM>**ZPM**</ZPM> Field Generator | 12 |
-    | <ZPM>**ZPM**</ZPM> Electric Motor | 8 |
-    | Advanced Power Thruster | 32 |
-    | HSS-G Spring | 4 |
-    | UHPIC Chip | 96 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 3,456 mB |
-    | Yttrium Barium Cuprate | 5,184 mB |
+    | ![](../../assets/textures/gtceu/icon/shellite_frame.png){align=center width=25} Shellite Frame | 1 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/double_vanadium_gallium_plate.png){align=center width=25} Double Vanadium Gallium Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_red_steel_plate.png){align=center width=25} Double Red Steel Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/zpm_field_generator.png){align=center width=25} <ZPM>**ZPM**</ZPM> Field Generator | 12 |
+    | ![](../../assets/textures/gtceu/icon/zpm_electric_motor.png){align=center width=25} <ZPM>**ZPM**</ZPM> Electric Motor | 8 |
+    | ![](../../assets/textures/gtceu/icon/advanced_power_thruster.png){align=center width=25} Advanced Power Thruster | 32 |
+    | ![](../../assets/textures/gtceu/icon/hssg_spring.png){align=center width=25} HSS-G Spring | 4 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 96 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 3,456 mB |
+    | ![](../../assets/textures/gtceu/fluids/yttrium_barium_cuprate.png){align=center width=25} Yttrium Barium Cuprate | 5,184 mB |
 
     **Time:** 180 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -44,19 +44,19 @@ The Large Rotor Machine folds foils and rods together under huge force. You need
 
     | Block | Amount |
     | --- | --- |
-    | Reinforced Enriched Naquadah Machine Casing | 116 positions |
-    | Trinaquadalloy Frame | 8 |
-    | Assembly Line Grating | 8 |
-    | Enriched Naquadah Heat Escape Casing | 10 |
-    | Enriched Naquadah Pipe Casing | 12 |
-    | Enriched Naquadah Gearbox Casing | 14 |
-    | Assembly Control Casing | 8 |
-    | Assembly Line Casing | 7 |
-    | Lumium Casing | 4 |
-    | Bend-Resistant Twinite Casing | 4 |
-    | Supreme Engine Intake Casing | 10 |
-    | Ultra-Resistant Shellite Casing | 3 |
-    | Enriched Naquadah Firebox Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 116 positions |
+    | ![](../../assets/textures/gtceu/icon/trinaquadalloy_frame.png){align=center width=25} Trinaquadalloy Frame | 8 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 8 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_heat_escape_casing.png){align=center width=25} Enriched Naquadah Heat Escape Casing | 10 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_gearbox.png){align=center width=25} Enriched Naquadah Gearbox Casing | 14 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_unit.png){align=center width=25} Assembly Control Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_casing.png){align=center width=25} Assembly Line Casing | 7 |
+    | ![](../../assets/textures/pack/kubejs/lumium_casing.png){align=center width=25} Lumium Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/twinite_casing.png){align=center width=25} Bend-Resistant Twinite Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 10 |
+    | ![](../../assets/textures/pack/kubejs/shellite_casing.png){align=center width=25} Ultra-Resistant Shellite Casing | 3 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 4 |
 
 **Hatches and buses**
 

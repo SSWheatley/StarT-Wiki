@@ -26,14 +26,14 @@ The Bulk Blast Chiller is a **Vacuum Freezer with Parallel Hatches**.
 
     | Item | Amount |
     | --- | --- |
-    | Aluminium Frame | 1 |
-    | <UV>**UV**</UV> Circuit | 2 |
-    | Dense Rhodium Plated Palladium Plate | 4 |
-    | <LuV>**LuV**</LuV> Field Generator | 2 |
-    | Normal Niobium Titanium Fluid Pipe | 4 |
-    | Fine Indium Tin Barium Titanium Cuprate Wire | 32 |
-    | HSS-E Screw | 6 |
-    | Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/aluminium_frame.png){align=center width=25} Aluminium Frame | 1 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/dense_rhodium_plated_palladium_plate.png){align=center width=25} Dense Rhodium Plated Palladium Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/luv_field_generator.png){align=center width=25} <LuV>**LuV**</LuV> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/niobium_titanium_normal_fluid_pipe.png){align=center width=25} Normal Niobium Titanium Fluid Pipe | 4 |
+    | ![](../../assets/textures/gtceu/icon/fine_indium_tin_barium_titanium_cuprate_wire.png){align=center width=25} Fine Indium Tin Barium Titanium Cuprate Wire | 32 |
+    | ![](../../assets/textures/gtceu/icon/hsse_screw.png){align=center width=25} HSS-E Screw | 6 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
 
     **Time:** 20 s | **Power:** 245,760 EU/t (<UV>**UV**</UV>)
 
@@ -43,11 +43,11 @@ The Bulk Blast Chiller is a **Vacuum Freezer with Parallel Hatches**.
 
     | Block | Amount |
     | --- | --- |
-    | Frost Proof Aluminium Machine Casing | 161 positions (at least 140 casings) |
-    | Tempered Glass | 9 |
-    | Clean Stainless Steel Casing | 36 |
-    | Tungstensteel Pipe Casing | 74 |
-    | Heat Vent | 26 |
+    | ![](../../assets/textures/gtceu/icon/frostproof_machine_casing.png){align=center width=25} Frost Proof Aluminium Machine Casing | 161 positions (at least 140 casings) |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 9 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 36 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 74 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 26 |
 
 **Hatches and buses**
 

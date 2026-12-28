@@ -26,18 +26,18 @@ The Central Monitor is a **screen** that shows the items, fluids, energy and sta
 
     | Item | Amount |
     | --- | --- |
-    | <MV>**MV**</MV> Circuit | 2 |
-    | Computer Monitor | 1 |
-    | <MV>**MV**</MV> Sensor | 1 |
-    | <MV>**MV**</MV> Machine Hull | 1 |
-    | <MV>**MV**</MV> Emitter | 1 |
-    | Frost Proof Aluminium Machine Casing | 3 |
+    | ![](../../assets/textures/pack/kubejs/mv_universal_circuit.png){align=center width=25} <MV>**MV**</MV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/computer_monitor_cover.png){align=center width=25} Computer Monitor | 1 |
+    | ![](../../assets/textures/gtceu/icon/mv_sensor.png){align=center width=25} <MV>**MV**</MV> Sensor | 1 |
+    | ![](../../assets/textures/gtceu/icon/mv_machine_hull.png){align=center width=25} <MV>**MV**</MV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/mv_emitter.png){align=center width=25} <MV>**MV**</MV> Emitter | 1 |
+    | ![](../../assets/textures/gtceu/icon/frostproof_machine_casing.png){align=center width=25} Frost Proof Aluminium Machine Casing | 3 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Frost Proof Aluminium Machine Casing, Hull or Monitor | every block except the controller |
+    | ![](../../assets/textures/gtceu/icon/frostproof_machine_casing.png){align=center width=25} Frost Proof Aluminium Machine Casing, Hull or Monitor | every block except the controller |
 
 **Hatches and buses**
 

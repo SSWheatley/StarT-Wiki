@@ -30,17 +30,17 @@ The Steam Oven is a steam **furnace** that smelts several items at once.
 
     | Item | Amount |
     | --- | --- |
-    | Steam Machine Casing | 4 |
-    | Invar Gear | 2 |
-    | Bronze Firebox Casing | 2 |
-    | Low Pressure Steam Furnace | 1 |
+    | ![](../../assets/textures/gtceu/icon/steam_machine_casing.png){align=center width=25} Steam Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/invar_gear.png){align=center width=25} Invar Gear | 2 |
+    | ![](../../assets/textures/gtceu/icon/bronze_firebox_casing.png){align=center width=25} Bronze Firebox Casing | 2 |
+    | ![](../../assets/textures/gtceu/icon/lp_steam_furnace.png){align=center width=25} Low Pressure Steam Furnace | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Steam Machine Casing | 10 positions (at least 6 casings) |
-    | Bronze Firebox Casing | 9 positions |
+    | ![](../../assets/textures/gtceu/icon/steam_machine_casing.png){align=center width=25} Steam Machine Casing | 10 positions (at least 6 casings) |
+    | ![](../../assets/textures/gtceu/icon/bronze_firebox_casing.png){align=center width=25} Bronze Firebox Casing | 9 positions |
 
 **Hatches and buses**
 

@@ -23,10 +23,10 @@ The Kaleidoscopic Fractalizer joins **exotic matter** into stranger elements.
 
     | Item | Amount |
     | --- | --- |
-    | <UIV>**UIV**</UIV> Mixer | 4 |
-    | <UIV>**UIV**</UIV> Sensor | 24 |
-    | Runic Wave Generator | 16 |
-    | Prismalic Neutron Reflector | 128 |
+    | ![](../../assets/textures/gtceu/icon/uiv_mixer.png){align=center width=25} <UIV>**UIV**</UIV> Mixer | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 24 |
+    | ![](../../assets/textures/pack/kubejs/runic_wave_generator.png){align=center width=25} Runic Wave Generator | 16 |
+    | ![](../../assets/textures/pack/kubejs/prismalic_neutron_reflector.png){align=center width=25} Prismalic Neutron Reflector | 128 |
     | Neutrindium Soldering Alloy | 17,280 mB |
     | Pure Dragon Breath | 22,500 mB |
 
@@ -38,18 +38,18 @@ The Kaleidoscopic Fractalizer joins **exotic matter** into stranger elements.
 
     | Block | Amount |
     | --- | --- |
-    | Aberration Casing | 372 positions |
+    | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 372 positions |
     | Hyper Voidic Graviton Aborition Steel Frame | 40 |
-    | <ULV>**ULV**</ULV> Input Bus | 6 |
-    | Draconic-Assembly Grating | 120 |
-    | Nyinsane Engine Intake Casing | 40 |
-    | Aurouric Polarization Cell | 80 |
-    | Prismalic Neutron Reflector Casing | 22 |
-    | Draconicware Casing | 188 |
-    | Draco-Breath Resilient Fusion Glass | 74 |
-    | Nyanium Pipe Casing | 20 |
-    | Abyssal Alloy Coil Block | 10 |
-    | Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/ulv_input_bus.png){align=center width=25} <ULV>**ULV**</ULV> Input Bus | 6 |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 120 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 40 |
+    | ![](../../assets/textures/pack/kubejs/aurouric_polarization_cell.png){align=center width=25} Aurouric Polarization Cell | 80 |
+    | ![](../../assets/textures/pack/kubejs/prismalic_reflector_casing.png){align=center width=25} Prismalic Neutron Reflector Casing | 22 |
+    | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 188 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 74 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 20 |
+    | ![](../../assets/textures/pack/kubejs/abyssal_alloy_coil_block.png){align=center width=25} Abyssal Alloy Coil Block | 10 |
+    | ![](../../assets/textures/pack/kubejs/core_casing.png){align=center width=25} Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 1 |
 
 **Hatches and buses**
 

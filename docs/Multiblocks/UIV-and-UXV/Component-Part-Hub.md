@@ -31,17 +31,17 @@ The Component Part Hub is a boosted **Component Part Assembly**. You can put ite
     | Item | Amount |
     | --- | --- |
     | Component Part Assembly | 8 |
-    | <UEV>**UEV**</UEV> Computational Matrix | 6 |
-    | Draconicware Casing | 4 |
-    | <UEV>**UEV**</UEV> High Strength Panel | 8 |
-    | <UEV>**UEV**</UEV> Robot Arm | 4 |
-    | <UEV>**UEV**</UEV> Field Generator | 4 |
+    | ![](../../assets/textures/pack/kubejs/uev_computational_matrix.png){align=center width=25} <UEV>**UEV**</UEV> Computational Matrix | 6 |
+    | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/uev_high_strength_panel.png){align=center width=25} <UEV>**UEV**</UEV> High Strength Panel | 8 |
+    | ![](../../assets/textures/gtceu/icon/uev_robot_arm.png){align=center width=25} <UEV>**UEV**</UEV> Robot Arm | 4 |
+    | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 4 |
     | Void Screw | 24 |
-    | UEPIC Chip | 64 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 64 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 14,400 mB |
-    | Utopian Akreyrium | 10,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 10,000 mB |
     | Tungsten Disulfide | 7,200 mB |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 5,600 mB |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 5,600 mB |
 
     **Time:** 120 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -51,17 +51,17 @@ The Component Part Hub is a boosted **Component Part Assembly**. You can put ite
 
     | Block | Amount |
     | --- | --- |
-    | Advanced Assembly Casing | 120 positions |
-    | Nyanium Firebox Casing | 24 |
-    | Draconic-Assembly Grating | 26 |
-    | Draconicware Casing | 35 |
-    | Draco-Breath Resilient Fusion Glass | 48 |
-    | Advanced Fusion Coil | 16 |
-    | Superdense Assembly Machine Casing | 35 |
-    | Meowgnificent Nyanium Machine Casing | 12 |
-    | Superdense Assembly Control Casing | 10 |
+    | ![](../../assets/textures/pack/kubejs/advanced_assembly_casing.png){align=center width=25} Advanced Assembly Casing | 120 positions |
+    | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 24 |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 26 |
+    | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 35 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 48 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 16 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_machine_casing.png){align=center width=25} Superdense Assembly Machine Casing | 35 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_control_casing.png){align=center width=25} Superdense Assembly Control Casing | 10 |
     | <UHV>**UHV**</UHV> Rotor Holder | 1 |
-    | Trinium Coil Block | 9 |
+    | ![](../../assets/textures/gtceu/icon/trinium_coil_block.png){align=center width=25} Trinium Coil Block | 9 |
 
 **Hatches and buses**
 

@@ -24,16 +24,16 @@ The Vacuum Freezer cools **hot ingots** and other hot things much faster than a 
 
     | Item | Amount |
     | --- | --- |
-    | <HV>**HV**</HV> Electric Pump | 3 |
-    | <EV>**EV**</EV> Circuit | 3 |
-    | Frost Proof Aluminium Machine Casing | 1 |
-    | 1x Gold Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_pump.png){align=center width=25} <HV>**HV**</HV> Electric Pump | 3 |
+    | ![](../../assets/textures/pack/kubejs/ev_universal_circuit.png){align=center width=25} <EV>**EV**</EV> Circuit | 3 |
+    | ![](../../assets/textures/gtceu/icon/frostproof_machine_casing.png){align=center width=25} Frost Proof Aluminium Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/gold_single_cable.png){align=center width=25} 1x Gold Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Frost Proof Aluminium Machine Casing | 25 positions (at least 14 casings) |
+    | ![](../../assets/textures/gtceu/icon/frostproof_machine_casing.png){align=center width=25} Frost Proof Aluminium Machine Casing | 25 positions (at least 14 casings) |
 
 **Hatches and buses**
 

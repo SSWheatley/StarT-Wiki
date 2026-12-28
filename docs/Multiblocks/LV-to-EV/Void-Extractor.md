@@ -29,21 +29,21 @@ The Void Extractor pulls **ore dusts and fluids** out of the void.
 
     | Item | Amount |
     | --- | --- |
-    | 16x Soul Infused Wire | 2 |
-    | <LV>**LV**</LV> Electric Pump | 1 |
-    | <LV>**LV**</LV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/soul_infused_hex_wire.png){align=center width=25} 16x Soul Infused Wire | 2 |
+    | ![](../../assets/textures/gtceu/icon/lv_electric_pump.png){align=center width=25} <LV>**LV**</LV> Electric Pump | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_electric_piston.png){align=center width=25} <LV>**LV**</LV> Electric Piston | 2 |
     | High Pressure Steam Miner | 1 |
-    | <LV>**LV**</LV> Circuit | 1 |
-    | <LV>**LV**</LV> Robot Arm | 1 |
-    | <LV>**LV**</LV> Conveyor Module | 1 |
+    | ![](../../assets/textures/pack/kubejs/lv_universal_circuit.png){align=center width=25} <LV>**LV**</LV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_robot_arm.png){align=center width=25} <LV>**LV**</LV> Robot Arm | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_conveyor_module.png){align=center width=25} <LV>**LV**</LV> Conveyor Module | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Solid Machine Casing | 8 positions |
-    | Steel Frame | 11 |
-    | Steel Gearbox Casing | 2 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 8 positions |
+    | ![](../../assets/textures/gtceu/icon/steel_frame.png){align=center width=25} Steel Frame | 11 |
+    | ![](../../assets/textures/gtceu/icon/steel_gearbox.png){align=center width=25} Steel Gearbox Casing | 2 |
 
 **Hatches and buses**
 

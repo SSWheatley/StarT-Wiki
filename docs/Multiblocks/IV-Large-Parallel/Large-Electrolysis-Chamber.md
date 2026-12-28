@@ -26,17 +26,17 @@ The Large Electrolysis Chamber is the big version of the **Electrolyzer**. It ta
 
     | Item | Amount |
     | --- | --- |
-    | Black Steel Plate | 4 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | 1x Platinum Cable | 3 |
-    | <IV>**IV**</IV> Electrolyzer | 1 |
+    | ![](../../assets/textures/gtceu/icon/black_steel_plate.png){align=center width=25} Black Steel Plate | 4 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 3 |
+    | ![](../../assets/textures/gtceu/icon/iv_electrolyzer.png){align=center width=25} <IV>**IV**</IV> Electrolyzer | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Nonconducting Casing | 47 positions (at least 30 casings) |
-    | Electrolytic Cell | 12 |
+    | ![](../../assets/textures/gtceu/icon/nonconducting_casing.png){align=center width=25} Nonconducting Casing | 47 positions (at least 30 casings) |
+    | ![](../../assets/textures/gtceu/icon/electrolytic_cell.png){align=center width=25} Electrolytic Cell | 12 |
 
 **Hatches and buses**
 

@@ -27,20 +27,20 @@ The Large Cutting Saw is the big version of the **Cutter and Lathe**. It takes a
     | Item | Amount |
     | --- | --- |
     | Tungsten Carbide Buzzsaw Blade | 2 |
-    | <IV>**IV**</IV> Conveyor Module | 1 |
-    | <IV>**IV**</IV> Cutter | 1 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Lathe | 1 |
-    | <IV>**IV**</IV> Electric Motor | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_conveyor_module.png){align=center width=25} <IV>**IV**</IV> Conveyor Module | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_cutter.png){align=center width=25} <IV>**IV**</IV> Cutter | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_lathe.png){align=center width=25} <IV>**IV**</IV> Lathe | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_motor.png){align=center width=25} <IV>**IV**</IV> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Shock Proof Cutting Casing | 83 positions (at least 65 casings) |
-    | Tempered Glass | 6 |
-    | Slicing Blades | 6 |
+    | ![](../../assets/textures/gtceu/icon/shock_proof_cutting_casing.png){align=center width=25} Shock Proof Cutting Casing | 83 positions (at least 65 casings) |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 6 |
+    | ![](../../assets/textures/gtceu/icon/slicing_blades.png){align=center width=25} Slicing Blades | 6 |
 
 **Hatches and buses**
 

@@ -27,17 +27,17 @@ The Large Barrel is a faster version of the wooden barrel, with some recipes of 
 
     | Item | Amount |
     | --- | --- |
-    | Treated Wood Planks | 4 |
-    | Treated Wood Stick | 2 |
-    | Wrought Iron Plate | 2 |
-    | Wooden Barrel | 1 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_planks.png){align=center width=25} Treated Wood Planks | 4 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_rod.png){align=center width=25} Treated Wood Stick | 2 |
+    | ![](../../assets/textures/gtceu/icon/wrought_iron_plate.png){align=center width=25} Wrought Iron Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/wood_drum.png){align=center width=25} Wooden Barrel | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Treated Wood Planks | 23 positions |
-    | Pump Deck | 9 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_planks.png){align=center width=25} Treated Wood Planks | 23 positions |
+    | ![](../../assets/textures/gtceu/icon/pump_deck.png){align=center width=25} Pump Deck | 9 |
 
 **Hatches and buses**
 

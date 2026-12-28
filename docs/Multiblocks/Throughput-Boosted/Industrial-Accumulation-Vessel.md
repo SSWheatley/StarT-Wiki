@@ -31,15 +31,15 @@ The Industrial Accumulation Vessel is a boosted **Industrial Barrel**. It is the
     | Item | Amount |
     | --- | --- |
     | Rhodium Plated Palladium Frame | 8 |
-    | Double Niobium Titanium Plate | 4 |
-    | Stainless Steel Plate | 16 |
-    | Huge Niobium Titanium Fluid Pipe | 4 |
-    | Large Niobium Titanium Fluid Pipe | 6 |
-    | <LuV>**LuV**</LuV> Fluid Regulator | 4 |
-    | HSS-G Spring | 4 |
-    | <LuV>**LuV**</LuV> Circuit | 4 |
-    | 2x Niobium Titanium Cable | 8 |
-    | Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/double_niobium_titanium_plate.png){align=center width=25} Double Niobium Titanium Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_plate.png){align=center width=25} Stainless Steel Plate | 16 |
+    | ![](../../assets/textures/gtceu/icon/niobium_titanium_huge_fluid_pipe.png){align=center width=25} Huge Niobium Titanium Fluid Pipe | 4 |
+    | ![](../../assets/textures/gtceu/icon/niobium_titanium_large_fluid_pipe.png){align=center width=25} Large Niobium Titanium Fluid Pipe | 6 |
+    | ![](../../assets/textures/gtceu/icon/luv_fluid_regulator.png){align=center width=25} <LuV>**LuV**</LuV> Fluid Regulator | 4 |
+    | ![](../../assets/textures/gtceu/icon/hssg_spring.png){align=center width=25} HSS-G Spring | 4 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/niobium_titanium_double_cable.png){align=center width=25} 2x Niobium Titanium Cable | 8 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
 
     **Time:** 20 s | **Power:** 15,360 EU/t (<LuV>**LuV**</LuV>)
 
@@ -49,12 +49,12 @@ The Industrial Accumulation Vessel is a boosted **Industrial Barrel**. It is the
 
     | Block | Amount |
     | --- | --- |
-    | Secure Pallaridium Machine Casing | 185 positions |
+    | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 185 positions |
     | Rhodium Plated Palladium Frame | 24 |
-    | Unreal Engine Intake Casing | 3 |
-    | Clean Stainless Steel Casing | 68 |
-    | Pallaridium Pipe Casing | 21 |
-    | Fusion Glass | 25 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_engine_intake_casing.png){align=center width=25} Unreal Engine Intake Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 68 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 21 |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 25 |
 
 **Hatches and buses**
 

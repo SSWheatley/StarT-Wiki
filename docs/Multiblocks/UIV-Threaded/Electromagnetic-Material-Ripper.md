@@ -32,16 +32,16 @@ Runs **electrolyzer, magnetic separator and polarizer** recipes in one machine.
     | Item | Amount |
     | --- | --- |
     | Borealic Steel Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 40 |
-    | <UIV>**UIV**</UIV> Electrolyzer | 8 |
-    | <UIV>**UIV**</UIV> Polarizer | 8 |
-    | <UIV>**UIV**</UIV> Electromagnetic Separator | 8 |
-    | Prisma-Helical Nucleus | 10 |
-    | <UIV>**UIV**</UIV> Conveyor Module | 24 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 16 |
-    | <UIV>**UIV**</UIV> Super Magnetic Core | 24 |
-    | <UIV>**UIV**</UIV> Emitter | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 40 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electrolyzer.png){align=center width=25} <UIV>**UIV**</UIV> Electrolyzer | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_polarizer.png){align=center width=25} <UIV>**UIV**</UIV> Polarizer | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electromagnetic_separator.png){align=center width=25} <UIV>**UIV**</UIV> Electromagnetic Separator | 8 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 10 |
+    | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_super_magnetic_core.png){align=center width=25} <UIV>**UIV**</UIV> Super Magnetic Core | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Borealic Steel Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,15 +55,15 @@ Runs **electrolyzer, magnetic separator and polarizer** recipes in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Aurouric Resilient Casing | 662 positions |
+    | ![](../../assets/textures/pack/kubejs/aurouric_resilient_casing.png){align=center width=25} Aurouric Resilient Casing | 662 positions |
     | Primordial Shadowyrm Frame | 66 |
-    | Aurouric Polarization Cell | 114 |
+    | ![](../../assets/textures/pack/kubejs/aurouric_polarization_cell.png){align=center width=25} Aurouric Polarization Cell | 114 |
     | Threading blocks (your choice, they set the threading stats) | 10 |
-    | Draco-Breath Resilient Fusion Glass | 122 |
-    | Draconic-Assembly Grating | 40 |
-    | Advanced Fusion Coil | 20 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 122 |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 40 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 20 |
     | Threading Controller | 1 |
-    | Nyanium Pipe Casing | 3 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 3 |
 
 **Hatches and buses**
 

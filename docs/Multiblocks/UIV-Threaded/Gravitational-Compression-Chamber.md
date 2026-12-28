@@ -32,16 +32,16 @@ Presses things: **bender, compressor, hammer, press and packer** recipes in one 
     | Item | Amount |
     | --- | --- |
     | Hyper Voidic Graviton Aborition Steel Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 48 |
-    | <UIV>**UIV**</UIV> Bender | 4 |
-    | <UIV>**UIV**</UIV> Compressor | 4 |
-    | <UIV>**UIV**</UIV> Forge Hammer | 4 |
-    | <UIV>**UIV**</UIV> Forming Press | 4 |
-    | <UIV>**UIV**</UIV> Packer | 4 |
-    | Prisma-Helical Nucleus | 12 |
-    | <UIV>**UIV**</UIV> Electric Piston | 24 |
-    | <UIV>**UIV**</UIV> Conveyor Module | 16 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 48 |
+    | ![](../../assets/textures/gtceu/icon/uiv_bender.png){align=center width=25} <UIV>**UIV**</UIV> Bender | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_compressor.png){align=center width=25} <UIV>**UIV**</UIV> Compressor | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_forge_hammer.png){align=center width=25} <UIV>**UIV**</UIV> Forge Hammer | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_forming_press.png){align=center width=25} <UIV>**UIV**</UIV> Forming Press | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_packer.png){align=center width=25} <UIV>**UIV**</UIV> Packer | 4 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 12 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_piston.png){align=center width=25} <UIV>**UIV**</UIV> Electric Piston | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Hyper Voidic Graviton Aborition Steel Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Tungsten Disulfide | 285,964 mB |
@@ -55,9 +55,9 @@ Presses things: **bender, compressor, hammer, press and packer** recipes in one 
 
     | Block | Amount |
     | --- | --- |
-    | Gravitationally Strained Stabilization Casing | 1,151 positions |
+    | ![](../../assets/textures/pack/kubejs/gravitationally_strained_stabilization_casing.png){align=center width=25} Gravitationally Strained Stabilization Casing | 1,151 positions |
     | Abyssal Alloy Frame | 361 |
-    | Nyanium Gearbox Casing | 96 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_gearbox.png){align=center width=25} Nyanium Gearbox Casing | 96 |
     | Threading Controller | 1 |
     | Threading blocks (your choice, they set the threading stats) | 12 |
 

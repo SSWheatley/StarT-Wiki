@@ -28,14 +28,14 @@ The Coke Oven turns **coal into coke** and **logs into charcoal**, and gives you
 
     | Item | Amount |
     | --- | --- |
-    | Coke Oven Bricks | 4 |
-    | Iron Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/coke_oven_bricks.png){align=center width=25} Coke Oven Bricks | 4 |
+    | ![](../../assets/textures/gtceu/icon/iron_plate.png){align=center width=25} Iron Plate | 4 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Coke Oven Bricks | 25 positions |
+    | ![](../../assets/textures/gtceu/icon/coke_oven_bricks.png){align=center width=25} Coke Oven Bricks | 25 positions |
     | Air (in the middle) | 1 |
 
 **Hatches and buses**

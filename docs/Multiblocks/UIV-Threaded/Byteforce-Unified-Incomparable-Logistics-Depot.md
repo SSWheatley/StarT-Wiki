@@ -32,16 +32,16 @@ Builds things: **assembler, circuit assembler and ME assembler** recipes in one 
     | Item | Amount |
     | --- | --- |
     | Expetidalloy D-17 Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 48 |
-    | <UIV>**UIV**</UIV> Assembler | 8 |
-    | <UIV>**UIV**</UIV> Circuit Assembler | 8 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 48 |
+    | ![](../../assets/textures/gtceu/icon/uiv_assembler.png){align=center width=25} <UIV>**UIV**</UIV> Assembler | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_circuit_assembler.png){align=center width=25} <UIV>**UIV**</UIV> Circuit Assembler | 8 |
     | <UIV>**UIV**</UIV> ME Assembler | 8 |
-    | Prisma-Helical Nucleus | 12 |
-    | <UIV>**UIV**</UIV> Robot Arm | 24 |
-    | <UIV>**UIV**</UIV> Sensor | 16 |
-    | <UIV>**UIV**</UIV> Computational Matrix | 24 |
-    | <UIV>**UIV**</UIV> Conveyor Module | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 12 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_computational_matrix.png){align=center width=25} <UIV>**UIV**</UIV> Computational Matrix | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Expetidalloy D-17 Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,16 +55,16 @@ Builds things: **assembler, circuit assembler and ME assembler** recipes in one 
 
     | Block | Amount |
     | --- | --- |
-    | Advanced Assembly Casing | 862 positions |
-    | Draconic-Assembly Grating | 156 |
+    | ![](../../assets/textures/pack/kubejs/advanced_assembly_casing.png){align=center width=25} Advanced Assembly Casing | 862 positions |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 156 |
     | Threading blocks (your choice, they set the threading stats) | 12 |
-    | Draco-Breath Resilient Fusion Glass | 54 |
-    | Nyanium Pipe Casing | 183 |
-    | Advanced Fusion Coil | 72 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 54 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 183 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 72 |
     | Threading Controller | 1 |
     | <UIV>**UIV**</UIV> Rotor Holder | 5 |
-    | Superdense Assembly Machine Casing | 78 |
-    | Superdense Assembly Control Casing | 33 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_machine_casing.png){align=center width=25} Superdense Assembly Machine Casing | 78 |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_control_casing.png){align=center width=25} Superdense Assembly Control Casing | 33 |
 
 **Hatches and buses**
 

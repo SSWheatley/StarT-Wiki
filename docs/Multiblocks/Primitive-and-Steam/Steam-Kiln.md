@@ -27,18 +27,18 @@ The Steam Kiln does the same work as the Kiln, but has buses so you can **automa
 
     | Item | Amount |
     | --- | --- |
-    | Bronze Plate | 1 |
-    | Bronze Rod | 2 |
+    | ![](../../assets/textures/gtceu/icon/bronze_plate.png){align=center width=25} Bronze Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/bronze_rod.png){align=center width=25} Bronze Rod | 2 |
     | Kiln | 1 |
-    | Steam Machine Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/steam_machine_casing.png){align=center width=25} Steam Machine Casing | 3 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Bronze Machine Casing | 4 |
-    | Steam Machine Casing | 28 positions |
-    | Stove | 1 |
+    | ![](../../assets/textures/gtceu/icon/bronze_machine_casing.png){align=center width=25} Bronze Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/steam_machine_casing.png){align=center width=25} Steam Machine Casing | 28 positions |
+    | ![](../../assets/textures/farmersdelight/icon/stove.png){align=center width=25} Stove | 1 |
 
 **Hatches and buses**
 

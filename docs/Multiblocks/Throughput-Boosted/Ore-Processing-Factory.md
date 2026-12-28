@@ -30,21 +30,21 @@ The Ore Processing Factory is a boosted **Electric Ore Factory**.
 
     | Item | Amount |
     | --- | --- |
-    | Blue Steel Gear | 2 |
-    | <HV>**HV**</HV> Circuit | 1 |
-    | Black Steel Plate | 3 |
-    | <HV>**HV**</HV> Machine Hull | 1 |
-    | 1x Gold Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/blue_steel_gear.png){align=center width=25} Blue Steel Gear | 2 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/black_steel_plate.png){align=center width=25} Black Steel Plate | 3 |
+    | ![](../../assets/textures/gtceu/icon/hv_machine_hull.png){align=center width=25} <HV>**HV**</HV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/gold_single_cable.png){align=center width=25} 1x Gold Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Clean Stainless Steel Casing | 52 positions (at least 5 casings) |
-    | Steel Firebox Casing | 12 |
-    | Stainless Steel Gearbox Casing | 4 |
-    | Solid Steel Machine Casing | 4 |
-    | Steel Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 52 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_gearbox.png){align=center width=25} Stainless Steel Gearbox Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/steel_machine_casing.png){align=center width=25} Solid Steel Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 4 |
 
 **Hatches and buses**
 

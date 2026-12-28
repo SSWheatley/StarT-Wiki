@@ -28,15 +28,15 @@ The Data Bank stores **research data** and shares it with several Assembly Lines
 
     | Item | Amount |
     | --- | --- |
-    | Computer Casing | 1 |
-    | <LuV>**LuV**</LuV> Circuit | 8 |
-    | Data Orb | 1 |
-    | Fine Cobalt Wire | 64 |
-    | Fine Copper Wire | 64 |
-    | Optical Fiber Cable | 4 |
-    | 2x Indium Tin Barium Titanium Cuprate Wire | 16 |
-    | Soldering Alloy | 288 mB |
-    | Lubricant | 500 mB |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 8 |
+    | ![](../../assets/textures/gtceu/icon/data_orb.png){align=center width=25} Data Orb | 1 |
+    | ![](../../assets/textures/gtceu/icon/fine_cobalt_wire.png){align=center width=25} Fine Cobalt Wire | 64 |
+    | ![](../../assets/textures/gtceu/icon/fine_copper_wire.png){align=center width=25} Fine Copper Wire | 64 |
+    | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 4 |
+    | ![](../../assets/textures/gtceu/icon/indium_tin_barium_titanium_cuprate_double_wire.png){align=center width=25} 2x Indium Tin Barium Titanium Cuprate Wire | 16 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 288 mB |
+    | ![](../../assets/textures/gtceu/fluids/lubricant.png){align=center width=25} Lubricant | 500 mB |
 
     **Time:** 60 s | **Power:** 6,000 EU/t (<IV>**IV**</IV>)
 
@@ -46,9 +46,9 @@ The Data Bank stores **research data** and shares it with several Assembly Lines
 
     | Block | Amount |
     | --- | --- |
-    | Computer Heat Vent | 18 |
-    | Computer Casing | 18 positions (at least 3 casings) |
-    | High Power Casing | 8 positions (at least 4 casings) |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 18 |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 18 positions (at least 3 casings) |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 8 positions (at least 4 casings) |
 
 **Hatches and buses**
 

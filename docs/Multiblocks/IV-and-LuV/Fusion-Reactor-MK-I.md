@@ -29,15 +29,15 @@ The first Fusion Reactor. It smashes two fluids together to make **plasma** and 
 
     | Item | Amount |
     | --- | --- |
-    | Superconducting Coil Block | 1 |
-    | <ZPM>**ZPM**</ZPM> Circuit | 4 |
-    | Double Plutonium 241 Plate | 1 |
-    | Double Osmiridium Plate | 1 |
-    | <IV>**IV**</IV> Field Generator | 2 |
-    | UHPIC Chip | 64 |
-    | 1x Indium Tin Barium Titanium Cuprate Wire | 32 |
-    | Soldering Alloy | 1,152 mB |
-    | Niobium Titanium | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 1 |
+    | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/double_plutonium_241_plate.png){align=center width=25} Double Plutonium 241 Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_osmiridium_plate.png){align=center width=25} Double Osmiridium Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_field_generator.png){align=center width=25} <IV>**IV**</IV> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 64 |
+    | ![](../../assets/textures/gtceu/icon/indium_tin_barium_titanium_cuprate_single_wire.png){align=center width=25} 1x Indium Tin Barium Titanium Cuprate Wire | 32 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/niobium_titanium.png){align=center width=25} Niobium Titanium | 1,152 mB |
 
     **Time:** 60 s | **Power:** 30,720 EU/t (<LuV>**LuV**</LuV>)
 
@@ -47,9 +47,9 @@ The first Fusion Reactor. It smashes two fluids together to make **plasma** and 
 
     | Block | Amount |
     | --- | --- |
-    | Fusion Machine Casing | 96 positions |
-    | Fusion Glass or Fusion Machine Casing | 31 |
-    | Superconducting Coil Block | 4 |
+    | ![](../../assets/textures/gtceu/icon/fusion_casing.png){align=center width=25} Fusion Machine Casing | 96 positions |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass or Fusion Machine Casing | 31 |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 4 |
     | Fusion Reflector | 28 |
 
 **Hatches and buses**

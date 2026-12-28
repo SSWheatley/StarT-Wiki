@@ -27,10 +27,10 @@ The Riftic Infusion Assemblying Unit builds **draconic Stargate parts and machin
 
     | Item | Amount |
     | --- | --- |
-    | Komaru Plating | 6 |
-    | Komaru Rift Caller | 2 |
-    | <UIV>**UIV**</UIV> Emitter | 32 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 8 |
+    | ![](../../assets/textures/pack/kubejs/komaru_plating.png){align=center width=25} Komaru Plating | 6 |
+    | ![](../../assets/textures/pack/kubejs/komaru_rift_caller.png){align=center width=25} Komaru Rift Caller | 2 |
+    | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 32 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 8 |
     | Neutrindium Soldering Alloy | 17,280 mB |
     | Pure Dragon Breath | 75,000 mB |
     | Faematter | 250,000 mB |
@@ -43,11 +43,11 @@ The Riftic Infusion Assemblying Unit builds **draconic Stargate parts and machin
 
     | Block | Amount |
     | --- | --- |
-    | Primordial Ware Casing | 27 positions |
-    | Superdense Assembly Control Casing | 4 |
-    | Primordial Assembly Grating | 18 |
-    | Draco-Breath Resilient Fusion Glass | 6 |
-    | Advanced Fusion Coil | 3 |
+    | ![](../../assets/textures/pack/kubejs/primordial_ware_casing.png){align=center width=25} Primordial Ware Casing | 27 positions |
+    | ![](../../assets/textures/pack/kubejs/superdense_assembly_control_casing.png){align=center width=25} Superdense Assembly Control Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/primordial_assembly_grating.png){align=center width=25} Primordial Assembly Grating | 18 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 6 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 3 |
 
 **Hatches and buses**
 

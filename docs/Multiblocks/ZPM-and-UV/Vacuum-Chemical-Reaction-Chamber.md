@@ -40,13 +40,13 @@ The Vacuum Chemical Reaction Chamber runs **chemical reactions under vacuum**.
     | --- | --- |
     | Enriched Naquadah Frame | 8 |
     | Extreme Chemical Reactor | 1 |
-    | <ZPM>**ZPM**</ZPM> Circuit | 4 |
-    | <ZPM>**ZPM**</ZPM> Electric Pump | 4 |
+    | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/zpm_electric_pump.png){align=center width=25} <ZPM>**ZPM**</ZPM> Electric Pump | 4 |
     | Quadruple Enriched Naquadah Fluid Pipe | 4 |
     | Huge Polycarbonate Fluid Pipe | 4 |
     | Large Polycarbonate Fluid Pipe | 4 |
     | Polycarbonate | 1,152 mB |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 2,304 mB |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 2,304 mB |
 
     **Time:** 100 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -56,15 +56,15 @@ The Vacuum Chemical Reaction Chamber runs **chemical reactions under vacuum**.
 
     | Block | Amount |
     | --- | --- |
-    | Pallaridium Firebox Casing | 26 |
-    | Secure Pallaridium Machine Casing | 117 positions |
-    | Tungsten Carbide Frame | 28 |
-    | Polycarbonate Casing | 76 |
-    | Fusion Glass | 5 |
-    | Molybdenum Disilicide Coil Block | 6 |
-    | Pallaridium Pipe Casing | 7 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_firebox_casing.png){align=center width=25} Pallaridium Firebox Casing | 26 |
+    | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 117 positions |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_frame.png){align=center width=25} Tungsten Carbide Frame | 28 |
+    | ![](../../assets/textures/pack/kubejs/polycarbonate_casing.png){align=center width=25} Polycarbonate Casing | 76 |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 5 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 6 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 7 |
     | Vacuum Pumps (all the same tier) | 1 |
-    | Unreal Engine Intake Casing | 5 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_engine_intake_casing.png){align=center width=25} Unreal Engine Intake Casing | 5 |
 
 **Hatches and buses**
 

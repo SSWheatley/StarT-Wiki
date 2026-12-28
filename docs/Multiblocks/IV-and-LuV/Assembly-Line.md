@@ -30,22 +30,22 @@ The Assembly Line builds the most **advanced parts and machines**. Almost everyt
 
     | Item | Amount |
     | --- | --- |
-    | Assembly Line Casing | 4 |
-    | <IV>**IV**</IV> Robot Arm | 2 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_casing.png){align=center width=25} Assembly Line Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/iv_robot_arm.png){align=center width=25} <IV>**IV**</IV> Robot Arm | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_machine_hull.png){align=center width=25} <IV>**IV**</IV> Machine Hull | 1 |
 
 ??? abstract "Material list"
 
     | Block | At the smallest size | Each extra slice |
     | --- | --- | --- |
-    | Solid Machine Casing | 15 positions | 3 |
-    | Output Bus | 1 | - |
-    | <ULV>**ULV**</ULV> Input Bus | 4 | 1 |
-    | Assembly Line Grating | 9 positions | 2 |
-    | Assembly Line Casing | 5 | 1 |
-    | Laminated Glass | 10 | 2 |
-    | Assembly Control Casing | 5 | 1 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 15 positions | 3 |
+    | ![](../../assets/textures/gtceu/icon/lv_output_bus.png){align=center width=25} Output Bus | 1 | - |
+    | ![](../../assets/textures/gtceu/icon/ulv_input_bus.png){align=center width=25} <ULV>**ULV**</ULV> Input Bus | 4 | 1 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 9 positions | 2 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_casing.png){align=center width=25} Assembly Line Casing | 5 | 1 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 10 | 2 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_unit.png){align=center width=25} Assembly Control Casing | 5 | 1 |
 
 **Hatches and buses**
 

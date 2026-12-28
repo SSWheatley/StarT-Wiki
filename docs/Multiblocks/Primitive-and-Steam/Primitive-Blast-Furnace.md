@@ -27,13 +27,13 @@ The Primitive Blast Furnace (PBF) makes your **first steel**. It is slow and can
 
     | Item | Amount |
     | --- | --- |
-    | Wrought Iron Rod | 2 |
-    | Wrought Iron Screw | 2 |
-    | Wrought Iron Plate | 1 |
-    | Firebricks | 1 |
+    | ![](../../assets/textures/gtceu/icon/wrought_iron_rod.png){align=center width=25} Wrought Iron Rod | 2 |
+    | ![](../../assets/textures/gtceu/icon/wrought_iron_screw.png){align=center width=25} Wrought Iron Screw | 2 |
+    | ![](../../assets/textures/gtceu/icon/wrought_iron_plate.png){align=center width=25} Wrought Iron Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/firebricks.png){align=center width=25} Firebricks | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Firebricks | 32 |
+    | ![](../../assets/textures/gtceu/icon/firebricks.png){align=center width=25} Firebricks | 32 |

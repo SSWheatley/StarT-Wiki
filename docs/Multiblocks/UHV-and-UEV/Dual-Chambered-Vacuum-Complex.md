@@ -41,14 +41,14 @@ The Dual-Chambered Vacuum Complex is a boosted **Vacuum Chemical Reaction Chambe
 
     | Item | Amount |
     | --- | --- |
-    | Red Steel Frame | 16 |
+    | ![](../../assets/textures/gtceu/icon/red_steel_frame.png){align=center width=25} Red Steel Frame | 16 |
     | Vacuum Chemical Reaction Chamber | 4 |
-    | <UEV>**UEV**</UEV> Circuit | 4 |
-    | <UHV>**UHV**</UHV> Electric Pump | 8 |
-    | <UHV>**UHV**</UHV> Fluid Regulator | 2 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_fluid_regulator.png){align=center width=25} <UHV>**UHV**</UHV> Fluid Regulator | 2 |
     | Quadruple Zapolgium Fluid Pipe | 16 |
     | Huge Zapolgium Fluid Pipe | 4 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 4,608 mB |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 4,608 mB |
     | Polycarbonate | 3,456 mB |
 
     **Time:** 200 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
@@ -59,13 +59,13 @@ The Dual-Chambered Vacuum Complex is a boosted **Vacuum Chemical Reaction Chambe
 
     | Block | Amount |
     | --- | --- |
-    | Reinforced Enriched Naquadah Machine Casing | 230 positions |
-    | Naquadah Alloy Frame | 56 |
-    | Polycarbonate Casing | 131 |
-    | Molybdenum Disilicide Coil Block | 3 |
-    | Enriched Naquadah Firebox Casing | 42 |
-    | Reinforced Fusion Glass | 16 |
-    | Enriched Naquadah Pipe Casing | 36 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 230 positions |
+    | ![](../../assets/textures/gtceu/icon/naquadah_alloy_frame.png){align=center width=25} Naquadah Alloy Frame | 56 |
+    | ![](../../assets/textures/pack/kubejs/polycarbonate_casing.png){align=center width=25} Polycarbonate Casing | 131 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 3 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 42 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass | 16 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 36 |
     | Vacuum Pumps (all the same tier) | 2 |
 
 **Hatches and buses**

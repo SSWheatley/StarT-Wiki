@@ -25,17 +25,17 @@ The Large Packaging Machine is the big version of the **Packer**. It takes a **P
 
     | Item | Amount |
     | --- | --- |
-    | <HV>**HV**</HV> Robot Arm | 2 |
-    | <EV>**EV**</EV> Circuit | 1 |
-    | HSLA Steel Plate | 3 |
-    | <HV>**HV**</HV> Packer | 1 |
-    | <HV>**HV**</HV> Conveyor Module | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_robot_arm.png){align=center width=25} <HV>**HV**</HV> Robot Arm | 2 |
+    | ![](../../assets/textures/pack/kubejs/ev_universal_circuit.png){align=center width=25} <EV>**EV**</EV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/hsla_steel_plate.png){align=center width=25} HSLA Steel Plate | 3 |
+    | ![](../../assets/textures/gtceu/icon/hv_packer.png){align=center width=25} <HV>**HV**</HV> Packer | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_conveyor_module.png){align=center width=25} <HV>**HV**</HV> Conveyor Module | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Robust Tungstensteel Machine Casing | 49 positions (at least 30 casings) |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 49 positions (at least 30 casings) |
 
 **Hatches and buses**
 

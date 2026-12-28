@@ -28,16 +28,16 @@ The High Pressure Steam Hammer is a steam **Forge Hammer** that runs several rec
 
     | Item | Amount |
     | --- | --- |
-    | Sturdy Steam Machine Casing | 4 |
-    | Invar Gear | 2 |
-    | Normal Potin Fluid Pipe | 2 |
-    | High Pressure Steam Forge Hammer | 1 |
+    | ![](../../assets/textures/pack/kubejs/high_steam_machine_casing.png){align=center width=25} Sturdy Steam Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/invar_gear.png){align=center width=25} Invar Gear | 2 |
+    | ![](../../assets/textures/gtceu/icon/potin_normal_fluid_pipe.png){align=center width=25} Normal Potin Fluid Pipe | 2 |
+    | ![](../../assets/textures/gtceu/icon/hp_steam_forge_hammer.png){align=center width=25} High Pressure Steam Forge Hammer | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Sturdy Steam Machine Casing | 25 positions |
+    | ![](../../assets/textures/pack/kubejs/high_steam_machine_casing.png){align=center width=25} Sturdy Steam Machine Casing | 25 positions |
 
 **Hatches and buses**
 

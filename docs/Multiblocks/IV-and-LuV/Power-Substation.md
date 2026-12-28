@@ -38,17 +38,17 @@ The Power Substation is a giant **battery** for your base.
 
     | Item | Amount |
     | --- | --- |
-    | Lapotron Crystal | 4 |
-    | MPIC Chip | 2 |
-    | <LuV>**LuV**</LuV> Circuit | 2 |
-    | Secure Pallaridium Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/lapotron_crystal.png){align=center width=25} Lapotron Crystal | 4 |
+    | ![](../../assets/textures/gtceu/icon/mpic_chip.png){align=center width=25} MPIC Chip | 2 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 1 |
 
 ??? abstract "Material list"
 
     | Block | At the smallest size | Each extra layer |
     | --- | --- | --- |
-    | Secure Pallaridium Machine Casing | 49 positions | - |
-    | Laminated Glass | 41 | 16 |
+    | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 49 positions | - |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 41 | 16 |
     | Capacitors, or empty capacitors | 9 | 9 |
 
 **Hatches and buses**

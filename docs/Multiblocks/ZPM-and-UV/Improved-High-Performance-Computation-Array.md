@@ -27,16 +27,16 @@ The Improved High Performance Computation Array has room for **25 components** i
 
     | Item | Amount |
     | --- | --- |
-    | High Performance Computation Array (HPCA) | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 1 |
-    | <UHV>**UHV**</UHV> Field Generator | 1 |
-    | Data DNA Disk | 1 |
+    | ![](../../assets/textures/gtceu/icon/high_performance_computation_array.png){align=center width=25} High Performance Computation Array (HPCA) | 1 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 1 |
+    | ![](../../assets/textures/pack/start_core/data_dna_disk.png){align=center width=25} Data DNA Disk | 1 |
     | Ultradense Neutronium Plate | 4 |
-    | 2x Ruthenium Trinium Americium Neutronate Wire | 64 |
-    | Optical Fiber Cable | 64 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |
-    | Utopian Akreyrium | 576 mB |
-    | PCB Coolant | 4,000 mB |
+    | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_double_wire.png){align=center width=25} 2x Ruthenium Trinium Americium Neutronate Wire | 64 |
+    | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 64 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 576 mB |
+    | ![](../../assets/textures/gtceu/fluids/pcb_coolant.png){align=center width=25} PCB Coolant | 4,000 mB |
 
     **Time:** 120 s | **Power:** 245,760 EU/t (<UV>**UV**</UV>)
 
@@ -46,9 +46,9 @@ The Improved High Performance Computation Array has room for **25 components** i
 
     | Block | Amount |
     | --- | --- |
-    | Runic Computer Casing | 17 |
-    | Computer Heat Vent | 35 |
-    | Computer Casing | 20 positions (at least 5 casings) |
+    | ![](../../assets/textures/pack/start_core/runic_computer_casing.png){align=center width=25} Runic Computer Casing | 17 |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 35 |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 20 positions (at least 5 casings) |
 
 **Hatches and buses**
 

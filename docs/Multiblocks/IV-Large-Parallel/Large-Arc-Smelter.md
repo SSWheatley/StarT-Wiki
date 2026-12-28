@@ -26,18 +26,18 @@ The Large Arc Smelter is the big version of the **Arc Furnace**. It takes a **Pa
 
     | Item | Amount |
     | --- | --- |
-    | 1x Platinum Cable | 2 |
-    | Graphite Dust | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Arc Furnace | 1 |
-    | Tantalum Carbide Plate | 3 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/graphite_dust.png){align=center width=25} Graphite Dust | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_arc_furnace.png){align=center width=25} <IV>**IV**</IV> Arc Furnace | 1 |
+    | ![](../../assets/textures/gtceu/icon/tantalum_carbide_plate.png){align=center width=25} Tantalum Carbide Plate | 3 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 64 positions (at least 45 casings) |
-    | Molybdenum Disilicide Coil Block | 6 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 64 positions (at least 45 casings) |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 6 |
 
 **Hatches and buses**
 

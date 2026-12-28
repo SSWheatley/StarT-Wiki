@@ -32,12 +32,12 @@ The Limitless Overactive Alloy Fuser is the best **alloy smelter**, with Boostin
 
     | Item | Amount |
     | --- | --- |
-    | <UIV>**UIV**</UIV> Alloy Smelter | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 6 |
-    | <UIV>**UIV**</UIV> Field Generator | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_alloy_smelter.png){align=center width=25} <UIV>**UIV**</UIV> Alloy Smelter | 1 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 4 |
     | Dense Hyper Voidic Graviton Aborition Steel Plate | 8 |
-    | <UIV>**UIV**</UIV> Robot Arm | 3 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 3 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 8 |
     | 4x Rhenium Super-Composite Alloy Wire | 16 |
     | Primordial Shadowyrm Rotor | 6 |
     | Small Lepton-Resonant Thallium Antimonide Spring | 6 |
@@ -56,17 +56,17 @@ The Limitless Overactive Alloy Fuser is the best **alloy smelter**, with Boostin
 
     | Block | Amount |
     | --- | --- |
-    | Infernally Reinforced Casing | 1,624 |
+    | ![](../../assets/textures/pack/kubejs/infernally_reinforced_casing.png){align=center width=25} Infernally Reinforced Casing | 1,624 |
     | Primordial Shadowyrm Frame | 583 |
-    | Absolute Temperature Smelting Casing | 479 positions |
+    | ![](../../assets/textures/pack/kubejs/absolute_temperature_smelting_casing.png){align=center width=25} Absolute Temperature Smelting Casing | 479 positions |
     | <UIV>**UIV**</UIV> Rotor Holder | 5 |
-    | Nyanium Heat Escape Casing | 145 |
-    | Nyinsane Engine Intake Casing | 237 |
-    | Nyanium Pipe Casing | 280 |
-    | Meowgnificent Nyanium Machine Casing | 41 |
-    | Nyanium Firebox Casing | 108 |
-    | Aberration Casing | 252 |
-    | Heating Coils (any type, all the same) | 345 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 145 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 237 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 280 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 41 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 108 |
+    | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 252 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 345 |
 
 **Hatches and buses**
 

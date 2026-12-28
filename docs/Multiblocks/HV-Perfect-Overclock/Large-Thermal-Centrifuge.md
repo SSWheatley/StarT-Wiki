@@ -30,8 +30,8 @@ The Large Thermal Centrifuge is the **3x3x3 cube** version of the Thermal Centri
 
     | Item | Amount |
     | --- | --- |
-    | <HV>**HV**</HV> Thermal Centrifuge | 1 |
-    | Multiblock Upgrade Kit | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_thermal_centrifuge.png){align=center width=25} <HV>**HV**</HV> Thermal Centrifuge | 1 |
+    | ![](../../assets/textures/pack/kubejs/multiblock_upgrade_kit.png){align=center width=25} Multiblock Upgrade Kit | 1 |
 
     Takes 1 s at 120 EU/t. With Create you can also use the kit on the machine by hand, or with a Deployer.
 
@@ -41,7 +41,7 @@ The Large Thermal Centrifuge is the **3x3x3 cube** version of the Thermal Centri
 
     | Block | Amount |
     | --- | --- |
-    | Silicon Bronze Casing | 25 positions (at least 5 casings) |
+    | ![](../../assets/textures/pack/kubejs/silicon_bronze_casing.png){align=center width=25} Silicon Bronze Casing | 25 positions (at least 5 casings) |
     | Air (in the middle) | 1 |
 
 **Hatches and buses**

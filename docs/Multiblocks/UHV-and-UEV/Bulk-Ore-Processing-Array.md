@@ -31,16 +31,16 @@ The Bulk Ore Processing Array has **Boosting, Bulking and Parallel Hatches** tog
 
     | Item | Amount |
     | --- | --- |
-    | <UHV>**UHV**</UHV> Machine Hull | 1 |
-    | <UHV>**UHV**</UHV> Circuit | 18 |
-    | UEPIC Chip | 64 |
-    | <UHV>**UHV**</UHV> Electric Motor | 8 |
-    | <UHV>**UHV**</UHV> Super Magnetic Core | 12 |
-    | <UHV>**UHV**</UHV> Micro-Fluidic Flow Valve | 8 |
-    | Pure Netherite Gear | 6 |
-    | Small Zircalloy 4 Gear | 4 |
-    | Polyether Ether Ketone | 12,000 mB |
-    | Utopian Akreyrium | 750 mB |
+    | ![](../../assets/textures/gtceu/icon/uhv_machine_hull.png){align=center width=25} <UHV>**UHV**</UHV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 18 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 64 |
+    | ![](../../assets/textures/gtceu/icon/uhv_electric_motor.png){align=center width=25} <UHV>**UHV**</UHV> Electric Motor | 8 |
+    | ![](../../assets/textures/pack/kubejs/uhv_super_magnetic_core.png){align=center width=25} <UHV>**UHV**</UHV> Super Magnetic Core | 12 |
+    | ![](../../assets/textures/pack/kubejs/uhv_microfluidic_flow_valve.png){align=center width=25} <UHV>**UHV**</UHV> Micro-Fluidic Flow Valve | 8 |
+    | ![](../../assets/textures/gtceu/icon/pure_netherite_gear.png){align=center width=25} Pure Netherite Gear | 6 |
+    | ![](../../assets/textures/gtceu/icon/small_zircalloy_4_gear.png){align=center width=25} Small Zircalloy 4 Gear | 4 |
+    | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 12,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 750 mB |
 
     **Time:** 150 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)
 
@@ -50,11 +50,11 @@ The Bulk Ore Processing Array has **Boosting, Bulking and Parallel Hatches** tog
 
     | Block | Amount |
     | --- | --- |
-    | Reinforced Enriched Naquadah Machine Casing | 96 positions (at least 20 casings) |
-    | Enriched Naquadah Firebox Casing | 16 |
-    | Enriched Naquadah Gearbox Casing | 8 |
-    | Enriched Naquadah Pipe Casing | 14 |
-    | Noble Mixing Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 96 positions (at least 20 casings) |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 16 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_gearbox.png){align=center width=25} Enriched Naquadah Gearbox Casing | 8 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 14 |
+    | ![](../../assets/textures/pack/kubejs/noble_mixing_casing.png){align=center width=25} Noble Mixing Casing | 4 |
 
 **Hatches and buses**
 

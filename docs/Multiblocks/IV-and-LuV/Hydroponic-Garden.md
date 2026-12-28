@@ -25,25 +25,25 @@ The Hydroponic Garden grows **crops** in bulk.
 
     | Item | Amount |
     | --- | --- |
-    | 1x Tungsten Cable | 2 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_single_cable.png){align=center width=25} 1x Tungsten Cable | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
     | Greenhouse | 1 |
-    | <IV>**IV**</IV> Field Generator | 1 |
-    | <IV>**IV**</IV> Robot Arm | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_field_generator.png){align=center width=25} <IV>**IV**</IV> Field Generator | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_robot_arm.png){align=center width=25} <IV>**IV**</IV> Robot Arm | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Tungsten Carbide Frame | 60 |
-    | Watertight Casing | 150 positions |
-    | Engine Intake Casing | 12 |
-    | Tempered Glass | 46 |
-    | Water | 21 |
-    | Titanium Pipe Casing | 34 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_frame.png){align=center width=25} Tungsten Carbide Frame | 60 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 150 positions |
+    | ![](../../assets/textures/gtceu/icon/engine_intake_casing.png){align=center width=25} Engine Intake Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 46 |
+    | ![](../../assets/textures/minecraft/fluids/water.png){align=center width=25} Water | 21 |
+    | ![](../../assets/textures/gtceu/icon/titanium_pipe_casing.png){align=center width=25} Titanium Pipe Casing | 34 |
     | Tilled Phyto-Soil | 55 |
-    | Laminated Glass | 55 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 55 |
 
 **Hatches and buses**
 

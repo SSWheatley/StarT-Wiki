@@ -26,21 +26,21 @@ The Large Material Press is the big version of the **Bender, Compressor, Forge H
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Electric Piston | 2 |
-    | 1x Platinum Cable | 2 |
-    | <IV>**IV**</IV> Bender | 1 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Compressor | 1 |
-    | <IV>**IV**</IV> Forming Press | 1 |
-    | <IV>**IV**</IV> Forge Hammer | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_bender.png){align=center width=25} <IV>**IV**</IV> Bender | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_compressor.png){align=center width=25} <IV>**IV**</IV> Compressor | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_forming_press.png){align=center width=25} <IV>**IV**</IV> Forming Press | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_forge_hammer.png){align=center width=25} <IV>**IV**</IV> Forge Hammer | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Stress Proof Casing | 55 positions (at least 40 casings) |
-    | Steel Gearbox Casing | 3 |
-    | Tempered Glass | 3 |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 55 positions (at least 40 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_gearbox.png){align=center width=25} Steel Gearbox Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 3 |
 
 **Hatches and buses**
 

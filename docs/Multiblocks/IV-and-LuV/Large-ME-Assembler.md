@@ -25,12 +25,12 @@ The Large ME Assembler builds **AE2 parts** in bulk.
 
     | Item | Amount |
     | --- | --- |
-    | Fluix Steel Casing | 1 |
-    | <IV>**IV**</IV> Robot Arm | 2 |
-    | <IV>**IV**</IV> Emitter | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/pack/kubejs/fluix_steel_casing.png){align=center width=25} Fluix Steel Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_robot_arm.png){align=center width=25} <IV>**IV**</IV> Robot Arm | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_emitter.png){align=center width=25} <IV>**IV**</IV> Emitter | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
     | Fine Vanadium Gallium Wire | 16 |
-    | 1x Uranium Triplatinum Wire | 8 |
+    | ![](../../assets/textures/gtceu/icon/uranium_triplatinum_single_wire.png){align=center width=25} 1x Uranium Triplatinum Wire | 8 |
 
     **Time:** 30 s | **Power:** 8,192 EU/t (<IV>**IV**</IV>)
 
@@ -38,11 +38,11 @@ The Large ME Assembler builds **AE2 parts** in bulk.
 
     | Block | Amount |
     | --- | --- |
-    | Fluix Steel Casing | 35 positions |
-    | Assembly Line Grating | 2 |
-    | High Power Casing | 8 |
-    | Tungstensteel Pipe Casing | 8 |
-    | Computer Heat Vent | 20 |
+    | ![](../../assets/textures/pack/kubejs/fluix_steel_casing.png){align=center width=25} Fluix Steel Casing | 35 positions |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 2 |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 20 |
 
 **Hatches and buses**
 

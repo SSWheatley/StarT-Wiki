@@ -29,19 +29,19 @@ The Rock Filtrator filters gravel and sand for **geodes and gems**.
 
     | Item | Amount |
     | --- | --- |
-    | <LV>**LV**</LV> Circuit | 4 |
-    | <LV>**LV**</LV> Electric Motor | 4 |
-    | Solid Steel Machine Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/lv_universal_circuit.png){align=center width=25} <LV>**LV**</LV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/lv_electric_motor.png){align=center width=25} <LV>**LV**</LV> Electric Motor | 4 |
+    | ![](../../assets/textures/gtceu/icon/steel_machine_casing.png){align=center width=25} Solid Steel Machine Casing | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Solid Machine Casing | 16 positions |
-    | Steel Firebox Casing | 7 |
-    | Cupronickel Coil Block | 1 |
-    | Tempered Glass | 8 |
-    | Treated Wood Reinforced Mesh | 2 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 16 positions |
+    | ![](../../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 7 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Cupronickel Coil Block | 1 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 8 |
+    | ![](../../assets/textures/pack/kubejs/meshblock.png){align=center width=25} Treated Wood Reinforced Mesh | 2 |
 
 **Hatches and buses**
 

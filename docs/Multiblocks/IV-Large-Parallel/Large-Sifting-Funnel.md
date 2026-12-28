@@ -26,18 +26,18 @@ The Large Sifting Funnel is the big version of the **Sifter**. It takes a **Para
 
     | Item | Amount |
     | --- | --- |
-    | HSLA Steel Plate | 4 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Electric Piston | 2 |
-    | <IV>**IV**</IV> Sifter | 1 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/hsla_steel_plate.png){align=center width=25} HSLA Steel Plate | 4 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_sifter.png){align=center width=25} <IV>**IV**</IV> Sifter | 1 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Vibration-Safe Casing | 68 positions (at least 50 casings) |
-    | Assembly Line Grating | 18 |
+    | ![](../../assets/textures/gtceu/icon/vibration_safe_casing.png){align=center width=25} Vibration-Safe Casing | 68 positions (at least 50 casings) |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 18 |
 
 **Hatches and buses**
 

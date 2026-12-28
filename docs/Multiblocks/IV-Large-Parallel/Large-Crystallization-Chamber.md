@@ -26,18 +26,18 @@ The Large Crystallization Chamber is the big version of the **Autoclave**. It ta
 
     | Item | Amount |
     | --- | --- |
-    | Double HSLA Steel Plate | 4 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Autoclave | 1 |
-    | <IV>**IV**</IV> Electric Pump | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_hsla_steel_plate.png){align=center width=25} Double HSLA Steel Plate | 4 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_autoclave.png){align=center width=25} <IV>**IV**</IV> Autoclave | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Watertight Casing | 41 positions (at least 30 casings) |
-    | Steel Pipe Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 41 positions (at least 30 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 3 |
 
 **Hatches and buses**
 

@@ -30,20 +30,20 @@ The Cleanroom is a clean box you put machines in. Some recipes, such as better c
 
     | Item | Amount |
     | --- | --- |
-    | Item Filter | 3 |
-    | Stainless Steel Rotor | 2 |
-    | <HV>**HV**</HV> Machine Hull | 1 |
-    | <HV>**HV**</HV> Electric Motor | 2 |
-    | <HV>**HV**</HV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/item_filter.png){align=center width=25} Item Filter | 3 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_rotor.png){align=center width=25} Stainless Steel Rotor | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_machine_hull.png){align=center width=25} <HV>**HV**</HV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_motor.png){align=center width=25} <HV>**HV**</HV> Electric Motor | 2 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Plascrete | all walls, the floor and the edges of the ceiling |
-    | Cleanroom Glass | swaps for Plascrete anywhere, for windows |
-    | Filter Casing | the ceiling, except the edges |
-    | Iron Door | up to 4 doors |
+    | ![](../../assets/textures/gtceu/icon/plascrete.png){align=center width=25} Plascrete | all walls, the floor and the edges of the ceiling |
+    | ![](../../assets/textures/gtceu/icon/cleanroom_glass.png){align=center width=25} Cleanroom Glass | swaps for Plascrete anywhere, for windows |
+    | ![](../../assets/textures/gtceu/icon/filter_casing.png){align=center width=25} Filter Casing | the ceiling, except the edges |
+    | ![](../../assets/textures/minecraft/icon/iron_door.png){align=center width=25} Iron Door | up to 4 doors |
 
 **Hatches and buses**
 

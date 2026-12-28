@@ -24,16 +24,16 @@ The Implosion Compressor uses **explosives** to turn gem dusts back into gems.
 
     | Item | Amount |
     | --- | --- |
-    | Obsidian | 3 |
-    | <HV>**HV**</HV> Circuit | 3 |
-    | Solid Machine Casing | 1 |
-    | 1x Gold Cable | 2 |
+    | ![](../../assets/textures/minecraft/icon/obsidian.png){align=center width=25} Obsidian | 3 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 3 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/gold_single_cable.png){align=center width=25} 1x Gold Cable | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Solid Machine Casing | 25 positions (at least 14 casings) |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 25 positions (at least 14 casings) |
 
 **Hatches and buses**
 

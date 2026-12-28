@@ -29,21 +29,21 @@ The Industrial Barrel does most of what both Large Barrels can do, and gets fast
 
     | Item | Amount |
     | --- | --- |
-    | 1x Gold Cable | 2 |
-    | Kanthal Spring | 1 |
-    | <HV>**HV**</HV> Electric Pump | 2 |
-    | <HV>**HV**</HV> Emitter | 1 |
-    | <HV>**HV**</HV> Circuit | 2 |
-    | <HV>**HV**</HV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/gold_single_cable.png){align=center width=25} 1x Gold Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/kanthal_spring.png){align=center width=25} Kanthal Spring | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_pump.png){align=center width=25} <HV>**HV**</HV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_emitter.png){align=center width=25} <HV>**HV**</HV> Emitter | 1 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_machine_hull.png){align=center width=25} <HV>**HV**</HV> Machine Hull | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Clean Stainless Steel Casing | 56 positions |
-    | Black Steel Frame | 20 |
-    | Steel Pipe Casing | 4 |
-    | Laminated Glass | 9 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 56 positions |
+    | ![](../../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 20 |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 9 |
 
 **Hatches and buses**
 

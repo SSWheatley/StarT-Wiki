@@ -26,19 +26,19 @@ The Large Wire Factory is the big version of the **Wiremill**. It takes a **Para
 
     | Item | Amount |
     | --- | --- |
-    | HSLA Steel Plate | 2 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | HSLA Steel Spring | 2 |
-    | <IV>**IV**</IV> Wiremill | 1 |
-    | <IV>**IV**</IV> Electric Motor | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/hsla_steel_plate.png){align=center width=25} HSLA Steel Plate | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/hsla_steel_spring.png){align=center width=25} HSLA Steel Spring | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_wiremill.png){align=center width=25} <IV>**IV**</IV> Wiremill | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_motor.png){align=center width=25} <IV>**IV**</IV> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Stress Proof Casing | 37 positions (at least 25 casings) |
-    | Titanium Gearbox Casing | 2 |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 37 positions (at least 25 casings) |
+    | ![](../../assets/textures/gtceu/icon/titanium_gearbox.png){align=center width=25} Titanium Gearbox Casing | 2 |
 
 **Hatches and buses**
 

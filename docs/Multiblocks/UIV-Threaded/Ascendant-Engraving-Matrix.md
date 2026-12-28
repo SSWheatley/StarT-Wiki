@@ -32,16 +32,16 @@ Runs **laser engraver and rune** recipes in one machine.
     | Item | Amount |
     | --- | --- |
     | Trikoductive Neutro-steel Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 36 |
-    | <UIV>**UIV**</UIV> Laser Engraver | 8 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 36 |
+    | ![](../../assets/textures/gtceu/icon/uiv_laser_engraver.png){align=center width=25} <UIV>**UIV**</UIV> Laser Engraver | 8 |
     | Runic Circuitry Assembly Station | 16 |
     | Runic Inscriber and Manifold Manipulator | 16 |
-    | Prisma-Helical Nucleus | 9 |
-    | <UIV>**UIV**</UIV> Emitter | 24 |
-    | <UIV>**UIV**</UIV> Field Generator | 16 |
-    | <UIV>**UIV**</UIV> Catalyst Core | 24 |
-    | <UIV>**UIV**</UIV> Sensor | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 9 |
+    | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_catalyst_core.png){align=center width=25} <UIV>**UIV**</UIV> Catalyst Core | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Trikoductive Neutro-steel Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,18 +55,18 @@ Runs **laser engraver and rune** recipes in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Nyanium Heat Escape Casing | 21 |
-    | Ionic Engraving Casing | 602 positions |
-    | Draco-Breath Resilient Fusion Glass | 612 |
-    | Draconic-Assembly Grating | 429 |
-    | Nyinsane Engine Intake Casing | 20 |
-    | Superconducting Coil Block | 60 |
-    | Secure Pallaridium Machine Casing | 96 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 21 |
+    | ![](../../assets/textures/pack/kubejs/ionic_engraving_casing.png){align=center width=25} Ionic Engraving Casing | 602 positions |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 612 |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 429 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 20 |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 60 |
+    | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 96 |
     | Expetidalloy D-17 Frame | 72 |
-    | Reinforced Melodium Casing | 24 |
-    | Advanced Fusion Coil | 36 |
-    | Keelagraver Manipulator & Acuancentrator Capable Runicalium Casing | 1 |
-    | Schrubblaser Beam Concentrator & Emitter Capable Prismalium Casing | 6 |
+    | ![](../../assets/textures/pack/kubejs/melodium_casing.png){align=center width=25} Reinforced Melodium Casing | 24 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 36 |
+    | ![](../../assets/textures/pack/kubejs/inscribe_casing.png){align=center width=25} Keelagraver Manipulator & Acuancentrator Capable Runicalium Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/laser_casing.png){align=center width=25} Schrubblaser Beam Concentrator & Emitter Capable Prismalium Casing | 6 |
     | Threading Controller | 1 |
     | Threading blocks (your choice, they set the threading stats) | 9 |
 

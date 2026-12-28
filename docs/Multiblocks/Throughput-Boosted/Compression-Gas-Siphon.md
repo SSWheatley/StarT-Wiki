@@ -29,15 +29,15 @@ The Compression Gas Siphon is a boosted **Gas Collector**.
 
     | Item | Amount |
     | --- | --- |
-    | Iridium Frame | 8 |
-    | Double Iridium Plate | 4 |
-    | Stainless Steel Plate | 16 |
-    | Large Iridium Fluid Pipe | 6 |
-    | <IV>**IV**</IV> Fluid Regulator | 4 |
-    | HSS-G Spring | 4 |
-    | <LuV>**LuV**</LuV> Circuit | 4 |
-    | 2x Niobium Titanium Cable | 8 |
-    | Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/iridium_frame.png){align=center width=25} Iridium Frame | 8 |
+    | ![](../../assets/textures/gtceu/icon/double_iridium_plate.png){align=center width=25} Double Iridium Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_plate.png){align=center width=25} Stainless Steel Plate | 16 |
+    | ![](../../assets/textures/gtceu/icon/iridium_large_fluid_pipe.png){align=center width=25} Large Iridium Fluid Pipe | 6 |
+    | ![](../../assets/textures/gtceu/icon/iv_fluid_regulator.png){align=center width=25} <IV>**IV**</IV> Fluid Regulator | 4 |
+    | ![](../../assets/textures/gtceu/icon/hssg_spring.png){align=center width=25} HSS-G Spring | 4 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/niobium_titanium_double_cable.png){align=center width=25} 2x Niobium Titanium Cable | 8 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
 
     **Time:** 20 s | **Power:** 15,360 EU/t (<LuV>**LuV**</LuV>)
 
@@ -47,14 +47,14 @@ The Compression Gas Siphon is a boosted **Gas Collector**.
 
     | Block | Amount |
     | --- | --- |
-    | Clean Stainless Steel Casing | 52 positions (at least 10 casings) |
-    | Pallaridium Pipe Casing | 17 |
-    | Laminated Glass | 6 |
-    | Iridium Frame | 16 |
-    | Molybdenum Disilicide Coil Block | 12 |
-    | Chemically Inert PTFE Machine Casing | 41 |
-    | Unreal Engine Intake Casing | 8 |
-    | High Power Casing | 10 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 52 positions (at least 10 casings) |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 17 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 6 |
+    | ![](../../assets/textures/gtceu/icon/iridium_frame.png){align=center width=25} Iridium Frame | 16 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 12 |
+    | ![](../../assets/textures/gtceu/icon/inert_machine_casing.png){align=center width=25} Chemically Inert PTFE Machine Casing | 41 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_engine_intake_casing.png){align=center width=25} Unreal Engine Intake Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 10 |
 
 **Hatches and buses**
 

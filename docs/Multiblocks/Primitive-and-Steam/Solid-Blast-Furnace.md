@@ -23,17 +23,17 @@ The Solid Blast Furnace is the upgrade to the Primitive Blast Furnace. It makes 
 
     | Item | Amount |
     | --- | --- |
-    | Steel Rod | 3 |
-    | Steel Screw | 2 |
-    | Steel Plate | 1 |
-    | Sturdy Steam Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/steel_rod.png){align=center width=25} Steel Rod | 3 |
+    | ![](../../assets/textures/gtceu/icon/steel_screw.png){align=center width=25} Steel Screw | 2 |
+    | ![](../../assets/textures/gtceu/icon/steel_plate.png){align=center width=25} Steel Plate | 1 |
+    | ![](../../assets/textures/pack/kubejs/high_steam_machine_casing.png){align=center width=25} Sturdy Steam Machine Casing | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Sturdy Steam Machine Casing | 23 positions (at least 15 casings) |
-    | Steel Firebox Casing | 9 |
+    | ![](../../assets/textures/pack/kubejs/high_steam_machine_casing.png){align=center width=25} Sturdy Steam Machine Casing | 23 positions (at least 15 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 9 |
 
 **Hatches and buses**
 

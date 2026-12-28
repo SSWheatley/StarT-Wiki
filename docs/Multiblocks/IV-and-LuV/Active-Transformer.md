@@ -29,10 +29,10 @@ The Active Transformer changes power between normal hatches and **lasers**, and 
     | Item | Amount |
     | --- | --- |
     | <LuV>**LuV**</LuV> Transformer | 1 |
-    | <LuV>**LuV**</LuV> Circuit | 2 |
-    | 1x Indium Tin Barium Titanium Cuprate Wire | 8 |
-    | UHPIC Chip | 2 |
-    | PCB Coolant | 1,000 mB |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/indium_tin_barium_titanium_cuprate_single_wire.png){align=center width=25} 1x Indium Tin Barium Titanium Cuprate Wire | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 2 |
+    | ![](../../assets/textures/gtceu/fluids/pcb_coolant.png){align=center width=25} PCB Coolant | 1,000 mB |
 
     **Time:** 15 s | **Power:** 30,720 EU/t (<LuV>**LuV**</LuV>)
 
@@ -40,8 +40,8 @@ The Active Transformer changes power between normal hatches and **lasers**, and 
 
     | Block | Amount |
     | --- | --- |
-    | High Power Casing | 25 positions (at least 12 casings) |
-    | Superconducting Coil Block | 1 (in the middle) |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 25 positions (at least 12 casings) |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 1 (in the middle) |
 
 **Hatches and buses**
 

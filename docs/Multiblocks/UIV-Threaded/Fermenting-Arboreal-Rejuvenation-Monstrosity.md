@@ -32,16 +32,16 @@ Grows things: **crops, trees, fish and bonemeal** in one machine.
     | Item | Amount |
     | --- | --- |
     | Soul Ascendant Cuperite Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 32 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
     | Hydroponic Garden | 64 |
     | Tree Synthesizer | 64 |
     | Industrial Fishery | 64 |
     | Composting Factory | 64 |
-    | Prisma-Helical Nucleus | 8 |
-    | <UIV>**UIV**</UIV> Conveyor Module | 24 |
-    | <UIV>**UIV**</UIV> Robot Arm | 16 |
-    | <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Soul Ascendant Cuperite Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -56,17 +56,17 @@ Grows things: **crops, trees, fish and bonemeal** in one machine.
     | Block | Amount |
     | --- | --- |
     | Chaotixic Alloy Frame | 166 |
-    | True Revitilization Casing | 630 positions |
-    | Nyinsane Engine Intake Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/true_revitilization_casing.png){align=center width=25} True Revitilization Casing | 630 positions |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 4 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
-    | Advanced Fusion Coil | 11 |
-    | Nyanium Pipe Casing | 44 |
-    | Water | 43 |
-    | Rich Soil Farmland | 54 |
-    | Draco-Breath Resilient Fusion Glass | 123 |
-    | Podzol | 25 |
-    | Spruce Fence | 4 |
-    | Spruce Leaves | 8 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 11 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 44 |
+    | ![](../../assets/textures/minecraft/fluids/water.png){align=center width=25} Water | 43 |
+    | ![](../../assets/textures/farmersdelight/icon/rich_soil_farmland.png){align=center width=25} Rich Soil Farmland | 54 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 123 |
+    | ![](../../assets/textures/minecraft/icon/podzol.png){align=center width=25} Podzol | 25 |
+    | ![](../../assets/textures/minecraft/icon/spruce_fence.png){align=center width=25} Spruce Fence | 4 |
+    | ![](../../assets/textures/minecraft/icon/spruce_leaves.png){align=center width=25} Spruce Leaves | 8 |
     | Threading Controller | 1 |
 
 **Hatches and buses**

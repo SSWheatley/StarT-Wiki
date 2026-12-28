@@ -30,12 +30,12 @@ The fourth Fusion Reactor.
 
     | Item | Amount |
     | --- | --- |
-    | Advanced Fusion Coil | 1 |
-    | <UIV>**UIV**</UIV> Circuit | 4 |
-    | Decaying Star | 1 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 1 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 4 |
+    | ![](../../assets/textures/pack/kubejs/decaying_star.png){align=center width=25} Decaying Star | 1 |
     | Double Magmada Alloy Plate | 1 |
-    | <UHV>**UHV**</UHV> Field Generator | 2 |
-    | UEPIC Chip | 128 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 2 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 128 |
     | 1x Enriched Pallarovium Alloy Wire | 32 |
     | Naquadated Soldering Alloy | 1,152 mB |
     | Cerium Tritelluride | 1,152 mB |
@@ -48,9 +48,9 @@ The fourth Fusion Reactor.
 
     | Block | Amount |
     | --- | --- |
-    | Fusion Casing MK IV | 112 positions |
-    | Draco-Breath Resilient Fusion Glass or Fusion Casing MK IV | 47 |
-    | Advanced Fusion Coil | 4 |
+    | ![](../../assets/textures/pack/start_core/fusion_casing_mk4.png){align=center width=25} Fusion Casing MK IV | 112 positions |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass or Fusion Casing MK IV | 47 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 4 |
     | Fusion Reflector | 36 |
 
 **Hatches and buses**

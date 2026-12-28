@@ -26,18 +26,18 @@ The Large Electromagnet is the big version of the **Electromagnetic Separator an
 
     | Item | Amount |
     | --- | --- |
-    | Blue Steel Plate | 4 |
-    | 4x Osmium Wire | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Electromagnetic Separator | 1 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/blue_steel_plate.png){align=center width=25} Blue Steel Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/osmium_quadruple_wire.png){align=center width=25} 4x Osmium Wire | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electromagnetic_separator.png){align=center width=25} <IV>**IV**</IV> Electromagnetic Separator | 1 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Nonconducting Casing | 47 positions (at least 35 casings) |
-    | Electrolytic Cell | 12 |
+    | ![](../../assets/textures/gtceu/icon/nonconducting_casing.png){align=center width=25} Nonconducting Casing | 47 positions (at least 35 casings) |
+    | ![](../../assets/textures/gtceu/icon/electrolytic_cell.png){align=center width=25} Electrolytic Cell | 12 |
 
 **Hatches and buses**
 

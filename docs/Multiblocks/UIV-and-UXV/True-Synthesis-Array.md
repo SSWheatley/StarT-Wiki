@@ -30,13 +30,13 @@ The True Synthesis Array is a boosted **Advanced Synthesis Plant** with recipes 
 
     | Item | Amount |
     | --- | --- |
-    | <UIV>**UIV**</UIV> Machine Hull | 1 |
-    | <UIV>**UIV**</UIV> Sensor | 4 |
-    | <UIV>**UIV**</UIV> Robot Arm | 4 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_machine_hull.png){align=center width=25} <UIV>**UIV**</UIV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
     | Abyssal Alloy Rotor | 2 |
     | Large Nyanium Fluid Pipe | 6 |
-    | <UIV>**UIV**</UIV> Circuit | 6 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 6 |
     | Lepton-Resonant Thallium Antimonide Spring | 2 |
     | Naquadated Soldering Alloy | 1,872 mB |
     | Dragon Breath | 1,750 mB |
@@ -49,14 +49,14 @@ The True Synthesis Array is a boosted **Advanced Synthesis Plant** with recipes 
 
     | Block | Amount |
     | --- | --- |
-    | Cattomolymer Casing | 480 positions |
-    | Nyanium Heat Escape Casing | 54 |
+    | ![](../../assets/textures/pack/kubejs/cattomolymer_casing.png){align=center width=25} Cattomolymer Casing | 480 positions |
+    | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 54 |
     | Draconyallium Frame | 97 |
-    | Nyanium Pipe Casing | 104 |
-    | Nyinsane Engine Intake Casing | 77 |
-    | Rhenotax Coil | 96 |
-    | Meowgnificent Nyanium Machine Casing | 12 |
-    | Nyanium Firebox Casing | 24 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 104 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 77 |
+    | ![](../../assets/textures/pack/kubejs/rhenotax_coil.png){align=center width=25} Rhenotax Coil | 96 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 24 |
 
 **Hatches and buses**
 

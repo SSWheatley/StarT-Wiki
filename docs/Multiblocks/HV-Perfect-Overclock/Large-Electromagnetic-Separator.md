@@ -30,8 +30,8 @@ The Large Electromagnetic Separator is the **3x3x3 cube** version of the Electro
 
     | Item | Amount |
     | --- | --- |
-    | <HV>**HV**</HV> Electromagnetic Separator | 1 |
-    | Multiblock Upgrade Kit | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_electromagnetic_separator.png){align=center width=25} <HV>**HV**</HV> Electromagnetic Separator | 1 |
+    | ![](../../assets/textures/pack/kubejs/multiblock_upgrade_kit.png){align=center width=25} Multiblock Upgrade Kit | 1 |
 
     Takes 1 s at 120 EU/t. With Create you can also use the kit on the machine by hand, or with a Deployer.
 
@@ -41,7 +41,7 @@ The Large Electromagnetic Separator is the **3x3x3 cube** version of the Electro
 
     | Block | Amount |
     | --- | --- |
-    | Manganin Casing | 25 positions (at least 5 casings) |
+    | ![](../../assets/textures/pack/kubejs/manganin_casing.png){align=center width=25} Manganin Casing | 25 positions (at least 5 casings) |
     | Air (in the middle) | 1 |
 
 **Hatches and buses**

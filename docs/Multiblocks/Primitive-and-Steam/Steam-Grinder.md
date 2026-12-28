@@ -28,15 +28,15 @@ The Steam Grinder is a steam **Macerator** that runs several recipes at once. It
 
     | Item | Amount |
     | --- | --- |
-    | Steam Machine Casing | 6 |
-    | Potin Gear | 2 |
-    | Low Pressure Steam Macerator | 1 |
+    | ![](../../assets/textures/gtceu/icon/steam_machine_casing.png){align=center width=25} Steam Machine Casing | 6 |
+    | ![](../../assets/textures/gtceu/icon/potin_gear.png){align=center width=25} Potin Gear | 2 |
+    | ![](../../assets/textures/gtceu/icon/lp_steam_macerator.png){align=center width=25} Low Pressure Steam Macerator | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Steam Machine Casing | 25 positions (at least 14 casings) |
+    | ![](../../assets/textures/gtceu/icon/steam_machine_casing.png){align=center width=25} Steam Machine Casing | 25 positions (at least 14 casings) |
 
 **Hatches and buses**
 

@@ -28,21 +28,21 @@ The Primitive Pump makes free **Water** once a second, with no power.
 
     | Item | Amount |
     | --- | --- |
-    | Iron Ring | 1 |
-    | Normal Wood Fluid Pipe | 1 |
-    | Iron Screw | 1 |
-    | Iron Rotor | 1 |
-    | Treated Wood Planks | 1 |
-    | Cobblestone Slab | 2 |
-    | Large Wood Fluid Pipe | 1 |
+    | ![](../../assets/textures/gtceu/icon/iron_ring.png){align=center width=25} Iron Ring | 1 |
+    | ![](../../assets/textures/gtceu/icon/wood_normal_fluid_pipe.png){align=center width=25} Normal Wood Fluid Pipe | 1 |
+    | ![](../../assets/textures/gtceu/icon/iron_screw.png){align=center width=25} Iron Screw | 1 |
+    | ![](../../assets/textures/gtceu/icon/iron_rotor.png){align=center width=25} Iron Rotor | 1 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_planks.png){align=center width=25} Treated Wood Planks | 1 |
+    | ![](../../assets/textures/minecraft/icon/cobblestone_slab.png){align=center width=25} Cobblestone Slab | 2 |
+    | ![](../../assets/textures/gtceu/icon/wood_large_fluid_pipe.png){align=center width=25} Large Wood Fluid Pipe | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Pump Deck | 10 |
-    | Treated Wood Frame | 10 |
-    | Output hatch | 1 |
+    | ![](../../assets/textures/gtceu/icon/pump_deck.png){align=center width=25} Pump Deck | 10 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_frame.png){align=center width=25} Treated Wood Frame | 10 |
+    | ![](../../assets/textures/gtceu/icon/lv_output_hatch.png){align=center width=25} Output hatch | 1 |
 
 **Hatches and buses**
 

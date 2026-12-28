@@ -26,21 +26,21 @@ The Large Brewing Vat is the big version of the **Brewery, Fermenter and Fluid H
 
     | Item | Amount |
     | --- | --- |
-    | Molybdenum Disilicide Spring | 2 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Fermenter | 1 |
-    | <IV>**IV**</IV> Brewery | 1 |
-    | <IV>**IV**</IV> Fluid Heater | 1 |
-    | <IV>**IV**</IV> Electric Pump | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_spring.png){align=center width=25} Molybdenum Disilicide Spring | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_fermenter.png){align=center width=25} <IV>**IV**</IV> Fermenter | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_brewery.png){align=center width=25} <IV>**IV**</IV> Brewery | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_fluid_heater.png){align=center width=25} <IV>**IV**</IV> Fluid Heater | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Corrosion Proof Casing | 65 positions (at least 50 casings) |
-    | Steel Pipe Casing | 3 |
-    | Molybdenum Disilicide Coil Block | 8 |
+    | ![](../../assets/textures/gtceu/icon/corrosion_proof_casing.png){align=center width=25} Corrosion Proof Casing | 65 positions (at least 50 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 8 |
 
 **Hatches and buses**
 

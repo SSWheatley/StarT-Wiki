@@ -31,14 +31,14 @@ The Rotary Hearth Furnace is an **Electric Blast Furnace with Parallel Hatches**
 
     | Item | Amount |
     | --- | --- |
-    | Tungsten Carbide Frame | 1 |
-    | <UHV>**UHV**</UHV> Circuit | 2 |
-    | Dense Naquadah Alloy Plate | 4 |
-    | <ZPM>**ZPM**</ZPM> Field Generator | 2 |
-    | Naquadah Spring | 4 |
-    | Fine Uranium Rhodium Dinaquadide Wire | 32 |
-    | HSS-S Screw | 6 |
-    | Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_frame.png){align=center width=25} Tungsten Carbide Frame | 1 |
+    | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/dense_naquadah_alloy_plate.png){align=center width=25} Dense Naquadah Alloy Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/zpm_field_generator.png){align=center width=25} <ZPM>**ZPM**</ZPM> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/naquadah_spring.png){align=center width=25} Naquadah Spring | 4 |
+    | ![](../../assets/textures/gtceu/icon/fine_uranium_rhodium_dinaquadide_wire.png){align=center width=25} Fine Uranium Rhodium Dinaquadide Wire | 32 |
+    | ![](../../assets/textures/gtceu/icon/hsss_screw.png){align=center width=25} HSS-S Screw | 6 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
 
     **Time:** 20 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
 
@@ -48,14 +48,14 @@ The Rotary Hearth Furnace is an **Electric Blast Furnace with Parallel Hatches**
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 389 positions (at least 360 casings) |
-    | Heating Coils (any type, all the same) | 96 |
-    | Naquadah Alloy Frame | 132 |
-    | Robust Tungstensteel Machine Casing | 88 |
-    | Tungstensteel Firebox Casing | 28 |
-    | Tungstensteel Pipe Casing | 72 |
-    | Extreme Engine Intake Casing | 40 |
-    | Heat Vent | 20 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 389 positions (at least 360 casings) |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 96 |
+    | ![](../../assets/textures/gtceu/icon/naquadah_alloy_frame.png){align=center width=25} Naquadah Alloy Frame | 132 |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 88 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_firebox_casing.png){align=center width=25} Tungstensteel Firebox Casing | 28 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 72 |
+    | ![](../../assets/textures/gtceu/icon/extreme_engine_intake_casing.png){align=center width=25} Extreme Engine Intake Casing | 40 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 20 |
 
 **Hatches and buses**
 

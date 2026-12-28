@@ -25,21 +25,21 @@ The Large Engraving Laser is the big version of the **Laser Engraver**. It takes
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Emitter | 2 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Electric Piston | 2 |
-    | <IV>**IV**</IV> Laser Engraver | 1 |
-    | Double Tantalum Carbide Plate | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_emitter.png){align=center width=25} <IV>**IV**</IV> Emitter | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_laser_engraver.png){align=center width=25} <IV>**IV**</IV> Laser Engraver | 1 |
+    | ![](../../assets/textures/gtceu/icon/double_tantalum_carbide_plate.png){align=center width=25} Double Tantalum Carbide Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Tungstensteel Pipe Casing | 1 |
-    | Laser-Safe Engraving Casing | 65 positions (at least 50 casings) |
-    | Tempered Glass | 8 |
-    | Assembly Line Grating | 8 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/laser_safe_engraving_casing.png){align=center width=25} Laser-Safe Engraving Casing | 65 positions (at least 50 casings) |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 8 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 8 |
 
 **Hatches and buses**
 

@@ -53,11 +53,11 @@ The Energy Hatch can be any amperage, so a 16A hatch gives two more overclocks t
 
     | Block | Amount |
     |---|---|
-    | Clean Machine Casing | 19 positions (at least 10 casings) |
-    | Stainless Steel Firebox Casing | 12 |
-    | Heatproof Machine Casing | 8 |
-    | Titanium Pipe Casing | 4 |
-    | Black Steel Frame | 13 |
+    | ![](../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Machine Casing | 19 positions (at least 10 casings) |
+    | ![](../assets/textures/pack/kubejs/stainless_steel_firebox_casing.png){align=center width=25} Stainless Steel Firebox Casing | 12 |
+    | ![](../assets/textures/gtceu/icon/heatproof_machine_casing.png){align=center width=25} Heatproof Machine Casing | 8 |
+    | ![](../assets/textures/gtceu/icon/titanium_pipe_casing.png){align=center width=25} Titanium Pipe Casing | 4 |
+    | ![](../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 13 |
 
     **Controller** - Crafting table: HV Extractor, 2x HV Electric Pump, Tempered Glass, Lumium Quadruple Wire, 2x Stainless Steel Plate, 2x HV Circuit
 
@@ -76,12 +76,12 @@ The Energy Hatch can be any amperage, so a 16A hatch gives two more overclocks t
 
     | Block | Amount |
     |---|---|
-    | Clean Machine Casing | 52 positions (at least 5 casings) |
-    | Steel Firebox Casing | 12 |
-    | Stainless Steel Gearbox | 4 |
-    | Steel Machine Casing | 4 |
-    | Steel Pipe Casing | 4 |
-    | Muffler Hatch | 1 |
+    | ![](../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Machine Casing | 52 positions (at least 5 casings) |
+    | ![](../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 12 |
+    | ![](../assets/textures/gtceu/icon/stainless_steel_gearbox.png){align=center width=25} Stainless Steel Gearbox | 4 |
+    | ![](../assets/textures/gtceu/icon/steel_machine_casing.png){align=center width=25} Steel Machine Casing | 4 |
+    | ![](../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 4 |
+    | ![](../assets/textures/gtceu/icon/lv_muffler_hatch.png){align=center width=25} Muffler Hatch | 1 |
 
     **Controller** - Crafting table: HV Machine Hull, HV Circuit, 2x Blue Steel Gear, 3x Black Steel Plate, 2x Gold Cable
 
@@ -100,10 +100,10 @@ The Energy Hatch can be any amperage, so a 16A hatch gives two more overclocks t
 
     | Block | Amount |
     |---|---|
-    | Beryllium Bronze Casing | 35 positions (at least 5 casings) |
-    | Steel Pipe Casing | 1 |
-    | Stainless Steel Gearbox | 2 |
-    | Tempered Glass | 6 |
+    | ![](../assets/textures/pack/kubejs/beryllium_bronze_casing.png){align=center width=25} Beryllium Bronze Casing | 35 positions (at least 5 casings) |
+    | ![](../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 1 |
+    | ![](../assets/textures/gtceu/icon/stainless_steel_gearbox.png){align=center width=25} Stainless Steel Gearbox | 2 |
+    | ![](../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 6 |
 
     **Controller** - Crafting table: HV Cutter, 2x EV Circuit, 2x Blue Steel Buzz Saw Blade, 2x Gold Cable, HV Electric Pump, HV Conveyor Module
 
@@ -122,11 +122,11 @@ The Energy Hatch can be any amperage, so a 16A hatch gives two more overclocks t
 
     | Block | Amount |
     |---|---|
-    | Stable Machine Casing | 27 positions (at least 10 casings) |
-    | Titanium Firebox Casing | 12 |
-    | Heat Vent | 9 |
-    | Black Steel Frame | 24 |
-    | Tempered Glass | 16 |
+    | ![](../assets/textures/gtceu/icon/stable_machine_casing.png){align=center width=25} Stable Machine Casing | 27 positions (at least 10 casings) |
+    | ![](../assets/textures/gtceu/icon/titanium_firebox_casing.png){align=center width=25} Titanium Firebox Casing | 12 |
+    | ![](../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 9 |
+    | ![](../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 24 |
+    | ![](../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 16 |
 
     **Controller** - Crafting table: EV Distillery, 2x IV Circuit, Tempered Glass, 2x Titanium Fluid Pipe, 2x Aluminium Quadruple Cable, EV Electric Pump
 
@@ -145,11 +145,11 @@ The Energy Hatch can be any amperage, so a 16A hatch gives two more overclocks t
 
     | Block | Amount |
     |---|---|
-    | Titanium Firebox Casing | 20 positions (at least 6 casings) |
-    | Stable Machine Casing | 8 |
-    | Heat Vent | 3 |
-    | Black Steel Frame | 24 |
-    | Laminated Glass | 24 |
+    | ![](../assets/textures/gtceu/icon/titanium_firebox_casing.png){align=center width=25} Titanium Firebox Casing | 20 positions (at least 6 casings) |
+    | ![](../assets/textures/gtceu/icon/stable_machine_casing.png){align=center width=25} Stable Machine Casing | 8 |
+    | ![](../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 3 |
+    | ![](../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 24 |
+    | ![](../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 24 |
 
     **Controller** - Crafting table: EV Brewery, 2x EV Electric Pump, Laminated Glass, Aluminium Quadruple Cable, 2x Titanium Plate, 2x IV Circuit
 
@@ -170,13 +170,13 @@ Works like the [EBF]: higher tier coils raise the temperature, which lowers EU/t
 
     | Block | Amount |
     |---|---|
-    | High Temperature Smelting Casing | 32 positions (at least 5 casings) |
-    | Steel Firebox Casing | 24 |
-    | Black Steel Frame | 20 |
-    | Steel Pipe Casing | 8 |
-    | Heat Vent | 12 |
-    | Heating Coil (any tier, all matching) | 40 |
-    | Muffler Hatch | 1 |
+    | ![](../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 32 positions (at least 5 casings) |
+    | ![](../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 24 |
+    | ![](../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 20 |
+    | ![](../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 8 |
+    | ![](../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 12 |
+    | ![](../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coil (any tier, all matching) | 40 |
+    | ![](../assets/textures/gtceu/icon/lv_muffler_hatch.png){align=center width=25} Muffler Hatch | 1 |
 
     **Controller** - Crafting table: Electric Blast Furnace, 2x IV Circuit, 2x Aluminium Double Cable, Double Black Steel Plate, 2x Small Tungsten Spring, EV Sensor
 
@@ -195,10 +195,10 @@ Works like the [EBF]: higher tier coils raise the temperature, which lowers EU/t
 
     | Block | Amount |
     |---|---|
-    | Frostproof Machine Casing | 69 positions (at least 5 casings) |
-    | Extreme Engine Intake Casing | 6 |
-    | Tungstensteel Pipe Casing | 9 |
-    | Tempered Glass | 6 |
+    | ![](../assets/textures/gtceu/icon/frostproof_machine_casing.png){align=center width=25} Frostproof Machine Casing | 69 positions (at least 5 casings) |
+    | ![](../assets/textures/gtceu/icon/extreme_engine_intake_casing.png){align=center width=25} Extreme Engine Intake Casing | 6 |
+    | ![](../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 9 |
+    | ![](../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 6 |
 
     **Controller** - Assembly Line (research: Vacuum Freezer, in a Scanner): Aluminium Frame, 2x LuV Circuit, 4x Double Kanthal Plate, 2x IV Fluid Regulator, 8x Stainless Steel Tiny Fluid Pipe, 4x Niobium Titanium Screw, 432 mB Soldering Alloy
 
@@ -218,12 +218,12 @@ Works like the Pyrolyse Oven: higher tier coils shorten the recipe.
 
     | Block | Amount |
     |---|---|
-    | Robust Machine Casing | 80 positions |
-    | Tungstensteel Frame | 32 |
-    | Extreme Engine Intake Casing | 8 |
-    | Heating Coil (any tier, all matching) | 48 |
-    | Tungstensteel Pipe Casing | 7 |
-    | Muffler Hatch | 1 |
+    | ![](../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Machine Casing | 80 positions |
+    | ![](../assets/textures/gtceu/icon/tungsten_steel_frame.png){align=center width=25} Tungstensteel Frame | 32 |
+    | ![](../assets/textures/gtceu/icon/extreme_engine_intake_casing.png){align=center width=25} Extreme Engine Intake Casing | 8 |
+    | ![](../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coil (any tier, all matching) | 48 |
+    | ![](../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 7 |
+    | ![](../assets/textures/gtceu/icon/lv_muffler_hatch.png){align=center width=25} Muffler Hatch | 1 |
 
     **Controller** - Crafting table: Pyrolyse Oven, 2x LuV Circuit, 2x IV Electric Piston, 2x IV Electric Pump, 2x Graphene Quadruple Cable
 
@@ -244,12 +244,12 @@ Works like the Cracker: higher tier coils lower the EU/t.
     | Block | Amount |
     |---|---|
     | Palladium Substation Casing | 130 positions |
-    | Birmabright Frame | 24 |
-    | Pallaridium Firebox Casing | 12 |
-    | Heating Coil (any tier, all matching) | 48 |
+    | ![](../assets/textures/gtceu/icon/birmabright_frame.png){align=center width=25} Birmabright Frame | 24 |
+    | ![](../assets/textures/pack/kubejs/pallaridium_firebox_casing.png){align=center width=25} Pallaridium Firebox Casing | 12 |
+    | ![](../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coil (any tier, all matching) | 48 |
     | Pallaridium Engine Intake Casing | 2 |
-    | Pallaridium Pipe Casing | 11 |
-    | Muffler Hatch | 1 |
+    | ![](../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 11 |
+    | ![](../assets/textures/gtceu/icon/lv_muffler_hatch.png){align=center width=25} Muffler Hatch | 1 |
 
     **Controller** - Crafting table: Cracker, 2x LuV Circuit, 2x IV Electric Pump, 2x Graphene Octal Cable, 2x HSS-G Coil Block
 
@@ -268,14 +268,14 @@ Works like the Cracker: higher tier coils lower the EU/t.
 
     | Block | Amount |
     |---|---|
-    | Clean Machine Casing | 52 positions (at least 10 casings) |
-    | Pallaridium Pipe Casing | 17 |
-    | Laminated Glass | 6 |
-    | Iridium Frame | 16 |
-    | Molybdenum Disilicide Coil Block | 12 |
-    | Inert Machine Casing | 41 |
+    | ![](../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Machine Casing | 52 positions (at least 10 casings) |
+    | ![](../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 17 |
+    | ![](../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 6 |
+    | ![](../assets/textures/gtceu/icon/iridium_frame.png){align=center width=25} Iridium Frame | 16 |
+    | ![](../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 12 |
+    | ![](../assets/textures/gtceu/icon/inert_machine_casing.png){align=center width=25} Inert Machine Casing | 41 |
     | Pallaridium Engine Intake Casing | 8 |
-    | High Power Casing | 10 |
+    | ![](../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 10 |
 
     **Controller** - Assembly Line (research: IV Gas Collector, in a Scanner): 8x Iridium Frame, 4x Double Iridium Plate, 16x Stainless Steel Plate, 6x Iridium Large Fluid Pipe, 4x IV Fluid Regulator, 4x HSS-G Spring, 4x LuV Circuit, 8x Niobium Titanium Double Cable, 1152 mB Soldering Alloy
 
@@ -299,9 +299,9 @@ The only machine here that also takes a **Parallel Hatch**, so both bonuses appl
     | Palladium Substation Casing | 185 positions |
     | Rhodium Plated Palladium Frame | 24 |
     | Pallaridium Engine Intake Casing | 3 |
-    | Clean Machine Casing | 68 |
-    | Pallaridium Pipe Casing | 21 |
-    | Fusion Glass | 25 |
+    | ![](../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Machine Casing | 68 |
+    | ![](../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 21 |
+    | ![](../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 25 |
 
     **Controller** - Assembly Line (research: Industrial Barrel, in a Scanner): 8x Rhodium Plated Palladium Frame, 4x Double Niobium Titanium Plate, 16x Stainless Steel Plate, 4x Niobium Titanium Huge Fluid Pipe, 6x Niobium Titanium Large Fluid Pipe, 4x LuV Fluid Regulator, 4x HSS-G Spring, 4x LuV Circuit, 8x Niobium Titanium Double Cable, 1152 mB Soldering Alloy
 
@@ -322,13 +322,13 @@ Works like the [ABS]: higher tier coils raise the temperature, which lowers EU/t
 
     | Block | Amount |
     |---|---|
-    | High Temperature Smelting Casing | 99 positions (at least 5 casings) |
-    | Tungsten Frame | 48 |
-    | Heat Vent | 96 |
-    | Heating Coil (any tier, all matching) | 76 |
-    | Enriched Naquadah Pipe Casing | 98 |
+    | ![](../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 99 positions (at least 5 casings) |
+    | ![](../assets/textures/gtceu/icon/tungsten_frame.png){align=center width=25} Tungsten Frame | 48 |
+    | ![](../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 96 |
+    | ![](../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coil (any tier, all matching) | 76 |
+    | ![](../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 98 |
     | Enriched Naquadah Engine Intake Casing | 16 |
-    | Muffler Hatch | 1 |
+    | ![](../assets/textures/gtceu/icon/lv_muffler_hatch.png){align=center width=25} Muffler Hatch | 1 |
 
     **Controller** - Assembly Line (research: Alloy Blast Smelter, in a Research Station): ZPM Alloy Smelter, 2x ZPM Circuit, 2x Double Naquadah Plate, 2x ZPM Emitter, 4x Europium Spring, 8x Vanadium Gallium Cable, 4x Naquadria Screw, 1008 mB Soldering Alloy, 432 mB Polybenzimidazole
 

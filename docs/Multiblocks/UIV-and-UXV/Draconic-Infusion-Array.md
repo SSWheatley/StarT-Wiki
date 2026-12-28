@@ -29,11 +29,11 @@ The Draconic Infusion Array **awakens and enhances** items with draconic energy.
     | Item | Amount |
     | --- | --- |
     | Void Frame | 1 |
-    | <UEV>**UEV**</UEV> Robot Arm | 6 |
-    | <UEV>**UEV**</UEV> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/uev_robot_arm.png){align=center width=25} <UEV>**UEV**</UEV> Robot Arm | 6 |
+    | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 2 |
     | Dense Nyanium Plate | 6 |
-    | <UEV>**UEV**</UEV> Electric Pump | 1 |
-    | UEPIC Chip | 64 |
+    | ![](../../assets/textures/gtceu/icon/uev_electric_pump.png){align=center width=25} <UEV>**UEV**</UEV> Electric Pump | 1 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 64 |
     | Fine Enriched Pallarovium Alloy Wire | 48 |
     | Echo Shard Lens | 3 |
     | Naquadated Soldering Alloy | 57,600 mB |
@@ -48,18 +48,18 @@ The Draconic Infusion Array **awakens and enhances** items with draconic energy.
 
     | Block | Amount |
     | --- | --- |
-    | Reinforced Enriched Naquadah Machine Casing | 79 positions |
-    | Atomic Casing | 36 |
-    | Assembly Line Grating | 57 |
-    | High Power Casing | 28 |
-    | Enriched Naquadah Firebox Casing | 12 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 79 positions |
+    | ![](../../assets/textures/gtceu/icon/atomic_casing.png){align=center width=25} Atomic Casing | 36 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 57 |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 28 |
+    | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 12 |
     | Void Frame | 72 |
-    | Pathway Enscribed, Runically Inscribed Casing | 4 |
-    | Reinforced Fusion Glass | 32 |
-    | Trinium Coil Block | 140 |
-    | Ultra-Resistant Shellite Casing | 48 |
-    | Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 1 |
-    | <ULV>**ULV**</ULV> Input Bus | 7 |
+    | ![](../../assets/textures/pack/kubejs/runic_pathway_casing.png){align=center width=25} Pathway Enscribed, Runically Inscribed Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass | 32 |
+    | ![](../../assets/textures/gtceu/icon/trinium_coil_block.png){align=center width=25} Trinium Coil Block | 140 |
+    | ![](../../assets/textures/pack/kubejs/shellite_casing.png){align=center width=25} Ultra-Resistant Shellite Casing | 48 |
+    | ![](../../assets/textures/pack/kubejs/core_casing.png){align=center width=25} Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/ulv_input_bus.png){align=center width=25} <ULV>**ULV**</ULV> Input Bus | 7 |
 
 **Hatches and buses**
 

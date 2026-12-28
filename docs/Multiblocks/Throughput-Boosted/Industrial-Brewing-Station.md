@@ -29,22 +29,22 @@ The Industrial Brewing Station is a boosted **Brewery**.
 
     | Item | Amount |
     | --- | --- |
-    | <EV>**EV**</EV> Electric Pump | 2 |
-    | Laminated Glass | 1 |
-    | Titanium Plate | 2 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <EV>**EV**</EV> Brewery | 1 |
-    | 4x Aluminium Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/ev_electric_pump.png){align=center width=25} <EV>**EV**</EV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 1 |
+    | ![](../../assets/textures/gtceu/icon/titanium_plate.png){align=center width=25} Titanium Plate | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_brewery.png){align=center width=25} <EV>**EV**</EV> Brewery | 1 |
+    | ![](../../assets/textures/gtceu/icon/aluminium_quadruple_cable.png){align=center width=25} 4x Aluminium Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Titanium Firebox Casing | 20 positions (at least 6 casings) |
-    | Stable Titanium Machine Casing | 8 |
-    | Heat Vent | 3 |
-    | Black Steel Frame | 24 |
-    | Laminated Glass | 24 |
+    | ![](../../assets/textures/gtceu/icon/titanium_firebox_casing.png){align=center width=25} Titanium Firebox Casing | 20 positions (at least 6 casings) |
+    | ![](../../assets/textures/gtceu/icon/stable_machine_casing.png){align=center width=25} Stable Titanium Machine Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 3 |
+    | ![](../../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 24 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 24 |
 
 **Hatches and buses**
 

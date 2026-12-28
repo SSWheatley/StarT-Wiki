@@ -28,18 +28,18 @@ The Steam Ore Factory does the job of the Primitive Ore Factory with **steam**, 
 
     | Item | Amount |
     | --- | --- |
-    | Invar Rod | 3 |
-    | Invar Screw | 2 |
-    | Invar Plate | 1 |
-    | Sturdy Steam Machine Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/invar_rod.png){align=center width=25} Invar Rod | 3 |
+    | ![](../../assets/textures/gtceu/icon/invar_screw.png){align=center width=25} Invar Screw | 2 |
+    | ![](../../assets/textures/gtceu/icon/invar_plate.png){align=center width=25} Invar Plate | 1 |
+    | ![](../../assets/textures/pack/kubejs/high_steam_machine_casing.png){align=center width=25} Sturdy Steam Machine Casing | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Sturdy Steam Machine Casing | 64 positions (at least 40 casings) |
-    | Bronze Pipe Casing | 4 |
-    | Solid Steel Machine Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/high_steam_machine_casing.png){align=center width=25} Sturdy Steam Machine Casing | 64 positions (at least 40 casings) |
+    | ![](../../assets/textures/gtceu/icon/bronze_pipe_casing.png){align=center width=25} Bronze Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/steel_machine_casing.png){align=center width=25} Solid Steel Machine Casing | 4 |
 
 **Hatches and buses**
 

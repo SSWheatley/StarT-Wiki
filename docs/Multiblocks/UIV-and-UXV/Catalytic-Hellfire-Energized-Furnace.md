@@ -33,15 +33,15 @@ The Catalytic Hellfire Energized Furnace is the best **blast furnace**, with Boo
     | Item | Amount |
     | --- | --- |
     | Abyssal Alloy Frame | 1 |
-    | <UIV>**UIV**</UIV> Circuit | 8 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 8 |
     | Dense Primordial Shadowyrm Plate | 4 |
-    | <UIV>**UIV**</UIV> Field Generator | 6 |
-    | <UIV>**UIV**</UIV> Conveyor Module | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 4 |
     | Borealic Steel Gear | 8 |
-    | <UIV>**UIV**</UIV> Electric Motor | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_motor.png){align=center width=25} <UIV>**UIV**</UIV> Electric Motor | 4 |
     | Small Ultispestalloy C/MSH Gear | 18 |
     | Lepton-Resonant Thallium Antimonide Spring | 4 |
-    | <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 4 |
     | Fine Rhenium Super-Composite Alloy Wire | 32 |
     | Zeroidic Trinate-steel Screw | 16 |
     | Naquadated Soldering Alloy | 24,768 mB |
@@ -57,16 +57,16 @@ The Catalytic Hellfire Energized Furnace is the best **blast furnace**, with Boo
 
     | Block | Amount |
     | --- | --- |
-    | Reinforced Brimstone Casing | 840 |
-    | Extreme Temperature Smelting Casing | 1,092 positions |
-    | Heat Vent | 148 |
+    | ![](../../assets/textures/pack/kubejs/reinforced_brimstone_casing.png){align=center width=25} Reinforced Brimstone Casing | 840 |
+    | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 1,092 positions |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 148 |
     | Abyssal Alloy Frame | 436 |
-    | Nyanium Firebox Casing | 92 |
-    | Nyanium Pipe Casing | 468 |
-    | Nyinsane Engine Intake Casing | 124 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 92 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 468 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 124 |
     | <UEV>**UEV**</UEV> Rotor Holder | 4 |
-    | Heating Coils (any type, all the same) | 212 |
-    | Meowgnificent Nyanium Machine Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 212 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 8 |
 
 **Hatches and buses**
 

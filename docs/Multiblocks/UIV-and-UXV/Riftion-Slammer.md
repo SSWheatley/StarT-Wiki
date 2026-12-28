@@ -27,10 +27,10 @@ The Riftion Slammer slams **riftions** together to change them.
 
     | Item | Amount |
     | --- | --- |
-    | <UIV>**UIV**</UIV> Compressor | 4 |
-    | <UIV>**UIV**</UIV> Electric Piston | 24 |
-    | Runic Wave Generator | 16 |
-    | Prismalic Neutron Reflector | 128 |
+    | ![](../../assets/textures/gtceu/icon/uiv_compressor.png){align=center width=25} <UIV>**UIV**</UIV> Compressor | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_piston.png){align=center width=25} <UIV>**UIV**</UIV> Electric Piston | 24 |
+    | ![](../../assets/textures/pack/kubejs/runic_wave_generator.png){align=center width=25} Runic Wave Generator | 16 |
+    | ![](../../assets/textures/pack/kubejs/prismalic_neutron_reflector.png){align=center width=25} Prismalic Neutron Reflector | 128 |
     | Neutrindium Soldering Alloy | 17,280 mB |
     | Pure Dragon Breath | 22,500 mB |
 
@@ -43,16 +43,16 @@ The Riftion Slammer slams **riftions** together to change them.
     | Block | Amount |
     | --- | --- |
     | Hyper Voidic Graviton Aborition Steel Frame | 386 |
-    | Draconicware Casing | 80 |
-    | Nyanium Pipe Casing | 20 |
-    | Auxiliary Fusion Coil MK II | 60 |
-    | Meowgnificent Nyanium Machine Casing | 50 positions |
-    | Aberration Casing | 84 |
-    | Draco-Breath Resilient Fusion Glass | 112 |
-    | Nyinsane Engine Intake Casing | 8 |
-    | <ULV>**ULV**</ULV> Input Bus | 2 |
-    | Prismalic Neutron Reflector Casing | 20 |
-    | Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 80 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 20 |
+    | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk2.png){align=center width=25} Auxiliary Fusion Coil MK II | 60 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 50 positions |
+    | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 84 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 112 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/ulv_input_bus.png){align=center width=25} <ULV>**ULV**</ULV> Input Bus | 2 |
+    | ![](../../assets/textures/pack/kubejs/prismalic_reflector_casing.png){align=center width=25} Prismalic Neutron Reflector Casing | 20 |
+    | ![](../../assets/textures/pack/kubejs/core_casing.png){align=center width=25} Ultra Purpur Powered Core & Draconic Designation Ready Infusion Casing | 1 |
 
 **Hatches and buses**
 

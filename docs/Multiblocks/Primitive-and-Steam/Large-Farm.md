@@ -27,18 +27,18 @@ The Large Farm grows early **crops** for you. It only runs during the **day**.
 
     | Item | Amount |
     | --- | --- |
-    | Treated Wood Stick | 4 |
-    | Treated Wood Planks | 4 |
-    | Bone Meal | 1 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_rod.png){align=center width=25} Treated Wood Stick | 4 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_planks.png){align=center width=25} Treated Wood Planks | 4 |
+    | ![](../../assets/textures/minecraft/icon/bone_meal.png){align=center width=25} Bone Meal | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Treated Wood Planks | 15 positions |
-    | Farmland | 8 |
-    | Treated Wood Frame | 20 |
-    | Water | 1 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_planks.png){align=center width=25} Treated Wood Planks | 15 positions |
+    | ![](../../assets/textures/minecraft/icon/farmland.png){align=center width=25} Farmland | 8 |
+    | ![](../../assets/textures/gtceu/icon/treated_wood_frame.png){align=center width=25} Treated Wood Frame | 20 |
+    | ![](../../assets/textures/minecraft/fluids/water.png){align=center width=25} Water | 1 |
 
 **Hatches and buses**
 

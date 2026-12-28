@@ -28,17 +28,17 @@ The Cracker turns oil products into their **cracked** versions, which give more 
 
     | Item | Amount |
     | --- | --- |
-    | Cupronickel Coil Block | 4 |
-    | <HV>**HV**</HV> Electric Pump | 2 |
-    | <HV>**HV**</HV> Circuit | 2 |
-    | <HV>**HV**</HV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Cupronickel Coil Block | 4 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_pump.png){align=center width=25} <HV>**HV**</HV> Electric Pump | 2 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_machine_hull.png){align=center width=25} <HV>**HV**</HV> Machine Hull | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Clean Stainless Steel Casing | 25 positions (at least 12 casings) |
-    | Heating Coils (any type, all the same) | 16 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 25 positions (at least 12 casings) |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 16 |
 
 **Hatches and buses**
 

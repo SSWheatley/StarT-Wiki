@@ -26,19 +26,19 @@ The Large Chemical Bath is the big version of the **Ore Washer and Chemical Bath
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Electric Pump | 2 |
-    | Tempered Glass | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Ore Washer | 1 |
-    | <IV>**IV**</IV> Conveyor Module | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_ore_washer.png){align=center width=25} <IV>**IV**</IV> Ore Washer | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_conveyor_module.png){align=center width=25} <IV>**IV**</IV> Conveyor Module | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Watertight Casing | 74 positions (at least 55 casings) |
-    | Titanium Pipe Casing | 6 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 74 positions (at least 55 casings) |
+    | ![](../../assets/textures/gtceu/icon/titanium_pipe_casing.png){align=center width=25} Titanium Pipe Casing | 6 |
 
 **Hatches and buses**
 

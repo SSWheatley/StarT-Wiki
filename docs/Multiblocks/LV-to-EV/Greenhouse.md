@@ -25,25 +25,25 @@ The Greenhouse grows **trees, flowers and crops** with power.
 
     | Item | Amount |
     | --- | --- |
-    | Fertilizer | 2 |
+    | ![](../../assets/textures/gtceu/icon/fertilizer.png){align=center width=25} Fertilizer | 2 |
     | Iron Axe (tool) | 1 |
-    | <LV>**LV**</LV> Electric Motor | 2 |
-    | <LV>**LV**</LV> Machine Hull | 1 |
-    | Steel Plate | 2 |
-    | <MV>**MV**</MV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/lv_electric_motor.png){align=center width=25} <LV>**LV**</LV> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/lv_machine_hull.png){align=center width=25} <LV>**LV**</LV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/steel_plate.png){align=center width=25} Steel Plate | 2 |
+    | ![](../../assets/textures/pack/kubejs/mv_universal_circuit.png){align=center width=25} <MV>**MV**</MV> Circuit | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Solid Machine Casing | 23 positions (at least 14 casings) |
-    | Block of Soul Infused | 12 |
-    | Oak Log | 3 |
-    | Oak Leaves | 5 |
-    | Dirt | 5 |
-    | Steel Frame | 40 |
-    | Obsidian Glass | 36 |
-    | Grass Block | 20 |
+    | ![](../../assets/textures/gtceu/icon/solid_machine_casing.png){align=center width=25} Solid Machine Casing | 23 positions (at least 14 casings) |
+    | ![](../../assets/textures/gtceu/icon/soul_infused_block.png){align=center width=25} Block of Soul Infused | 12 |
+    | ![](../../assets/textures/minecraft/icon/oak_log.png){align=center width=25} Oak Log | 3 |
+    | ![](../../assets/textures/minecraft/icon/oak_leaves.png){align=center width=25} Oak Leaves | 5 |
+    | ![](../../assets/textures/minecraft/icon/dirt.png){align=center width=25} Dirt | 5 |
+    | ![](../../assets/textures/gtceu/icon/steel_frame.png){align=center width=25} Steel Frame | 40 |
+    | ![](../../assets/textures/thermal/icon/obsidian_glass.png){align=center width=25} Obsidian Glass | 36 |
+    | ![](../../assets/textures/minecraft/icon/grass_block.png){align=center width=25} Grass Block | 20 |
 
 **Hatches and buses**
 

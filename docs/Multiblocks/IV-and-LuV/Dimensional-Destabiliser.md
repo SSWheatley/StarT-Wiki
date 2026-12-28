@@ -28,10 +28,10 @@ The Dimensional Destabiliser tears open space with **Nether Stars** to get **Naq
 
     | Item | Amount |
     | --- | --- |
-    | <LuV>**LuV**</LuV> Machine Hull | 1 |
-    | <LuV>**LuV**</LuV> Circuit | 2 |
-    | Double Pure Netherite Plate | 4 |
-    | Ruridit Gear | 2 |
+    | ![](../../assets/textures/gtceu/icon/luv_machine_hull.png){align=center width=25} <LuV>**LuV**</LuV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/double_pure_netherite_plate.png){align=center width=25} Double Pure Netherite Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/ruridit_gear.png){align=center width=25} Ruridit Gear | 2 |
 
     **Time:** 90 s | **Power:** 7,680 EU/t (<IV>**IV**</IV>)
 
@@ -39,13 +39,13 @@ The Dimensional Destabiliser tears open space with **Nether Stars** to get **Naq
 
     | Block | Amount |
     | --- | --- |
-    | Block of Nether Star | 1 |
-    | Stress Proof Casing | 119 positions |
-    | Tungsten Carbide Frame | 56 |
-    | Molybdenum Disilicide Coil Block | 5 |
-    | Nonconducting Casing | 68 |
-    | Assembly Line Grating | 8 |
-    | Shellite Glass | 22 |
+    | ![](../../assets/textures/gtceu/icon/nether_star_block.png){align=center width=25} Block of Nether Star | 1 |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 119 positions |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_frame.png){align=center width=25} Tungsten Carbide Frame | 56 |
+    | ![](../../assets/textures/gtceu/icon/molybdenum_disilicide_coil_block.png){align=center width=25} Molybdenum Disilicide Coil Block | 5 |
+    | ![](../../assets/textures/gtceu/icon/nonconducting_casing.png){align=center width=25} Nonconducting Casing | 68 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 8 |
+    | ![](../../assets/textures/thermal_extra/icon/shellite_glass.png){align=center width=25} Shellite Glass | 22 |
 
 **Hatches and buses**
 

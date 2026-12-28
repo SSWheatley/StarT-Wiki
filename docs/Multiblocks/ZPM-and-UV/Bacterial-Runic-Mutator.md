@@ -29,13 +29,13 @@ The Bacterial Runic Mutator **wakes up dormant bacteria** and changes bacteria i
 
     | Item | Amount |
     | --- | --- |
-    | <UV>**UV**</UV> Machine Hull | 1 |
-    | <UV>**UV**</UV> Electric Motor | 4 |
-    | Melodium Gear | 1 |
-    | <ZPM>**ZPM**</ZPM> Emitter | 6 |
-    | <UV>**UV**</UV> Circuit | 4 |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 1,872 mB |
-    | Naquadria | 576 mB |
+    | ![](../../assets/textures/gtceu/icon/uv_machine_hull.png){align=center width=25} <UV>**UV**</UV> Machine Hull | 1 |
+    | ![](../../assets/textures/gtceu/icon/uv_electric_motor.png){align=center width=25} <UV>**UV**</UV> Electric Motor | 4 |
+    | ![](../../assets/textures/gtceu/icon/melodium_gear.png){align=center width=25} Melodium Gear | 1 |
+    | ![](../../assets/textures/gtceu/icon/zpm_emitter.png){align=center width=25} <ZPM>**ZPM**</ZPM> Emitter | 6 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 1,872 mB |
+    | ![](../../assets/textures/gtceu/fluids/naquadria.png){align=center width=25} Naquadria | 576 mB |
 
     **Time:** 60 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -45,13 +45,13 @@ The Bacterial Runic Mutator **wakes up dormant bacteria** and changes bacteria i
 
     | Block | Amount |
     | --- | --- |
-    | Atomic Casing | 208 |
-    | PEEK Casing | 233 |
-    | Trinaquadalloy Frame | 80 |
-    | Computer Casing | 70 |
-    | Advanced Computer Casing | 34 positions (at least 25 casings) |
-    | Fusion Glass | 20 |
-    | Computer Heat Vent | 18 |
+    | ![](../../assets/textures/gtceu/icon/atomic_casing.png){align=center width=25} Atomic Casing | 208 |
+    | ![](../../assets/textures/pack/kubejs/peek_casing.png){align=center width=25} PEEK Casing | 233 |
+    | ![](../../assets/textures/gtceu/icon/trinaquadalloy_frame.png){align=center width=25} Trinaquadalloy Frame | 80 |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 70 |
+    | ![](../../assets/textures/gtceu/icon/advanced_computer_casing.png){align=center width=25} Advanced Computer Casing | 34 positions (at least 25 casings) |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 20 |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 18 |
 
 **Hatches and buses**
 

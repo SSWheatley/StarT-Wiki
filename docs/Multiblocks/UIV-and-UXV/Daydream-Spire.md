@@ -28,17 +28,17 @@ The Daydream Spire is the upgrade to the Oneiric Relay, with **no limit on conne
 
     | Item | Amount |
     | --- | --- |
-    | <UEV>**UEV**</UEV> Machine Hull | 1 |
-    | <UIV>**UIV**</UIV> Circuit | 8 |
-    | <UEV>**UEV**</UEV> Field Generator | 12 |
+    | ![](../../assets/textures/gtceu/icon/uev_machine_hull.png){align=center width=25} <UEV>**UEV**</UEV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 8 |
+    | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 12 |
     | Dense Mythrolic Alloy Plate | 4 |
-    | <UEV>**UEV**</UEV> Emitter | 8 |
+    | ![](../../assets/textures/gtceu/icon/uev_emitter.png){align=center width=25} <UEV>**UEV**</UEV> Emitter | 8 |
     | 4x Enriched Pallarovium Alloy Wire | 8 |
     | Fine Ancient Runicalium Wire | 64 |
-    | UEPIC Chip | 320 |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 320 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 25,600 mB |
     | Naquadated Soldering Alloy | 14,400 mB |
-    | Isovol | 12,800 mB |
+    | ![](../../assets/textures/gtceu/fluids/isovol.png){align=center width=25} Isovol | 12,800 mB |
 
     **Time:** 30 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -48,11 +48,11 @@ The Daydream Spire is the upgrade to the Oneiric Relay, with **no limit on conne
 
     | Block | Amount |
     | --- | --- |
-    | Superconducting Coil Block | 120 |
-    | Europium Frame | 104 |
-    | Computer Heat Vent | 66 |
-    | High Power Casing | 54 |
-    | Superalloy Casing | 171 positions |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 120 |
+    | ![](../../assets/textures/gtceu/icon/europium_frame.png){align=center width=25} Europium Frame | 104 |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 66 |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 54 |
+    | ![](../../assets/textures/pack/kubejs/superalloy_casing.png){align=center width=25} Superalloy Casing | 171 positions |
 
 **Hatches and buses**
 

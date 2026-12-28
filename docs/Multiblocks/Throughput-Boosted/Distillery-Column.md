@@ -29,22 +29,22 @@ The Distillery Column is a boosted **Distillery**.
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | Tempered Glass | 1 |
-    | Normal Titanium Fluid Pipe | 2 |
-    | 4x Aluminium Cable | 2 |
-    | <EV>**EV**</EV> Distillery | 1 |
-    | <EV>**EV**</EV> Electric Pump | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 1 |
+    | ![](../../assets/textures/gtceu/icon/titanium_normal_fluid_pipe.png){align=center width=25} Normal Titanium Fluid Pipe | 2 |
+    | ![](../../assets/textures/gtceu/icon/aluminium_quadruple_cable.png){align=center width=25} 4x Aluminium Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_distillery.png){align=center width=25} <EV>**EV**</EV> Distillery | 1 |
+    | ![](../../assets/textures/gtceu/icon/ev_electric_pump.png){align=center width=25} <EV>**EV**</EV> Electric Pump | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Stable Titanium Machine Casing | 27 positions (at least 10 casings) |
-    | Titanium Firebox Casing | 12 |
-    | Heat Vent | 9 |
-    | Black Steel Frame | 24 |
-    | Tempered Glass | 16 |
+    | ![](../../assets/textures/gtceu/icon/stable_machine_casing.png){align=center width=25} Stable Titanium Machine Casing | 27 positions (at least 10 casings) |
+    | ![](../../assets/textures/gtceu/icon/titanium_firebox_casing.png){align=center width=25} Titanium Firebox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 9 |
+    | ![](../../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 24 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 16 |
 
 **Hatches and buses**
 

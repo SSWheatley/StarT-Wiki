@@ -28,22 +28,22 @@ The Nuclear Reactor turns **radioactive isotopes** into useful materials, and ma
 
     | Item | Amount |
     | --- | --- |
-    | Heat Vent | 2 |
-    | <EV>**EV**</EV> Robot Arm | 1 |
-    | <EV>**EV**</EV> Fluid Regulator | 2 |
-    | Large Chemical Reactor | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <EV>**EV**</EV> Emitter | 1 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_robot_arm.png){align=center width=25} <EV>**EV**</EV> Robot Arm | 1 |
+    | ![](../../assets/textures/gtceu/icon/ev_fluid_regulator.png){align=center width=25} <EV>**EV**</EV> Fluid Regulator | 2 |
+    | ![](../../assets/textures/gtceu/icon/large_chemical_reactor.png){align=center width=25} Large Chemical Reactor | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_emitter.png){align=center width=25} <EV>**EV**</EV> Emitter | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 110 positions |
-    | Heat Vent | 42 |
-    | Laminated Glass | 10 |
-    | Tungstensteel Pipe Casing | 13 |
-    | Unreal Engine Intake Casing | 16 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 110 positions |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 42 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 10 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 13 |
+    | ![](../../assets/textures/pack/kubejs/pallaridium_engine_intake_casing.png){align=center width=25} Unreal Engine Intake Casing | 16 |
 
 **Hatches and buses**
 

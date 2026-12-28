@@ -31,18 +31,18 @@ The Alloy Blast Smelter (ABS) mixes and smelts an **alloy in one step**, and giv
 
     | Item | Amount |
     | --- | --- |
-    | Tantalum Carbide Plate | 4 |
-    | <EV>**EV**</EV> Circuit | 2 |
-    | 1x Aluminium Cable | 2 |
-    | <EV>**EV**</EV> Alloy Smelter | 1 |
+    | ![](../../assets/textures/gtceu/icon/tantalum_carbide_plate.png){align=center width=25} Tantalum Carbide Plate | 4 |
+    | ![](../../assets/textures/pack/kubejs/ev_universal_circuit.png){align=center width=25} <EV>**EV**</EV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/aluminium_single_cable.png){align=center width=25} 1x Aluminium Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_alloy_smelter.png){align=center width=25} <EV>**EV**</EV> Alloy Smelter | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | High Temperature Smelting Casing | 40 positions (at least 30 casings) |
-    | Heating Coils (any type, all the same) | 24 |
-    | Heat Vent | 12 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 40 positions (at least 30 casings) |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 24 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 12 |
 
 **Hatches and buses**
 

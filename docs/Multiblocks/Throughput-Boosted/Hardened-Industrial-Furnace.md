@@ -32,23 +32,23 @@ The Hardened Industrial Furnace is a boosted **Electric Blast Furnace**.
 
     | Item | Amount |
     | --- | --- |
-    | 2x Aluminium Cable | 2 |
-    | Double Black Steel Plate | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | Electric Blast Furnace | 1 |
-    | Small Tungsten Spring | 2 |
-    | <EV>**EV**</EV> Sensor | 1 |
+    | ![](../../assets/textures/gtceu/icon/aluminium_double_cable.png){align=center width=25} 2x Aluminium Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/double_black_steel_plate.png){align=center width=25} Double Black Steel Plate | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/electric_blast_furnace.png){align=center width=25} Electric Blast Furnace | 1 |
+    | ![](../../assets/textures/gtceu/icon/small_tungsten_spring.png){align=center width=25} Small Tungsten Spring | 2 |
+    | ![](../../assets/textures/gtceu/icon/ev_sensor.png){align=center width=25} <EV>**EV**</EV> Sensor | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Steel Firebox Casing | 24 |
-    | High Temperature Smelting Casing | 32 positions (at least 5 casings) |
-    | Black Steel Frame | 20 |
-    | Steel Pipe Casing | 8 |
-    | Heat Vent | 12 |
-    | Heating Coils (any type, all the same) | 40 |
+    | ![](../../assets/textures/gtceu/icon/steel_firebox_casing.png){align=center width=25} Steel Firebox Casing | 24 |
+    | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 32 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/black_steel_frame.png){align=center width=25} Black Steel Frame | 20 |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 12 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 40 |
 
 **Hatches and buses**
 

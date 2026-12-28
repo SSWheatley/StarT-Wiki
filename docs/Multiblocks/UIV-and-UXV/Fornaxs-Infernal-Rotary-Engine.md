@@ -45,11 +45,11 @@ Fornaxs Infernal Rotary Engine (FIRE) is the boosted **Hell Forge**, and keeps i
     | Item | Amount |
     | --- | --- |
     | Hyper Voidic Graviton Aborition Steel Frame | 3 |
-    | <UXV>**UXV**</UXV> Circuit | 8 |
-    | <UIV>**UIV**</UIV> High Strength Panel | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 8 |
+    | ![](../../assets/textures/pack/kubejs/uiv_high_strength_panel.png){align=center width=25} <UIV>**UIV**</UIV> High Strength Panel | 24 |
     | Nonuple Nyanium Fluid Pipe | 12 |
-    | <UIV>**UIV**</UIV> Field Generator | 12 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 12 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 8 |
     | Primordial Shadowyrm Rotor | 12 |
     | Hyper Voidic Graviton Aborition Steel Screw | 32 |
     | Neutrindium Soldering Alloy | 17,280 mB |
@@ -66,19 +66,19 @@ Fornaxs Infernal Rotary Engine (FIRE) is the boosted **Hell Forge**, and keeps i
 
     | Block | Amount |
     | --- | --- |
-    | Aberration Casing | 672 |
-    | Absolute Temperature Smelting Casing | 1,988 positions |
+    | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 672 |
+    | ![](../../assets/textures/pack/kubejs/absolute_temperature_smelting_casing.png){align=center width=25} Absolute Temperature Smelting Casing | 1,988 positions |
     | Primordial Shadowyrm Frame | 184 |
-    | Dragonsteel Glass | 224 |
-    | Nyinsane Engine Intake Casing | 84 |
-    | Nyanium Firebox Casing | 80 |
-    | Infernally Reinforced Casing | 360 |
-    | Heat Vent | 226 |
-    | Nyanium Pipe Casing | 112 |
-    | Meowgnificent Nyanium Machine Casing | 36 |
-    | Enderium Glass | 4 |
-    | Stabilization Enscribed, Runically Inscribed Casing | 8 |
-    | Soul Of The Flame | 1 |
+    | ![](../../assets/textures/thermal_extra/icon/dragonsteel_glass.png){align=center width=25} Dragonsteel Glass | 224 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 84 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 80 |
+    | ![](../../assets/textures/pack/kubejs/infernally_reinforced_casing.png){align=center width=25} Infernally Reinforced Casing | 360 |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 226 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 112 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 36 |
+    | ![](../../assets/textures/thermal/icon/enderium_glass.png){align=center width=25} Enderium Glass | 4 |
+    | ![](../../assets/textures/pack/kubejs/runic_stabilization_casing.png){align=center width=25} Stabilization Enscribed, Runically Inscribed Casing | 8 |
+    | ![](../../assets/textures/pack/kubejs/soul_of_the_flame.png){align=center width=25} Soul Of The Flame | 1 |
 
 **Hatches and buses**
 

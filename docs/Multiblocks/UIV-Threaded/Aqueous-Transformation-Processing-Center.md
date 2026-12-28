@@ -32,16 +32,16 @@ Runs **extractor, canner and fluid solidifier** recipes in one machine.
     | Item | Amount |
     | --- | --- |
     | Mythrotight-Carbide Steel Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 32 |
-    | <UIV>**UIV**</UIV> Extractor | 8 |
-    | <UIV>**UIV**</UIV> Canner | 8 |
-    | <UIV>**UIV**</UIV> Fluid Solidifier | 8 |
-    | Prisma-Helical Nucleus | 8 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 24 |
-    | <UIV>**UIV**</UIV> Field Generator | 16 |
-    | <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
-    | <UIV>**UIV**</UIV> Sensor | 4 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
+    | ![](../../assets/textures/gtceu/icon/uiv_extractor.png){align=center width=25} <UIV>**UIV**</UIV> Extractor | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_canner.png){align=center width=25} <UIV>**UIV**</UIV> Canner | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_solidifier.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Solidifier | 8 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 4 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Mythrotight-Carbide Steel Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,15 +55,15 @@ Runs **extractor, canner and fluid solidifier** recipes in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Subatomically Secure Casing | 723 positions |
-    | Rhenotax Coil | 18 |
-    | Draco-Breath Resilient Fusion Glass | 49 |
-    | Nyanium Pipe Casing | 39 |
+    | ![](../../assets/textures/pack/kubejs/subatomically_secure_casing.png){align=center width=25} Subatomically Secure Casing | 723 positions |
+    | ![](../../assets/textures/pack/kubejs/rhenotax_coil.png){align=center width=25} Rhenotax Coil | 18 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 49 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 39 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
-    | Meowgnificent Nyanium Machine Casing | 66 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_machine_casing.png){align=center width=25} Meowgnificent Nyanium Machine Casing | 66 |
     | Abyssal Alloy Frame | 11 |
-    | Nyanium Heat Escape Casing | 9 |
-    | Nyanium Firebox Casing | 4 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 9 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 4 |
     | Threading Controller | 1 |
 
 **Hatches and buses**

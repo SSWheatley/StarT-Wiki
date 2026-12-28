@@ -31,23 +31,23 @@ The Atomic Materialization Plant is the best **Chemical Plant**, with Boosting, 
 
     | Item | Amount |
     | --- | --- |
-    | <UIV>**UIV**</UIV> Machine Hull | 1 |
-    | Rhenotax Coil | 6 |
-    | <UIV>**UIV**</UIV> Field Generator | 8 |
-    | <UIV>**UIV**</UIV> Circuit | 12 |
-    | <UIV>**UIV**</UIV> Electric Motor | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_machine_hull.png){align=center width=25} <UIV>**UIV**</UIV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/rhenotax_coil.png){align=center width=25} Rhenotax Coil | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 8 |
+    | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 12 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_motor.png){align=center width=25} <UIV>**UIV**</UIV> Electric Motor | 6 |
     | Nyanium Gear | 4 |
     | Primordial Shadowyrm Rotor | 12 |
     | Small Draconyallium Gear | 6 |
-    | <UIV>**UIV**</UIV> Robot Arm | 2 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 2 |
     | Huge Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate Fluid Pipe | 6 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 4 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
     | Lepton-Resonant Thallium Antimonide Spring | 4 |
     | Fine Rhenium Super-Composite Alloy Wire | 96 |
     | Naquadated Soldering Alloy | 18,720 mB |
     | Perfluoroelastomer Rubber | 15,696 mB |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 10,080 mB |
-    | Calamatium | 5,040 mB |
+    | ![](../../assets/textures/gtceu/fluids/calamatium.png){align=center width=25} Calamatium | 5,040 mB |
 
     **Time:** 60 s | **Power:** 62,914,560 EU/t (<UXV>**UXV**</UXV>)
 
@@ -57,18 +57,18 @@ The Atomic Materialization Plant is the best **Chemical Plant**, with Boosting, 
 
     | Block | Amount |
     | --- | --- |
-    | Cattomolymer Casing | 210 positions |
-    | Heat Vent | 58 |
-    | Nyinsane Engine Intake Casing | 16 |
+    | ![](../../assets/textures/pack/kubejs/cattomolymer_casing.png){align=center width=25} Cattomolymer Casing | 210 positions |
+    | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 58 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 16 |
     | Primordial Shadowyrm Frame | 72 |
-    | PTFE Pipe Casing | 32 |
-    | Nyanium Pipe Casing | 21 |
-    | Rhenotax Coil | 36 |
-    | Draco-Breath Resilient Fusion Glass | 24 |
-    | Abyssal Inductor Hull | 10 |
-    | Noble Mixing Casing | 32 |
+    | ![](../../assets/textures/gtceu/icon/ptfe_pipe_casing.png){align=center width=25} PTFE Pipe Casing | 32 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 21 |
+    | ![](../../assets/textures/pack/kubejs/rhenotax_coil.png){align=center width=25} Rhenotax Coil | 36 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 24 |
+    | ![](../../assets/textures/pack/kubejs/abyssal_inductor_hull.png){align=center width=25} Abyssal Inductor Hull | 10 |
+    | ![](../../assets/textures/pack/kubejs/noble_mixing_casing.png){align=center width=25} Noble Mixing Casing | 32 |
     | <UEV>**UEV**</UEV> Rotor Holder | 1 |
-    | Heating Coils (any type, all the same) | 7 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 7 |
 
 **Hatches and buses**
 

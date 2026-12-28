@@ -29,24 +29,24 @@ The Void Excavator is the upgrade to the Void Extractor, with **Parallel Hatches
 
     | Item | Amount |
     | --- | --- |
-    | 16x Twinite Wire | 2 |
-    | <LuV>**LuV**</LuV> Electric Pump | 1 |
-    | <LuV>**LuV**</LuV> Electric Piston | 2 |
-    | <LuV>**LuV**</LuV> Large Miner | 1 |
-    | <LuV>**LuV**</LuV> Circuit | 1 |
-    | <LuV>**LuV**</LuV> Robot Arm | 1 |
-    | <LuV>**LuV**</LuV> Conveyor Module | 1 |
+    | ![](../../assets/textures/gtceu/icon/twinite_hex_wire.png){align=center width=25} 16x Twinite Wire | 2 |
+    | ![](../../assets/textures/gtceu/icon/luv_electric_pump.png){align=center width=25} <LuV>**LuV**</LuV> Electric Pump | 1 |
+    | ![](../../assets/textures/gtceu/icon/luv_electric_piston.png){align=center width=25} <LuV>**LuV**</LuV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/luv_large_miner.png){align=center width=25} <LuV>**LuV**</LuV> Large Miner | 1 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/luv_robot_arm.png){align=center width=25} <LuV>**LuV**</LuV> Robot Arm | 1 |
+    | ![](../../assets/textures/gtceu/icon/luv_conveyor_module.png){align=center width=25} <LuV>**LuV**</LuV> Conveyor Module | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Robust Tungstensteel Machine Casing | 17 positions (at least 5 casings) |
-    | Tungstensteel Firebox Casing | 3 |
-    | RTM Alloy Coil Block | 5 |
-    | Tungstensteel Frame | 41 |
-    | Tungstensteel Gearbox Casing | 8 |
-    | Stress Proof Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 17 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_firebox_casing.png){align=center width=25} Tungstensteel Firebox Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/rtm_alloy_coil_block.png){align=center width=25} RTM Alloy Coil Block | 5 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_steel_frame.png){align=center width=25} Tungstensteel Frame | 41 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_gearbox.png){align=center width=25} Tungstensteel Gearbox Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 1 |
 
 **Hatches and buses**
 

@@ -30,16 +30,16 @@ The Distillation Tower splits a fluid into **all of its products at once**. A si
 
     | Item | Amount |
     | --- | --- |
-    | <EV>**EV**</EV> Circuit | 4 |
-    | Large Stainless Steel Fluid Pipe | 2 |
-    | <HV>**HV**</HV> Electric Pump | 2 |
-    | <HV>**HV**</HV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/ev_universal_circuit.png){align=center width=25} <EV>**EV**</EV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_large_fluid_pipe.png){align=center width=25} Large Stainless Steel Fluid Pipe | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_pump.png){align=center width=25} <HV>**HV**</HV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_machine_hull.png){align=center width=25} <HV>**HV**</HV> Machine Hull | 1 |
 
 ??? abstract "Material list"
 
     | Block | At the smallest size | Each extra layer |
     | --- | --- | --- |
-    | Clean Stainless Steel Casing | 25 positions | 8 |
+    | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 25 positions | 8 |
 
 **Hatches and buses**
 

@@ -24,16 +24,16 @@ The Cyclonic Sifter runs **sifting recipes** the normal sifters cannot.
 
     | Item | Amount |
     | --- | --- |
-    | <ZPM>**ZPM**</ZPM> Machine Hull | 1 |
-    | <UV>**UV**</UV> Circuit | 12 |
-    | UHPIC Chip | 56 |
-    | Prismalium Gear | 16 |
-    | <ZPM>**ZPM**</ZPM> Electric Pump | 8 |
-    | <ZPM>**ZPM**</ZPM> Electric Motor | 4 |
-    | <ZPM>**ZPM**</ZPM> Field Generator | 2 |
-    | Pure Netherite Gear | 6 |
-    | Polybenzimidazole | 4,000 mB |
-    | Gritty Akreyrium | 280,000 mB |
+    | ![](../../assets/textures/gtceu/icon/zpm_machine_hull.png){align=center width=25} <ZPM>**ZPM**</ZPM> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 12 |
+    | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 56 |
+    | ![](../../assets/textures/gtceu/icon/prismalium_gear.png){align=center width=25} Prismalium Gear | 16 |
+    | ![](../../assets/textures/gtceu/icon/zpm_electric_pump.png){align=center width=25} <ZPM>**ZPM**</ZPM> Electric Pump | 8 |
+    | ![](../../assets/textures/gtceu/icon/zpm_electric_motor.png){align=center width=25} <ZPM>**ZPM**</ZPM> Electric Motor | 4 |
+    | ![](../../assets/textures/gtceu/icon/zpm_field_generator.png){align=center width=25} <ZPM>**ZPM**</ZPM> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/pure_netherite_gear.png){align=center width=25} Pure Netherite Gear | 6 |
+    | ![](../../assets/textures/gtceu/fluids/polybenzimidazole.png){align=center width=25} Polybenzimidazole | 4,000 mB |
+    | ![](../../assets/textures/gtceu/fluids/gritty_akreyrium.png){align=center width=25} Gritty Akreyrium | 280,000 mB |
 
     **Time:** 80 s | **Power:** 491,520 EU/t (<UV>**UV**</UV>)
 
@@ -43,12 +43,12 @@ The Cyclonic Sifter runs **sifting recipes** the normal sifters cannot.
 
     | Block | Amount |
     | --- | --- |
-    | Quake Proof Casing | 96 |
-    | Fusion Glass | 23 positions |
+    | ![](../../assets/textures/pack/kubejs/quake_proof_casing.png){align=center width=25} Quake Proof Casing | 96 |
+    | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 23 positions |
     | Thacoloy NQ-42X Frame | 77 |
-    | <UV>**UV**</UV> Machine Casing | 16 |
-    | Vibration-Safe Casing | 16 |
-    | Assembly Line Grating | 26 |
+    | ![](../../assets/textures/gtceu/icon/uv_machine_casing.png){align=center width=25} <UV>**UV**</UV> Machine Casing | 16 |
+    | ![](../../assets/textures/gtceu/icon/vibration_safe_casing.png){align=center width=25} Vibration-Safe Casing | 16 |
+    | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 26 |
 
 **Hatches and buses**
 

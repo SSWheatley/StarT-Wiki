@@ -30,16 +30,16 @@ The High Performance Computation Array (HPCA) makes **computation (CWU/t)** for 
 
     | Item | Amount |
     | --- | --- |
-    | Data Bank | 1 |
-    | <ZPM>**ZPM**</ZPM> Circuit | 4 |
-    | <LuV>**LuV**</LuV> Field Generator | 8 |
-    | Data Orb | 1 |
-    | Computer Monitor | 1 |
-    | 2x Uranium Rhodium Dinaquadide Wire | 64 |
-    | Optical Fiber Cable | 16 |
-    | Soldering Alloy | 1,152 mB |
-    | Vanadium Gallium | 1,152 mB |
-    | PCB Coolant | 4,000 mB |
+    | ![](../../assets/textures/gtceu/icon/data_bank.png){align=center width=25} Data Bank | 1 |
+    | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/luv_field_generator.png){align=center width=25} <LuV>**LuV**</LuV> Field Generator | 8 |
+    | ![](../../assets/textures/gtceu/icon/data_orb.png){align=center width=25} Data Orb | 1 |
+    | ![](../../assets/textures/gtceu/icon/computer_monitor_cover.png){align=center width=25} Computer Monitor | 1 |
+    | ![](../../assets/textures/gtceu/icon/uranium_rhodium_dinaquadide_double_wire.png){align=center width=25} 2x Uranium Rhodium Dinaquadide Wire | 64 |
+    | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 16 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/vanadium_gallium.png){align=center width=25} Vanadium Gallium | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/pcb_coolant.png){align=center width=25} PCB Coolant | 4,000 mB |
 
     **Time:** 60 s | **Power:** 100,000 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -49,9 +49,9 @@ The High Performance Computation Array (HPCA) makes **computation (CWU/t)** for 
 
     | Block | Amount |
     | --- | --- |
-    | Advanced Computer Casing | 13 |
-    | Computer Heat Vent | 15 |
-    | Computer Casing | 12 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/advanced_computer_casing.png){align=center width=25} Advanced Computer Casing | 13 |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 15 |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 12 positions (at least 5 casings) |
 
 **Hatches and buses**
 

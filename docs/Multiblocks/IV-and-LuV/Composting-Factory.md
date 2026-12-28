@@ -25,24 +25,24 @@ The Composting Factory makes **bonemeal** in bulk.
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
     | Advanced Composter | 1 |
-    | <IV>**IV**</IV> Conveyor Module | 1 |
-    | 1x Tungsten Cable | 2 |
-    | <IV>**IV**</IV> Electric Motor | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_conveyor_module.png){align=center width=25} <IV>**IV**</IV> Conveyor Module | 1 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_single_cable.png){align=center width=25} 1x Tungsten Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_motor.png){align=center width=25} <IV>**IV**</IV> Electric Motor | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Tungstensteel Firebox Casing | 12 |
-    | Secure Maceration Casing | 16 |
-    | Robust Tungstensteel Machine Casing | 37 positions |
-    | Enderium Glass | 11 |
-    | Tungstensteel Gearbox Casing | 12 |
-    | Tungstensteel Pipe Casing | 3 |
-    | Extreme Engine Intake Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_firebox_casing.png){align=center width=25} Tungstensteel Firebox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/secure_maceration_casing.png){align=center width=25} Secure Maceration Casing | 16 |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 37 positions |
+    | ![](../../assets/textures/thermal/icon/enderium_glass.png){align=center width=25} Enderium Glass | 11 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_gearbox.png){align=center width=25} Tungstensteel Gearbox Casing | 12 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 3 |
+    | ![](../../assets/textures/gtceu/icon/extreme_engine_intake_casing.png){align=center width=25} Extreme Engine Intake Casing | 1 |
 
 **Hatches and buses**
 

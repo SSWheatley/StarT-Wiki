@@ -23,18 +23,18 @@ The Primitive Ore Factory is your first all-in-one **ore processing** machine. I
 
     | Item | Amount |
     | --- | --- |
-    | Brass Rod | 3 |
-    | Brass Screw | 2 |
-    | Brass Plate | 1 |
-    | Firebricks | 1 |
+    | ![](../../assets/textures/gtceu/icon/brass_rod.png){align=center width=25} Brass Rod | 3 |
+    | ![](../../assets/textures/gtceu/icon/brass_screw.png){align=center width=25} Brass Screw | 2 |
+    | ![](../../assets/textures/gtceu/icon/brass_plate.png){align=center width=25} Brass Plate | 1 |
+    | ![](../../assets/textures/gtceu/icon/firebricks.png){align=center width=25} Firebricks | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Firebricks | 64 positions |
-    | Bronze Pipe Casing | 4 |
-    | Bronze Machine Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/firebricks.png){align=center width=25} Firebricks | 64 positions |
+    | ![](../../assets/textures/gtceu/icon/bronze_pipe_casing.png){align=center width=25} Bronze Pipe Casing | 4 |
+    | ![](../../assets/textures/gtceu/icon/bronze_machine_casing.png){align=center width=25} Bronze Machine Casing | 4 |
 
 **Hatches and buses**
 

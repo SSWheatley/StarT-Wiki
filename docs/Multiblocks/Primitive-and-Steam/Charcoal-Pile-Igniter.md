@@ -28,15 +28,15 @@ The Charcoal Pile Igniter burns a buried pile of **logs into charcoal**, with no
 
     | Item | Amount |
     | --- | --- |
-    | Bronze Plate | 4 |
-    | Iron Rotor | 1 |
-    | Bricked Bronze Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/bronze_plate.png){align=center width=25} Bronze Plate | 4 |
+    | ![](../../assets/textures/gtceu/icon/iron_rotor.png){align=center width=25} Iron Rotor | 1 |
+    | ![](../../assets/textures/gtceu/icon/bronze_brick_casing.png){align=center width=25} Bricked Bronze Casing | 1 |
     | Flint and Steel | 3 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Bricks | a flat layer on top, around the controller |
-    | Logs | the whole pile under it, up to 9x4x9 |
-    | Dirt, or another solid block | every side and the bottom of the pile |
+    | ![](../../assets/textures/minecraft/icon/bricks.png){align=center width=25} Bricks | a flat layer on top, around the controller |
+    | ![](../../assets/textures/minecraft/icon/oak_log.png){align=center width=25} Logs | the whole pile under it, up to 9x4x9 |
+    | ![](../../assets/textures/minecraft/icon/dirt.png){align=center width=25} Dirt, or another solid block | every side and the bottom of the pile |

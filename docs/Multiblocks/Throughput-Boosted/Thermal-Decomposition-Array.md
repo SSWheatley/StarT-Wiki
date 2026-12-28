@@ -30,21 +30,21 @@ The Thermal Decomposition Array is a boosted **Pyrolyse Oven**.
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Electric Piston | 2 |
-    | <LuV>**LuV**</LuV> Circuit | 2 |
-    | 4x Graphene Cable | 2 |
-    | Pyrolyse Oven | 1 |
-    | <IV>**IV**</IV> Electric Pump | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/graphene_quadruple_cable.png){align=center width=25} 4x Graphene Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/pyrolyse_oven.png){align=center width=25} Pyrolyse Oven | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_pump.png){align=center width=25} <IV>**IV**</IV> Electric Pump | 2 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Tungstensteel Frame | 32 |
-    | Robust Tungstensteel Machine Casing | 80 positions |
-    | Extreme Engine Intake Casing | 8 |
-    | Heating Coils (any type, all the same) | 48 |
-    | Tungstensteel Pipe Casing | 7 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_steel_frame.png){align=center width=25} Tungstensteel Frame | 32 |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 80 positions |
+    | ![](../../assets/textures/gtceu/icon/extreme_engine_intake_casing.png){align=center width=25} Extreme Engine Intake Casing | 8 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coils (any type, all the same) | 48 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 7 |
 
 **Hatches and buses**
 

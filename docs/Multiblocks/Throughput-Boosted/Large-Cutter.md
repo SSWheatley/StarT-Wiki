@@ -29,21 +29,21 @@ The Large Cutter is a boosted **Cutter**.
 
     | Item | Amount |
     | --- | --- |
-    | <EV>**EV**</EV> Circuit | 2 |
-    | 1x Gold Cable | 2 |
-    | <HV>**HV**</HV> Cutter | 1 |
+    | ![](../../assets/textures/pack/kubejs/ev_universal_circuit.png){align=center width=25} <EV>**EV**</EV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/gold_single_cable.png){align=center width=25} 1x Gold Cable | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_cutter.png){align=center width=25} <HV>**HV**</HV> Cutter | 1 |
     | Blue Steel Buzzsaw Blade | 2 |
-    | <HV>**HV**</HV> Electric Pump | 1 |
-    | <HV>**HV**</HV> Conveyor Module | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_pump.png){align=center width=25} <HV>**HV**</HV> Electric Pump | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_conveyor_module.png){align=center width=25} <HV>**HV**</HV> Conveyor Module | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Beryllium Bronze Casing | 35 positions (at least 5 casings) |
-    | Steel Pipe Casing | 1 |
-    | Stainless Steel Gearbox Casing | 2 |
-    | Tempered Glass | 6 |
+    | ![](../../assets/textures/pack/kubejs/beryllium_bronze_casing.png){align=center width=25} Beryllium Bronze Casing | 35 positions (at least 5 casings) |
+    | ![](../../assets/textures/gtceu/icon/steel_pipe_casing.png){align=center width=25} Steel Pipe Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_gearbox.png){align=center width=25} Stainless Steel Gearbox Casing | 2 |
+    | ![](../../assets/textures/gtceu/icon/tempered_glass.png){align=center width=25} Tempered Glass | 6 |
 
 **Hatches and buses**
 

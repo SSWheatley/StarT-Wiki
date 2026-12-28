@@ -26,19 +26,19 @@ The Large Maceration Tower is the big version of the **Macerator and Pulverizer*
 
     | Item | Amount |
     | --- | --- |
-    | Tungsten Carbide Plate | 2 |
-    | <IV>**IV**</IV> Circuit | 1 |
-    | <IV>**IV**</IV> Electric Piston | 2 |
-    | <IV>**IV**</IV> Macerator | 1 |
-    | <IV>**IV**</IV> Electric Motor | 2 |
-    | 1x Platinum Cable | 1 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_carbide_plate.png){align=center width=25} Tungsten Carbide Plate | 2 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_piston.png){align=center width=25} <IV>**IV**</IV> Electric Piston | 2 |
+    | ![](../../assets/textures/gtceu/icon/iv_macerator.png){align=center width=25} <IV>**IV**</IV> Macerator | 1 |
+    | ![](../../assets/textures/gtceu/icon/iv_electric_motor.png){align=center width=25} <IV>**IV**</IV> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/platinum_single_cable.png){align=center width=25} 1x Platinum Cable | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Secure Maceration Casing | 72 positions (at least 55 casings) |
-    | Crushing Wheels | 18 |
+    | ![](../../assets/textures/gtceu/icon/secure_maceration_casing.png){align=center width=25} Secure Maceration Casing | 72 positions (at least 55 casings) |
+    | ![](../../assets/textures/gtceu/icon/crushing_wheels.png){align=center width=25} Crushing Wheels | 18 |
 
 **Hatches and buses**
 

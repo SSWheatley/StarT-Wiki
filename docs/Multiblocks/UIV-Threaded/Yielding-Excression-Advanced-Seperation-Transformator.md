@@ -32,16 +32,16 @@ Runs **distilling, brewing, fermenting and fluid heating** recipes in one machin
     | Item | Amount |
     | --- | --- |
     | Aerorelient Steel Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 32 |
-    | <UIV>**UIV**</UIV> Fermenter | 6 |
-    | <UIV>**UIV**</UIV> Brewery | 6 |
-    | <UIV>**UIV**</UIV> Fluid Heater | 6 |
-    | <UIV>**UIV**</UIV> Distillery | 6 |
-    | Prisma-Helical Nucleus | 8 |
-    | <UIV>**UIV**</UIV> Fluid Regulator | 24 |
-    | <UIV>**UIV**</UIV> Sensor | 16 |
-    | <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fermenter.png){align=center width=25} <UIV>**UIV**</UIV> Fermenter | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_brewery.png){align=center width=25} <UIV>**UIV**</UIV> Brewery | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_heater.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Heater | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_distillery.png){align=center width=25} <UIV>**UIV**</UIV> Distillery | 6 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 8 |
+    | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Aerorelient Steel Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Perfluoroelastomer Rubber | 285,964 mB |
@@ -55,13 +55,13 @@ Runs **distilling, brewing, fermenting and fluid heating** recipes in one machin
 
     | Block | Amount |
     | --- | --- |
-    | Quantumly Resistant Casing | 622 positions |
-    | Nyanium Pipe Casing | 231 |
+    | ![](../../assets/textures/pack/kubejs/quantumly_resistant_casing.png){align=center width=25} Quantumly Resistant Casing | 622 positions |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 231 |
     | Aerorelient Steel Frame | 136 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
     | <UIV>**UIV**</UIV> Rotor Holder | 1 |
-    | Advanced Fusion Coil | 1 |
-    | Draco-Breath Resilient Fusion Glass | 1 |
+    | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 1 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 1 |
     | Threading Controller | 1 |
 
 **Hatches and buses**

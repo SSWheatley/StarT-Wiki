@@ -29,22 +29,22 @@ The Rock Sifter is the upgrade to the Rock Filtrator, with **Parallel Hatches**.
 
     | Item | Amount |
     | --- | --- |
-    | <LuV>**LuV**</LuV> Circuit | 4 |
-    | <LuV>**LuV**</LuV> Electric Motor | 4 |
-    | Watertight Casing | 1 |
+    | ![](../../assets/textures/pack/kubejs/luv_universal_circuit.png){align=center width=25} <LuV>**LuV**</LuV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/luv_electric_motor.png){align=center width=25} <LuV>**LuV**</LuV> Electric Motor | 4 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Tungstensteel Firebox Casing | 32 |
-    | Laminated Glass | 40 |
-    | Watertight Casing | 79 positions |
-    | RTM Alloy Coil Block | 40 |
-    | Extreme Engine Intake Casing | 20 |
-    | Tungstensteel Pipe Casing | 15 |
-    | Tungstensteel Gearbox Casing | 5 |
-    | Crushing Wheels | 9 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_firebox_casing.png){align=center width=25} Tungstensteel Firebox Casing | 32 |
+    | ![](../../assets/textures/gtceu/icon/laminated_glass.png){align=center width=25} Laminated Glass | 40 |
+    | ![](../../assets/textures/gtceu/icon/watertight_casing.png){align=center width=25} Watertight Casing | 79 positions |
+    | ![](../../assets/textures/gtceu/icon/rtm_alloy_coil_block.png){align=center width=25} RTM Alloy Coil Block | 40 |
+    | ![](../../assets/textures/gtceu/icon/extreme_engine_intake_casing.png){align=center width=25} Extreme Engine Intake Casing | 20 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 15 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_gearbox.png){align=center width=25} Tungstensteel Gearbox Casing | 5 |
+    | ![](../../assets/textures/gtceu/icon/crushing_wheels.png){align=center width=25} Crushing Wheels | 9 |
 
 **Hatches and buses**
 

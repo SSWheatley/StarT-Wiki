@@ -32,16 +32,16 @@ Shapes things: **cutter, lathe, wiremill and extruder** recipes in one machine.
     | Item | Amount |
     | --- | --- |
     | Ultispestalloy C/MSH Frame | 1 |
-    | <UXV>**UXV**</UXV> Circuit | 48 |
-    | <UIV>**UIV**</UIV> Extruder | 6 |
-    | <UIV>**UIV**</UIV> Lathe | 6 |
-    | <UIV>**UIV**</UIV> Cutter | 6 |
-    | <UIV>**UIV**</UIV> Wiremill | 6 |
-    | Prisma-Helical Nucleus | 12 |
-    | <UIV>**UIV**</UIV> Electric Piston | 24 |
-    | <UIV>**UIV**</UIV> Robot Arm | 16 |
-    | <UIV>**UIV**</UIV> High Strength Panel | 24 |
-    | <UIV>**UIV**</UIV> Micro-Power Router | 24 |
+    | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 48 |
+    | ![](../../assets/textures/gtceu/icon/uiv_extruder.png){align=center width=25} <UIV>**UIV**</UIV> Extruder | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_lathe.png){align=center width=25} <UIV>**UIV**</UIV> Lathe | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_cutter.png){align=center width=25} <UIV>**UIV**</UIV> Cutter | 6 |
+    | ![](../../assets/textures/gtceu/icon/uiv_wiremill.png){align=center width=25} <UIV>**UIV**</UIV> Wiremill | 6 |
+    | ![](../../assets/textures/pack/kubejs/prisma_helical_nucleus.png){align=center width=25} Prisma-Helical Nucleus | 12 |
+    | ![](../../assets/textures/gtceu/icon/uiv_electric_piston.png){align=center width=25} <UIV>**UIV**</UIV> Electric Piston | 24 |
+    | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 16 |
+    | ![](../../assets/textures/pack/kubejs/uiv_high_strength_panel.png){align=center width=25} <UIV>**UIV**</UIV> High Strength Panel | 24 |
+    | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
     | Ultispestalloy C/MSH Screw | 32 |
     | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
     | Tungsten Disulfide | 285,964 mB |
@@ -55,13 +55,13 @@ Shapes things: **cutter, lathe, wiremill and extruder** recipes in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Inoculated Nuclei Seperation Casing | 1,034 positions |
+    | ![](../../assets/textures/pack/kubejs/inoculated_nuclei_seperation_casing.png){align=center width=25} Inoculated Nuclei Seperation Casing | 1,034 positions |
     | Threading blocks (your choice, they set the threading stats) | 12 |
-    | Draconic-Assembly Grating | 38 |
+    | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 38 |
     | Threading Controller | 1 |
-    | Nyanium Pipe Casing | 77 |
-    | Draco-Breath Resilient Fusion Glass | 36 |
-    | Nuclei Seperators | 36 |
+    | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 77 |
+    | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 36 |
+    | ![](../../assets/textures/pack/kubejs/nuclei_seperators.png){align=center width=25} Nuclei Seperators | 36 |
 
 **Hatches and buses**
 

@@ -30,17 +30,17 @@ The Oneiric Relay is the upgrade to the Dream-Link Node, with more **range and c
 
     | Item | Amount |
     | --- | --- |
-    | <UHV>**UHV**</UHV> Machine Hull | 1 |
-    | <UEV>**UEV**</UEV> Circuit | 8 |
-    | <UHV>**UHV**</UHV> Field Generator | 12 |
+    | ![](../../assets/textures/gtceu/icon/uhv_machine_hull.png){align=center width=25} <UHV>**UHV**</UHV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 12 |
     | Dense Neutronium Plate | 4 |
-    | <UHV>**UHV**</UHV> Emitter | 8 |
-    | 4x Ruthenium Trinium Americium Neutronate Wire | 8 |
+    | ![](../../assets/textures/gtceu/icon/uhv_emitter.png){align=center width=25} <UHV>**UHV**</UHV> Emitter | 8 |
+    | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_quadruple_wire.png){align=center width=25} 4x Ruthenium Trinium Americium Neutronate Wire | 8 |
     | Fine Stellarium Wire | 64 |
-    | UEPIC Chip | 160 |
-    | Polyether Ether Ketone | 25,600 mB |
-    | Indium-Tin-Lead-Cadmium Soldering Alloy | 14,400 mB |
-    | Naquadria | 12,800 mB |
+    | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 160 |
+    | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 25,600 mB |
+    | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 14,400 mB |
+    | ![](../../assets/textures/gtceu/fluids/naquadria.png){align=center width=25} Naquadria | 12,800 mB |
 
     **Time:** 30 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)
 
@@ -50,11 +50,11 @@ The Oneiric Relay is the upgrade to the Dream-Link Node, with more **range and c
 
     | Block | Amount |
     | --- | --- |
-    | Europium Frame | 48 |
-    | Computer Heat Vent | 36 |
-    | Superconducting Coil Block | 30 |
-    | High Power Casing | 36 |
-    | Superalloy Casing | 105 positions |
+    | ![](../../assets/textures/gtceu/icon/europium_frame.png){align=center width=25} Europium Frame | 48 |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 36 |
+    | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 30 |
+    | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 36 |
+    | ![](../../assets/textures/pack/kubejs/superalloy_casing.png){align=center width=25} Superalloy Casing | 105 positions |
 
 **Hatches and buses**
 

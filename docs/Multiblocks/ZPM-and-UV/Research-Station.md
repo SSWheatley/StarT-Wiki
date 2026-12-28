@@ -28,16 +28,16 @@ The Research Station scans items onto **Data Orbs and Data Modules**, for resear
 
     | Item | Amount |
     | --- | --- |
-    | Data Bank | 1 |
-    | <LuV>**LuV**</LuV> Sensor | 8 |
-    | <ZPM>**ZPM**</ZPM> Circuit | 8 |
-    | <LuV>**LuV**</LuV> Field Generator | 2 |
-    | <ZPM>**ZPM**</ZPM> Electric Motor | 2 |
-    | 2x Uranium Rhodium Dinaquadide Wire | 32 |
-    | Trinium Foil | 32 |
-    | Optical Fiber Cable | 16 |
-    | Soldering Alloy | 1,152 mB |
-    | Vanadium Gallium | 1,152 mB |
+    | ![](../../assets/textures/gtceu/icon/data_bank.png){align=center width=25} Data Bank | 1 |
+    | ![](../../assets/textures/gtceu/icon/luv_sensor.png){align=center width=25} <LuV>**LuV**</LuV> Sensor | 8 |
+    | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 8 |
+    | ![](../../assets/textures/gtceu/icon/luv_field_generator.png){align=center width=25} <LuV>**LuV**</LuV> Field Generator | 2 |
+    | ![](../../assets/textures/gtceu/icon/zpm_electric_motor.png){align=center width=25} <ZPM>**ZPM**</ZPM> Electric Motor | 2 |
+    | ![](../../assets/textures/gtceu/icon/uranium_rhodium_dinaquadide_double_wire.png){align=center width=25} 2x Uranium Rhodium Dinaquadide Wire | 32 |
+    | ![](../../assets/textures/gtceu/icon/trinium_foil.png){align=center width=25} Trinium Foil | 32 |
+    | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 16 |
+    | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/gtceu/fluids/vanadium_gallium.png){align=center width=25} Vanadium Gallium | 1,152 mB |
 
     **Time:** 60 s | **Power:** 100,000 EU/t (<ZPM>**ZPM**</ZPM>)
 
@@ -47,9 +47,9 @@ The Research Station scans items onto **Data Orbs and Data Modules**, for resear
 
     | Block | Amount |
     | --- | --- |
-    | Computer Casing | 61 positions |
-    | Computer Heat Vent | 14 |
-    | Advanced Computer Casing | 23 |
+    | ![](../../assets/textures/gtceu/icon/computer_casing.png){align=center width=25} Computer Casing | 61 positions |
+    | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 14 |
+    | ![](../../assets/textures/gtceu/icon/advanced_computer_casing.png){align=center width=25} Advanced Computer Casing | 23 |
 
 **Hatches and buses**
 

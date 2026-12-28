@@ -29,10 +29,10 @@ The Large Sieve is the upgrade to the Mechanical Sieve, with **Parallel Hatches*
 
     | Item | Amount |
     | --- | --- |
-    | <IV>**IV**</IV> Machine Hull | 1 |
-    | <IV>**IV**</IV> Circuit | 2 |
-    | Double Tungstensteel Plate | 2 |
-    | Pure Netherite Gear | 4 |
+    | ![](../../assets/textures/gtceu/icon/iv_machine_hull.png){align=center width=25} <IV>**IV**</IV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
+    | ![](../../assets/textures/gtceu/icon/double_tungsten_steel_plate.png){align=center width=25} Double Tungstensteel Plate | 2 |
+    | ![](../../assets/textures/gtceu/icon/pure_netherite_gear.png){align=center width=25} Pure Netherite Gear | 4 |
 
     **Time:** 60 s | **Power:** 1,240 EU/t (<EV>**EV**</EV>)
 
@@ -40,10 +40,10 @@ The Large Sieve is the upgrade to the Mechanical Sieve, with **Parallel Hatches*
 
     | Block | Amount |
     | --- | --- |
-    | Robust Tungstensteel Machine Casing | 53 positions |
-    | Stress Proof Casing | 24 |
-    | Tungstensteel Frame | 30 |
-    | Tungstensteel Pipe Casing | 7 |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 53 positions |
+    | ![](../../assets/textures/gtceu/icon/stress_proof_casing.png){align=center width=25} Stress Proof Casing | 24 |
+    | ![](../../assets/textures/gtceu/icon/tungsten_steel_frame.png){align=center width=25} Tungstensteel Frame | 30 |
+    | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 7 |
 
 **Hatches and buses**
 
