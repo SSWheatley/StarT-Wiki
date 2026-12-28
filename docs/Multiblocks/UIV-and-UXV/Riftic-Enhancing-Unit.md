@@ -32,12 +32,12 @@ The Riftic Enhancing Unit **enhances** materials and components. It is an **adva
     | ![](../../assets/textures/pack/kubejs/komaru_rift_caller.png){align=center width=25} Komaru Rift Caller | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 24 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 8 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Primordial Residue | 37,500 mB |
-    | Prismatic Hypergurmalium | 37,500 mB |
-    | Riftic Concentrate | 37,500 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 6,480 mB |
-    | Faematter | 100,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_primordial_residue.png){align=center width=25} Primordial Residue | 37,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_prismatic_hypergurmalium.png){align=center width=25} Prismatic Hypergurmalium | 37,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_riftic_concentrate.png){align=center width=25} Riftic Concentrate | 37,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 6,480 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_faematter.png){align=center width=25} Faematter | 100,000 mB |
 
     **Time:** 120 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 

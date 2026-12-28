@@ -31,7 +31,7 @@ Separates things: **sifter and centrifuge** recipes in one machine.
 
     | Item | Amount |
     | --- | --- |
-    | Vastaqalloy CR-4200X Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/vastaqalloy_cr_4200x_frame.png){align=center width=25} Vastaqalloy CR-4200X Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
     | ![](../../assets/textures/gtceu/icon/uiv_centrifuge.png){align=center width=25} <UIV>**UIV**</UIV> Centrifuge | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_thermal_centrifuge.png){align=center width=25} <UIV>**UIV**</UIV> Thermal Centrifuge | 8 |
@@ -42,10 +42,10 @@ Separates things: **sifter and centrifuge** recipes in one machine.
     | ![](../../assets/textures/pack/kubejs/uiv_transmission_assembly.png){align=center width=25} <UIV>**UIV**</UIV> Transmission Assembly | 24 |
     | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Vastaqalloy CR-4200X Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/vastaqalloy_cr_4200x_screw.png){align=center width=25} Vastaqalloy CR-4200X Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -56,7 +56,7 @@ Separates things: **sifter and centrifuge** recipes in one machine.
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/tectonic_defiance_casing.png){align=center width=25} Tectonic Defiance Casing | 560 positions |
-    | Melastrium MOX Frame | 204 |
+    | ![](../../assets/textures/pack/gtceu/melastrium_mox_frame.png){align=center width=25} Melastrium MOX Frame | 204 |
     | Threading Controller | 1 |
     | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 72 |
     | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 40 |

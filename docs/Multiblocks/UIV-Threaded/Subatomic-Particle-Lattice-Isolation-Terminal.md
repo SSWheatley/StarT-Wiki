@@ -31,7 +31,7 @@ Shapes things: **cutter, lathe, wiremill and extruder** recipes in one machine.
 
     | Item | Amount |
     | --- | --- |
-    | Ultispestalloy C/MSH Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/ultispestalloy_cmsh_frame.png){align=center width=25} Ultispestalloy C/MSH Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 48 |
     | ![](../../assets/textures/gtceu/icon/uiv_extruder.png){align=center width=25} <UIV>**UIV**</UIV> Extruder | 6 |
     | ![](../../assets/textures/gtceu/icon/uiv_lathe.png){align=center width=25} <UIV>**UIV**</UIV> Lathe | 6 |
@@ -42,10 +42,10 @@ Shapes things: **cutter, lathe, wiremill and extruder** recipes in one machine.
     | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 16 |
     | ![](../../assets/textures/pack/kubejs/uiv_high_strength_panel.png){align=center width=25} <UIV>**UIV**</UIV> High Strength Panel | 24 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Ultispestalloy C/MSH Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Tungsten Disulfide | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/ultispestalloy_cmsh_screw.png){align=center width=25} Ultispestalloy C/MSH Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_tungsten_disulfide.png){align=center width=25} Tungsten Disulfide | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 

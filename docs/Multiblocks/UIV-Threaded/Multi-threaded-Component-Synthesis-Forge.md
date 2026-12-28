@@ -43,14 +43,14 @@ Makes **components and component parts** faster than anything else.
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 16 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 56 |
     | ![](../../assets/textures/pack/kubejs/uipic_chip.png){align=center width=25} UIPIC Chip | 640 |
-    | Primordial Shadowyrm Screw | 48 |
-    | Rhenium Super-Composite Alloy Screw | 48 |
-    | Hyper Voidic Graviton Aborition Steel Screw | 48 |
-    | Nyanium Screw | 48 |
-    | Nyanium | 2,400,000 mB |
-    | Pure Dragon Breath | 540,000 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 540,000 mB |
-    | Naquadated Soldering Alloy | 432,432 mB |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_screw.png){align=center width=25} Primordial Shadowyrm Screw | 48 |
+    | ![](../../assets/textures/pack/gtceu/rhenium_super_composite_alloy_screw.png){align=center width=25} Rhenium Super-Composite Alloy Screw | 48 |
+    | ![](../../assets/textures/pack/gtceu/hvga_steel_screw.png){align=center width=25} Hyper Voidic Graviton Aborition Steel Screw | 48 |
+    | ![](../../assets/textures/pack/gtceu/nyanium_screw.png){align=center width=25} Nyanium Screw | 48 |
+    | ![](../../assets/textures/pack/gtceu/fluid_nyanium.png){align=center width=25} Nyanium | 2,400,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 540,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 540,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 432,432 mB |
 
     **Time:** 1,800 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 

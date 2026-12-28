@@ -31,7 +31,7 @@ Builds things: **assembler, circuit assembler and ME assembler** recipes in one 
 
     | Item | Amount |
     | --- | --- |
-    | Expetidalloy D-17 Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/expetidalloy_d_17_frame.png){align=center width=25} Expetidalloy D-17 Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 48 |
     | ![](../../assets/textures/gtceu/icon/uiv_assembler.png){align=center width=25} <UIV>**UIV**</UIV> Assembler | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_circuit_assembler.png){align=center width=25} <UIV>**UIV**</UIV> Circuit Assembler | 8 |
@@ -42,10 +42,10 @@ Builds things: **assembler, circuit assembler and ME assembler** recipes in one 
     | ![](../../assets/textures/pack/kubejs/uiv_computational_matrix.png){align=center width=25} <UIV>**UIV**</UIV> Computational Matrix | 24 |
     | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Expetidalloy D-17 Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/expetidalloy_d_17_screw.png){align=center width=25} Expetidalloy D-17 Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 

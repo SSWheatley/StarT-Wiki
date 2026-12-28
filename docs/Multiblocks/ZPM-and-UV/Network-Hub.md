@@ -28,10 +28,10 @@ The Network Hub is a **Network Switch that can be made longer** to fit more comp
     | ![](../../assets/textures/gtceu/icon/uv_sensor.png){align=center width=25} <UV>**UV**</UV> Sensor | 4 |
     | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 4 |
     | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_double_wire.png){align=center width=25} 2x Ruthenium Trinium Americium Neutronate Wire | 32 |
-    | Tritan Steel Foil | 128 |
+    | ![](../../assets/textures/pack/gtceu/tritan_steel_foil.png){align=center width=25} Tritan Steel Foil | 128 |
     | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 48 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 576 mB |
-    | Polyimide | 576 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_polyimide.png){align=center width=25} Polyimide | 576 mB |
 
     **Time:** 120 s | **Power:** 245,760 EU/t (<UV>**UV**</UV>)
 

@@ -27,7 +27,7 @@ The Super Pressure Heat Chamber cooks **Stargate materials** under heat and pres
     | --- | --- |
     | ![](../../assets/textures/gtceu/icon/heat_chamber.png){align=center width=25} Heat Chamber | 1 |
     | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 4 |
-    | Double Void Plate | 1 |
+    | ![](../../assets/textures/pack/gtceu/double_void_plate.png){align=center width=25} Double Void Plate | 1 |
     | ![](../../assets/textures/gtceu/icon/double_titanium_carbide_plate.png){align=center width=25} Double Titanium Carbide Plate | 1 |
     | ![](../../assets/textures/gtceu/icon/uv_field_generator.png){align=center width=25} <UV>**UV**</UV> Field Generator | 1 |
     | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 288 |

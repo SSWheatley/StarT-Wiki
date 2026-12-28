@@ -31,7 +31,7 @@ The Improved High Performance Computation Array has room for **25 components** i
     | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 1 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 1 |
     | ![](../../assets/textures/pack/start_core/data_dna_disk.png){align=center width=25} Data DNA Disk | 1 |
-    | Ultradense Neutronium Plate | 4 |
+    | ![](../../assets/textures/pack/gtceu/ultradense_neutronium_plate.png){align=center width=25} Ultradense Neutronium Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_double_wire.png){align=center width=25} 2x Ruthenium Trinium Americium Neutronate Wire | 64 |
     | ![](../../assets/textures/gtceu/icon/normal_optical_pipe.png){align=center width=25} Optical Fiber Cable | 64 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 1,152 mB |

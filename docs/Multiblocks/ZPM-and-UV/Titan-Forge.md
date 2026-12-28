@@ -26,11 +26,11 @@ The Titan Forge presses materials into **ultra condensed** versions.
     | --- | --- |
     | ![](../../assets/textures/gtceu/icon/uv_machine_hull.png){align=center width=25} <UV>**UV**</UV> Machine Hull | 1 |
     | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 12 |
-    | Dense Tritan Steel Plate | 4 |
+    | ![](../../assets/textures/pack/gtceu/dense_tritan_steel_plate.png){align=center width=25} Dense Tritan Steel Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 64 |
     | ![](../../assets/textures/gtceu/icon/uv_electric_piston.png){align=center width=25} <UV>**UV**</UV> Electric Piston | 8 |
     | ![](../../assets/textures/gtceu/icon/small_pure_netherite_gear.png){align=center width=25} Small Pure Netherite Gear | 4 |
-    | Quadruple Enriched Naquadah Fluid Pipe | 2 |
+    | ![](../../assets/textures/pack/gtceu/enriched_naquadah_quadruple_fluid_pipe.png){align=center width=25} Quadruple Enriched Naquadah Fluid Pipe | 2 |
     | ![](../../assets/textures/gtceu/icon/uv_electric_pump.png){align=center width=25} <UV>**UV**</UV> Electric Pump | 4 |
     | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 7,200 mB |
     | ![](../../assets/textures/gtceu/fluids/lubricant.png){align=center width=25} Lubricant | 5,000 mB |

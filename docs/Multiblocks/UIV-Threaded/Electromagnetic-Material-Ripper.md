@@ -31,7 +31,7 @@ Runs **electrolyzer, magnetic separator and polarizer** recipes in one machine.
 
     | Item | Amount |
     | --- | --- |
-    | Borealic Steel Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/borealic_steel_frame.png){align=center width=25} Borealic Steel Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 40 |
     | ![](../../assets/textures/gtceu/icon/uiv_electrolyzer.png){align=center width=25} <UIV>**UIV**</UIV> Electrolyzer | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_polarizer.png){align=center width=25} <UIV>**UIV**</UIV> Polarizer | 8 |
@@ -42,10 +42,10 @@ Runs **electrolyzer, magnetic separator and polarizer** recipes in one machine.
     | ![](../../assets/textures/pack/kubejs/uiv_super_magnetic_core.png){align=center width=25} <UIV>**UIV**</UIV> Super Magnetic Core | 24 |
     | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Borealic Steel Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/borealic_steel_screw.png){align=center width=25} Borealic Steel Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -56,7 +56,7 @@ Runs **electrolyzer, magnetic separator and polarizer** recipes in one machine.
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/aurouric_resilient_casing.png){align=center width=25} Aurouric Resilient Casing | 662 positions |
-    | Primordial Shadowyrm Frame | 66 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 66 |
     | ![](../../assets/textures/pack/kubejs/aurouric_polarization_cell.png){align=center width=25} Aurouric Polarization Cell | 114 |
     | Threading blocks (your choice, they set the threading stats) | 10 |
     | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 122 |

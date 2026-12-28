@@ -31,13 +31,13 @@ The Daydream Spire is the upgrade to the Oneiric Relay, with **no limit on conne
     | ![](../../assets/textures/gtceu/icon/uev_machine_hull.png){align=center width=25} <UEV>**UEV**</UEV> Machine Hull | 1 |
     | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 8 |
     | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 12 |
-    | Dense Mythrolic Alloy Plate | 4 |
+    | ![](../../assets/textures/pack/gtceu/dense_mythrolic_alloy_plate.png){align=center width=25} Dense Mythrolic Alloy Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/uev_emitter.png){align=center width=25} <UEV>**UEV**</UEV> Emitter | 8 |
-    | 4x Enriched Pallarovium Alloy Wire | 8 |
-    | Fine Ancient Runicalium Wire | 64 |
+    | ![](../../assets/textures/pack/gtceu/enriched_pallarovium_alloy_quadruple_wire.png){align=center width=25} 4x Enriched Pallarovium Alloy Wire | 8 |
+    | ![](../../assets/textures/pack/gtceu/fine_ancient_runicalium_wire.png){align=center width=25} Fine Ancient Runicalium Wire | 64 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 320 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 25,600 mB |
-    | Naquadated Soldering Alloy | 14,400 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 25,600 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 14,400 mB |
     | ![](../../assets/textures/gtceu/fluids/isovol.png){align=center width=25} Isovol | 12,800 mB |
 
     **Time:** 30 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)

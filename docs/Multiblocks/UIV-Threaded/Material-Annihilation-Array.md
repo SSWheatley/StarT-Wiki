@@ -31,7 +31,7 @@ Takes things apart: **ore processing, arc furnace and macerator** recipes in one
 
     | Item | Amount |
     | --- | --- |
-    | Zeroidic Trinate-steel Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/zeroidic_trinate_steel_frame.png){align=center width=25} Zeroidic Trinate-steel Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
     | ![](../../assets/textures/gtceu/icon/uiv_macerator.png){align=center width=25} <UIV>**UIV**</UIV> Macerator | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_arc_furnace.png){align=center width=25} <UIV>**UIV**</UIV> Arc Furnace | 8 |
@@ -42,10 +42,10 @@ Takes things apart: **ore processing, arc furnace and macerator** recipes in one
     | ![](../../assets/textures/pack/kubejs/uiv_super_magnetic_core.png){align=center width=25} <UIV>**UIV**</UIV> Super Magnetic Core | 24 |
     | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Zeroidic Trinate-steel Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Tungsten Disulfide | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/zeroidic_trinate_steel_screw.png){align=center width=25} Zeroidic Trinate-steel Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_tungsten_disulfide.png){align=center width=25} Tungsten Disulfide | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -59,7 +59,7 @@ Takes things apart: **ore processing, arc furnace and macerator** recipes in one
     | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 113 |
     | ![](../../assets/textures/pack/kubejs/nyanium_gearbox.png){align=center width=25} Nyanium Gearbox Casing | 140 |
     | ![](../../assets/textures/pack/kubejs/absolute_annihilators.png){align=center width=25} Absolute Annihilators | 75 |
-    | Zeroidic Trinate-steel Frame | 123 |
+    | ![](../../assets/textures/pack/gtceu/zeroidic_trinate_steel_frame.png){align=center width=25} Zeroidic Trinate-steel Frame | 123 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
     | ![](../../assets/textures/pack/kubejs/atomic_convergence_casing.png){align=center width=25} Atomic Convergence Casing | 4 |
     | Threading Controller | 1 |

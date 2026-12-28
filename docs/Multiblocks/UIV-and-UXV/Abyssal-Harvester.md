@@ -37,10 +37,10 @@ The Abyssal Harvester pulls **abyssal fluids** out of the End.
     | ![](../../assets/textures/gtceu/icon/uev_sensor.png){align=center width=25} <UEV>**UEV**</UEV> Sensor | 2 |
     | ![](../../assets/textures/gtceu/icon/uev_electric_pump.png){align=center width=25} <UEV>**UEV**</UEV> Electric Pump | 8 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 176 |
-    | Void Foil | 128 |
+    | ![](../../assets/textures/pack/gtceu/void_foil.png){align=center width=25} Void Foil | 128 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 57,600 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 21,600 mB |
-    | Dragon Breath | 500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 21,600 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_dragon_breath.png){align=center width=25} Dragon Breath | 500 mB |
 
     **Time:** 120 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -56,7 +56,7 @@ The Abyssal Harvester pulls **abyssal fluids** out of the End.
     | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 16 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 10 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 15 |
-    | Void Frame | 128 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 128 |
 
 **Hatches and buses**
 

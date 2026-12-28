@@ -26,7 +26,7 @@ The Molten Destabiliser splits **molten chemicals** into smaller parts.
     | --- | --- |
     | ![](../../assets/textures/gtceu/icon/zpm_machine_hull.png){align=center width=25} <ZPM>**ZPM**</ZPM> Machine Hull | 1 |
     | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 6 |
-    | Dense Naquadria Plate | 4 |
+    | ![](../../assets/textures/pack/gtceu/dense_naquadria_plate.png){align=center width=25} Dense Naquadria Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 64 |
     | ![](../../assets/textures/gtceu/icon/duranium_huge_fluid_pipe.png){align=center width=25} Huge Duranium Fluid Pipe | 4 |
     | ![](../../assets/textures/gtceu/icon/pure_netherite_rotor.png){align=center width=25} Pure Netherite Rotor | 4 |

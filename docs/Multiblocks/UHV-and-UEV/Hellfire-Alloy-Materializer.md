@@ -34,17 +34,17 @@ The Hellfire Alloy Materializer is an **Alloy Blast Smelter with Parallel Hatche
     | ![](../../assets/textures/gtceu/icon/uhv_alloy_smelter.png){align=center width=25} <UHV>**UHV**</UHV> Alloy Smelter | 1 |
     | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 12 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 8 |
-    | Dense Ancient-Netherite Plate | 6 |
+    | ![](../../assets/textures/pack/gtceu/dense_ancient_netherite_plate.png){align=center width=25} Dense Ancient-Netherite Plate | 6 |
     | ![](../../assets/textures/gtceu/icon/uhv_robot_arm.png){align=center width=25} <UHV>**UHV**</UHV> Robot Arm | 4 |
     | ![](../../assets/textures/gtceu/icon/uhv_fluid_regulator.png){align=center width=25} <UHV>**UHV**</UHV> Fluid Regulator | 12 |
     | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_quadruple_wire.png){align=center width=25} 4x Ruthenium Trinium Americium Neutronate Wire | 12 |
-    | Calamatium Rotor | 4 |
-    | Cerium Tritelluride Spring | 4 |
-    | Calamatium Screw | 8 |
+    | ![](../../assets/textures/pack/gtceu/calamatium_rotor.png){align=center width=25} Calamatium Rotor | 4 |
+    | ![](../../assets/textures/pack/gtceu/cerium_tritelluride_spring.png){align=center width=25} Cerium Tritelluride Spring | 4 |
+    | ![](../../assets/textures/pack/gtceu/calamatium_screw.png){align=center width=25} Calamatium Screw | 8 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 13,824 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 10,368 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 10,368 mB |
     | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 12,000 mB |
-    | Perfluoroelastomer Rubber | 8,640 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 8,640 mB |
 
     **Time:** 90 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)
 
@@ -55,7 +55,7 @@ The Hellfire Alloy Materializer is an **Alloy Blast Smelter with Parallel Hatche
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/reinforced_brimstone_casing.png){align=center width=25} Reinforced Brimstone Casing | 120 |
-    | Enriched Estalt Frame | 312 |
+    | ![](../../assets/textures/pack/gtceu/enriched_estalt_frame.png){align=center width=25} Enriched Estalt Frame | 312 |
     | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 918 positions (at least 898 casings) |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 124 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 213 |

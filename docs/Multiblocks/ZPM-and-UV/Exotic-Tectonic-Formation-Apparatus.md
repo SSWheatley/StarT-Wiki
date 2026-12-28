@@ -29,10 +29,10 @@ The Exotic Tectonic Formation Apparatus makes **rocks**, including exotic ones a
     | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 4 |
     | ![](../../assets/textures/gtceu/icon/silicon_bronze_frame.png){align=center width=25} Silicon Bronze Frame | 4 |
     | ![](../../assets/textures/pack/kubejs/uv_universal_circuit.png){align=center width=25} <UV>**UV**</UV> Circuit | 4 |
-    | Ultradense Tritan Steel Plate | 2 |
+    | ![](../../assets/textures/pack/gtceu/ultradense_tritan_steel_plate.png){align=center width=25} Ultradense Tritan Steel Plate | 2 |
     | ![](../../assets/textures/gtceu/icon/titanium_carbide_plate.png){align=center width=25} Titanium Carbide Plate | 8 |
     | ![](../../assets/textures/gtceu/icon/hsla_steel_plate.png){align=center width=25} HSLA Steel Plate | 4 |
-    | Tritan Steel | 1,296 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_tritan_steel.png){align=center width=25} Tritan Steel | 1,296 mB |
     | ![](../../assets/textures/gtceu/fluids/soldering_alloy.png){align=center width=25} Soldering Alloy | 3,744 mB |
 
     **Time:** 120 s | **Power:** 245,760 EU/t (<UV>**UV**</UV>)

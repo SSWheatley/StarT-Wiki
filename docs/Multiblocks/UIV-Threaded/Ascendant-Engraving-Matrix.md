@@ -31,7 +31,7 @@ Runs **laser engraver and rune** recipes in one machine.
 
     | Item | Amount |
     | --- | --- |
-    | Trikoductive Neutro-steel Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/trikoductive_neutro_steel_frame.png){align=center width=25} Trikoductive Neutro-steel Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 36 |
     | ![](../../assets/textures/gtceu/icon/uiv_laser_engraver.png){align=center width=25} <UIV>**UIV**</UIV> Laser Engraver | 8 |
     | Runic Circuitry Assembly Station | 16 |
@@ -42,10 +42,10 @@ Runs **laser engraver and rune** recipes in one machine.
     | ![](../../assets/textures/pack/kubejs/uiv_catalyst_core.png){align=center width=25} <UIV>**UIV**</UIV> Catalyst Core | 24 |
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Trikoductive Neutro-steel Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/trikoductive_neutro_steel_screw.png){align=center width=25} Trikoductive Neutro-steel Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -62,7 +62,7 @@ Runs **laser engraver and rune** recipes in one machine.
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 20 |
     | ![](../../assets/textures/gtceu/icon/superconducting_coil.png){align=center width=25} Superconducting Coil Block | 60 |
     | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 96 |
-    | Expetidalloy D-17 Frame | 72 |
+    | ![](../../assets/textures/pack/gtceu/expetidalloy_d_17_frame.png){align=center width=25} Expetidalloy D-17 Frame | 72 |
     | ![](../../assets/textures/pack/kubejs/melodium_casing.png){align=center width=25} Reinforced Melodium Casing | 24 |
     | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 36 |
     | ![](../../assets/textures/pack/kubejs/inscribe_casing.png){align=center width=25} Keelagraver Manipulator & Acuancentrator Capable Runicalium Casing | 1 |

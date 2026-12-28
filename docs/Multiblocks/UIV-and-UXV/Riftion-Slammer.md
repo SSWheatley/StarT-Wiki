@@ -31,8 +31,8 @@ The Riftion Slammer slams **riftions** together to change them.
     | ![](../../assets/textures/gtceu/icon/uiv_electric_piston.png){align=center width=25} <UIV>**UIV**</UIV> Electric Piston | 24 |
     | ![](../../assets/textures/pack/kubejs/runic_wave_generator.png){align=center width=25} Runic Wave Generator | 16 |
     | ![](../../assets/textures/pack/kubejs/prismalic_neutron_reflector.png){align=center width=25} Prismalic Neutron Reflector | 128 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Pure Dragon Breath | 22,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 22,500 mB |
 
     **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -42,7 +42,7 @@ The Riftion Slammer slams **riftions** together to change them.
 
     | Block | Amount |
     | --- | --- |
-    | Hyper Voidic Graviton Aborition Steel Frame | 386 |
+    | ![](../../assets/textures/pack/gtceu/hvga_steel_frame.png){align=center width=25} Hyper Voidic Graviton Aborition Steel Frame | 386 |
     | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 80 |
     | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 20 |
     | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk2.png){align=center width=25} Auxiliary Fusion Coil MK II | 60 |

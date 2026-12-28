@@ -28,7 +28,7 @@ The Runic Inscriber and Manifold Manipulator writes **runes on top of each other
 
     | Item | Amount |
     | --- | --- |
-    | Void Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 1 |
     | ![](../../assets/textures/gtceu/icon/uhv_electric_piston.png){align=center width=25} <UHV>**UHV**</UHV> Electric Piston | 8 |
     | ![](../../assets/textures/gtceu/icon/uhv_emitter.png){align=center width=25} <UHV>**UHV**</UHV> Emitter | 16 |
     | ![](../../assets/textures/gtceu/icon/uhv_fluid_regulator.png){align=center width=25} <UHV>**UHV**</UHV> Fluid Regulator | 2 |
@@ -48,7 +48,7 @@ The Runic Inscriber and Manifold Manipulator writes **runes on top of each other
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/stellarium_casing.png){align=center width=25} Structurally Integral Stellarium Casing | 264 positions |
-    | Void Frame | 88 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 88 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 349 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 76 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 126 |

@@ -31,7 +31,7 @@ Mixes things: **mixer, autoclave and washing** recipes in one machine.
 
     | Item | Amount |
     | --- | --- |
-    | Melastrium MOX Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/melastrium_mox_frame.png){align=center width=25} Melastrium MOX Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
     | ![](../../assets/textures/gtceu/icon/uiv_mixer.png){align=center width=25} <UIV>**UIV**</UIV> Mixer | 6 |
     | ![](../../assets/textures/gtceu/icon/uiv_autoclave.png){align=center width=25} <UIV>**UIV**</UIV> Autoclave | 6 |
@@ -42,10 +42,10 @@ Mixes things: **mixer, autoclave and washing** recipes in one machine.
     | ![](../../assets/textures/pack/kubejs/uiv_transmission_assembly.png){align=center width=25} <UIV>**UIV**</UIV> Transmission Assembly | 24 |
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Melastrium MOX Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/melastrium_mox_screw.png){align=center width=25} Melastrium MOX Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -56,7 +56,7 @@ Mixes things: **mixer, autoclave and washing** recipes in one machine.
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/atomic_convergence_casing.png){align=center width=25} Atomic Convergence Casing | 779 positions |
-    | Melastrium MOX Frame | 188 |
+    | ![](../../assets/textures/pack/gtceu/melastrium_mox_frame.png){align=center width=25} Melastrium MOX Frame | 188 |
     | ![](../../assets/textures/pack/start_core/auxiliary_boosted_fusion_casing_mk2.png){align=center width=25} Auxiliary Boosted Fusion Casing MK II | 200 |
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 120 |
     | Threading blocks (your choice, they set the threading stats) | 8 |

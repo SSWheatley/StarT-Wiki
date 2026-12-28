@@ -33,12 +33,12 @@ The fourth Fusion Reactor.
     | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 1 |
     | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 4 |
     | ![](../../assets/textures/pack/kubejs/decaying_star.png){align=center width=25} Decaying Star | 1 |
-    | Double Magmada Alloy Plate | 1 |
+    | ![](../../assets/textures/pack/gtceu/double_magmada_alloy_plate.png){align=center width=25} Double Magmada Alloy Plate | 1 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 2 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 128 |
-    | 1x Enriched Pallarovium Alloy Wire | 32 |
-    | Naquadated Soldering Alloy | 1,152 mB |
-    | Cerium Tritelluride | 1,152 mB |
+    | ![](../../assets/textures/pack/gtceu/enriched_pallarovium_alloy_single_wire.png){align=center width=25} 1x Enriched Pallarovium Alloy Wire | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_cerium_tritelluride.png){align=center width=25} Cerium Tritelluride | 1,152 mB |
 
     **Time:** 90 s | **Power:** 7,864,320 EU/t (<UEV>**UEV**</UEV>)
 

@@ -29,7 +29,7 @@ The Large ME Assembler builds **AE2 parts** in bulk.
     | ![](../../assets/textures/gtceu/icon/iv_robot_arm.png){align=center width=25} <IV>**IV**</IV> Robot Arm | 2 |
     | ![](../../assets/textures/gtceu/icon/iv_emitter.png){align=center width=25} <IV>**IV**</IV> Emitter | 1 |
     | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 2 |
-    | Fine Vanadium Gallium Wire | 16 |
+    | ![](../../assets/textures/pack/gtceu/fine_vanadium_gallium_wire.png){align=center width=25} Fine Vanadium Gallium Wire | 16 |
     | ![](../../assets/textures/gtceu/icon/uranium_triplatinum_single_wire.png){align=center width=25} 1x Uranium Triplatinum Wire | 8 |
 
     **Time:** 30 s | **Power:** 8,192 EU/t (<IV>**IV**</IV>)

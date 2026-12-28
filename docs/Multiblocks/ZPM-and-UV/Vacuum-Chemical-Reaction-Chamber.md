@@ -38,14 +38,14 @@ The Vacuum Chemical Reaction Chamber runs **chemical reactions under vacuum**.
 
     | Item | Amount |
     | --- | --- |
-    | Enriched Naquadah Frame | 8 |
+    | ![](../../assets/textures/pack/gtceu/enriched_naquadah_frame.png){align=center width=25} Enriched Naquadah Frame | 8 |
     | Extreme Chemical Reactor | 1 |
     | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 4 |
     | ![](../../assets/textures/gtceu/icon/zpm_electric_pump.png){align=center width=25} <ZPM>**ZPM**</ZPM> Electric Pump | 4 |
-    | Quadruple Enriched Naquadah Fluid Pipe | 4 |
-    | Huge Polycarbonate Fluid Pipe | 4 |
-    | Large Polycarbonate Fluid Pipe | 4 |
-    | Polycarbonate | 1,152 mB |
+    | ![](../../assets/textures/pack/gtceu/enriched_naquadah_quadruple_fluid_pipe.png){align=center width=25} Quadruple Enriched Naquadah Fluid Pipe | 4 |
+    | ![](../../assets/textures/pack/gtceu/polycarbonate_huge_fluid_pipe.png){align=center width=25} Huge Polycarbonate Fluid Pipe | 4 |
+    | ![](../../assets/textures/pack/gtceu/polycarbonate_large_fluid_pipe.png){align=center width=25} Large Polycarbonate Fluid Pipe | 4 |
+    | ![](../../assets/textures/pack/gtceu/fluid_polycarbonate.png){align=center width=25} Polycarbonate | 1,152 mB |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 2,304 mB |
 
     **Time:** 100 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)

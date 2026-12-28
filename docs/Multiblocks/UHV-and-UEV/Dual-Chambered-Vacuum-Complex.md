@@ -46,10 +46,10 @@ The Dual-Chambered Vacuum Complex is a boosted **Vacuum Chemical Reaction Chambe
     | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 4 |
     | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 8 |
     | ![](../../assets/textures/gtceu/icon/uhv_fluid_regulator.png){align=center width=25} <UHV>**UHV**</UHV> Fluid Regulator | 2 |
-    | Quadruple Zapolgium Fluid Pipe | 16 |
-    | Huge Zapolgium Fluid Pipe | 4 |
+    | ![](../../assets/textures/pack/gtceu/zapolgium_quadruple_fluid_pipe.png){align=center width=25} Quadruple Zapolgium Fluid Pipe | 16 |
+    | ![](../../assets/textures/pack/gtceu/zapolgium_huge_fluid_pipe.png){align=center width=25} Huge Zapolgium Fluid Pipe | 4 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 4,608 mB |
-    | Polycarbonate | 3,456 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_polycarbonate.png){align=center width=25} Polycarbonate | 3,456 mB |
 
     **Time:** 200 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)
 

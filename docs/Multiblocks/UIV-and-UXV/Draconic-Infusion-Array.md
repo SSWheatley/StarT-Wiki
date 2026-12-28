@@ -28,17 +28,17 @@ The Draconic Infusion Array **awakens and enhances** items with draconic energy.
 
     | Item | Amount |
     | --- | --- |
-    | Void Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 1 |
     | ![](../../assets/textures/gtceu/icon/uev_robot_arm.png){align=center width=25} <UEV>**UEV**</UEV> Robot Arm | 6 |
     | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 2 |
-    | Dense Nyanium Plate | 6 |
+    | ![](../../assets/textures/pack/gtceu/dense_nyanium_plate.png){align=center width=25} Dense Nyanium Plate | 6 |
     | ![](../../assets/textures/gtceu/icon/uev_electric_pump.png){align=center width=25} <UEV>**UEV**</UEV> Electric Pump | 1 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 64 |
-    | Fine Enriched Pallarovium Alloy Wire | 48 |
-    | Echo Shard Lens | 3 |
-    | Naquadated Soldering Alloy | 57,600 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 21,600 mB |
-    | Dragon Breath | 500 mB |
+    | ![](../../assets/textures/pack/gtceu/fine_enriched_pallarovium_alloy_wire.png){align=center width=25} Fine Enriched Pallarovium Alloy Wire | 48 |
+    | ![](../../assets/textures/pack/gtceu/echo_shard_lens.png){align=center width=25} Echo Shard Lens | 3 |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 57,600 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 21,600 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_dragon_breath.png){align=center width=25} Dragon Breath | 500 mB |
 
     **Time:** 120 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -53,7 +53,7 @@ The Draconic Infusion Array **awakens and enhances** items with draconic energy.
     | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 57 |
     | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 28 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 12 |
-    | Void Frame | 72 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 72 |
     | ![](../../assets/textures/pack/kubejs/runic_pathway_casing.png){align=center width=25} Pathway Enscribed, Runically Inscribed Casing | 4 |
     | ![](../../assets/textures/pack/kubejs/reinforced_fusion_glass.png){align=center width=25} Reinforced Fusion Glass | 32 |
     | ![](../../assets/textures/gtceu/icon/trinium_coil_block.png){align=center width=25} Trinium Coil Block | 140 |

@@ -33,10 +33,10 @@ The Oneiric Relay is the upgrade to the Dream-Link Node, with more **range and c
     | ![](../../assets/textures/gtceu/icon/uhv_machine_hull.png){align=center width=25} <UHV>**UHV**</UHV> Machine Hull | 1 |
     | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 8 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 12 |
-    | Dense Neutronium Plate | 4 |
+    | ![](../../assets/textures/pack/gtceu/dense_neutronium_plate.png){align=center width=25} Dense Neutronium Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/uhv_emitter.png){align=center width=25} <UHV>**UHV**</UHV> Emitter | 8 |
     | ![](../../assets/textures/gtceu/icon/ruthenium_trinium_americium_neutronate_quadruple_wire.png){align=center width=25} 4x Ruthenium Trinium Americium Neutronate Wire | 8 |
-    | Fine Stellarium Wire | 64 |
+    | ![](../../assets/textures/pack/gtceu/fine_stellarium_wire.png){align=center width=25} Fine Stellarium Wire | 64 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 160 |
     | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 25,600 mB |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 14,400 mB |

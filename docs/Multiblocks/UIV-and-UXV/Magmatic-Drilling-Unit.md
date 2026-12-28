@@ -33,9 +33,9 @@ The Magmatic Drilling Unit pulls **Nether and Abydos** materials out of the rift
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
     | ![](../../assets/textures/pack/kubejs/voidic_reinforced_mesh.png){align=center width=25} Voidic Reinforced Mesh | 64 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 4 |
-    | Neutrindium Soldering Alloy | 8,640 mB |
-    | Netherite Triselex-Oxide | 6,480 mB |
-    | Faematter | 100,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 8,640 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_netherite_triselex_oxide.png){align=center width=25} Netherite Triselex-Oxide | 6,480 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_faematter.png){align=center width=25} Faematter | 100,000 mB |
 
     **Time:** 60 s | **Power:** 62,914,560 EU/t (<UXV>**UXV**</UXV>)
 

@@ -47,7 +47,7 @@ The Heat Chamber uses extreme heat to **purify materials** and run hot reactions
     | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 95 positions |
     | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 40 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 77 |
-    | Rhodium Plated Palladium Frame | 48 |
+    | ![](../../assets/textures/pack/gtceu/rhodium_plated_palladium_frame.png){align=center width=25} Rhodium Plated Palladium Frame | 48 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_firebox_casing.png){align=center width=25} Enriched Naquadah Firebox Casing | 32 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_engine_intake_casing.png){align=center width=25} Supreme Engine Intake Casing | 24 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 16 |

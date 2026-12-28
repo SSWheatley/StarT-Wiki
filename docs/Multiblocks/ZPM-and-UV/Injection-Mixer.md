@@ -30,7 +30,7 @@ The Injection Mixer runs **mixing recipes** the normal mixers cannot, including 
     | --- | --- |
     | ![](../../assets/textures/gtceu/icon/uhv_machine_hull.png){align=center width=25} <UHV>**UHV**</UHV> Machine Hull | 1 |
     | ![](../../assets/textures/pack/kubejs/uhv_universal_circuit.png){align=center width=25} <UHV>**UHV**</UHV> Circuit | 24 |
-    | Double Astrenalloy NX Plate | 12 |
+    | ![](../../assets/textures/pack/gtceu/double_astrenalloy_nx_plate.png){align=center width=25} Double Astrenalloy NX Plate | 12 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 64 |
     | ![](../../assets/textures/gtceu/icon/neutronium_huge_fluid_pipe.png){align=center width=25} Huge Neutronium Fluid Pipe | 8 |
     | ![](../../assets/textures/gtceu/icon/pure_netherite_rotor.png){align=center width=25} Pure Netherite Rotor | 4 |

@@ -33,9 +33,9 @@ The Voidic Refinement Unit pulls **void ores and geode gems** out of the rift. I
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 2 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 4 |
-    | Neutrindium Soldering Alloy | 8,640 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 8,640 mB |
     | ![](../../assets/textures/gtceu/fluids/drilling_fluid.png){align=center width=25} Drilling Fluid | 4,096,000 mB |
-    | Faematter | 100,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_faematter.png){align=center width=25} Faematter | 100,000 mB |
 
     **Time:** 60 s | **Power:** 62,914,560 EU/t (<UXV>**UXV**</UXV>)
 

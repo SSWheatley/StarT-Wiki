@@ -44,19 +44,19 @@ Fornaxs Infernal Rotary Engine (FIRE) is the boosted **Hell Forge**, and keeps i
 
     | Item | Amount |
     | --- | --- |
-    | Hyper Voidic Graviton Aborition Steel Frame | 3 |
+    | ![](../../assets/textures/pack/gtceu/hvga_steel_frame.png){align=center width=25} Hyper Voidic Graviton Aborition Steel Frame | 3 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 8 |
     | ![](../../assets/textures/pack/kubejs/uiv_high_strength_panel.png){align=center width=25} <UIV>**UIV**</UIV> High Strength Panel | 24 |
-    | Nonuple Nyanium Fluid Pipe | 12 |
+    | ![](../../assets/textures/pack/gtceu/nyanium_nonuple_fluid_pipe.png){align=center width=25} Nonuple Nyanium Fluid Pipe | 12 |
     | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 12 |
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 8 |
-    | Primordial Shadowyrm Rotor | 12 |
-    | Hyper Voidic Graviton Aborition Steel Screw | 32 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Borealic Concentrate | 5,400 mB |
-    | Pure Dragon Breath | 22,500 mB |
-    | Riftic Concentrate | 28,500 mB |
-    | Corefire Nectar | 1,000,000 mB |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_rotor.png){align=center width=25} Primordial Shadowyrm Rotor | 12 |
+    | ![](../../assets/textures/pack/gtceu/hvga_steel_screw.png){align=center width=25} Hyper Voidic Graviton Aborition Steel Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_borealic_concentrate.png){align=center width=25} Borealic Concentrate | 5,400 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 22,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_riftic_concentrate.png){align=center width=25} Riftic Concentrate | 28,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_corefire_nectar.png){align=center width=25} Corefire Nectar | 1,000,000 mB |
 
     **Time:** 90 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -68,7 +68,7 @@ Fornaxs Infernal Rotary Engine (FIRE) is the boosted **Hell Forge**, and keeps i
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 672 |
     | ![](../../assets/textures/pack/kubejs/absolute_temperature_smelting_casing.png){align=center width=25} Absolute Temperature Smelting Casing | 1,988 positions |
-    | Primordial Shadowyrm Frame | 184 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 184 |
     | ![](../../assets/textures/thermal_extra/icon/dragonsteel_glass.png){align=center width=25} Dragonsteel Glass | 224 |
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 84 |
     | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 80 |

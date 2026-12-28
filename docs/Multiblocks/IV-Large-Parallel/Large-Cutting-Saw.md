@@ -26,7 +26,7 @@ The Large Cutting Saw is the big version of the **Cutter and Lathe**. It takes a
 
     | Item | Amount |
     | --- | --- |
-    | Tungsten Carbide Buzzsaw Blade | 2 |
+    | ![](../../assets/textures/pack/gtceu/tungsten_carbide_buzz_saw_blade.png){align=center width=25} Tungsten Carbide Buzzsaw Blade | 2 |
     | ![](../../assets/textures/gtceu/icon/iv_conveyor_module.png){align=center width=25} <IV>**IV**</IV> Conveyor Module | 1 |
     | ![](../../assets/textures/gtceu/icon/iv_cutter.png){align=center width=25} <IV>**IV**</IV> Cutter | 1 |
     | ![](../../assets/textures/pack/kubejs/iv_universal_circuit.png){align=center width=25} <IV>**IV**</IV> Circuit | 1 |

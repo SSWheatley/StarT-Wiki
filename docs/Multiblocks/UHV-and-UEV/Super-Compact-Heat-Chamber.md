@@ -32,7 +32,7 @@ The Super-Compact Heat Chamber is a boosted **Heat Chamber**.
     | ![](../../assets/textures/gtceu/icon/heat_chamber.png){align=center width=25} Heat Chamber | 1 |
     | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 4 |
     | ![](../../assets/textures/gtceu/icon/double_prismalium_plate.png){align=center width=25} Double Prismalium Plate | 1 |
-    | Double Ancient-Netherite Plate | 1 |
+    | ![](../../assets/textures/pack/gtceu/double_ancient_netherite_plate.png){align=center width=25} Double Ancient-Netherite Plate | 1 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 1 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 160 |
     | ![](../../assets/textures/gtceu/icon/stellarium_single_wire.png){align=center width=25} 1x Stellarium Wire | 48 |

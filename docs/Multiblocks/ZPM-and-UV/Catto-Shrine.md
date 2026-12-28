@@ -32,7 +32,7 @@ The Catto Shrine accepts offerings.
     | ![](../../assets/textures/minecraft/icon/cod.png){align=center width=25} Raw Cod | 1,024 |
     | ![](../../assets/textures/pack/kubejs/zpm_universal_circuit.png){align=center width=25} <ZPM>**ZPM**</ZPM> Circuit | 2 |
     | ![](../../assets/textures/gtceu/icon/zpm_emitter.png){align=center width=25} <ZPM>**ZPM**</ZPM> Emitter | 1 |
-    | Osthendah Plate | 6 |
+    | ![](../../assets/textures/pack/gtceu/osthendah_plate.png){align=center width=25} Osthendah Plate | 6 |
     | ![](../../assets/textures/gtceu/fluids/polybenzimidazole.png){align=center width=25} Polybenzimidazole | 7,200 mB |
 
     **Time:** 153,600 s (about 43 hours) | **Power:** 15 EU/t (<LV>**LV**</LV>)

@@ -31,7 +31,7 @@ Grows things: **crops, trees, fish and bonemeal** in one machine.
 
     | Item | Amount |
     | --- | --- |
-    | Soul Ascendant Cuperite Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/soul_ascendant_cuperite_frame.png){align=center width=25} Soul Ascendant Cuperite Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
     | Hydroponic Garden | 64 |
     | Tree Synthesizer | 64 |
@@ -42,10 +42,10 @@ Grows things: **crops, trees, fish and bonemeal** in one machine.
     | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 16 |
     | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Soul Ascendant Cuperite Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/soul_ascendant_cuperite_screw.png){align=center width=25} Soul Ascendant Cuperite Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -55,7 +55,7 @@ Grows things: **crops, trees, fish and bonemeal** in one machine.
 
     | Block | Amount |
     | --- | --- |
-    | Chaotixic Alloy Frame | 166 |
+    | ![](../../assets/textures/pack/gtceu/chaotixic_alloy_frame.png){align=center width=25} Chaotixic Alloy Frame | 166 |
     | ![](../../assets/textures/pack/kubejs/true_revitilization_casing.png){align=center width=25} True Revitilization Casing | 630 positions |
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 4 |
     | Threading blocks (your choice, they set the threading stats) | 8 |

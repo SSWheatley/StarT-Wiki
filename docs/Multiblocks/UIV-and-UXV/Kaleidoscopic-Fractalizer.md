@@ -27,8 +27,8 @@ The Kaleidoscopic Fractalizer joins **exotic matter** into stranger elements.
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 24 |
     | ![](../../assets/textures/pack/kubejs/runic_wave_generator.png){align=center width=25} Runic Wave Generator | 16 |
     | ![](../../assets/textures/pack/kubejs/prismalic_neutron_reflector.png){align=center width=25} Prismalic Neutron Reflector | 128 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Pure Dragon Breath | 22,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 22,500 mB |
 
     **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -39,7 +39,7 @@ The Kaleidoscopic Fractalizer joins **exotic matter** into stranger elements.
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 372 positions |
-    | Hyper Voidic Graviton Aborition Steel Frame | 40 |
+    | ![](../../assets/textures/pack/gtceu/hvga_steel_frame.png){align=center width=25} Hyper Voidic Graviton Aborition Steel Frame | 40 |
     | ![](../../assets/textures/gtceu/icon/ulv_input_bus.png){align=center width=25} <ULV>**ULV**</ULV> Input Bus | 6 |
     | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 120 |
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 40 |

@@ -32,11 +32,11 @@ The Omega Pressure Heat Chamber is a boosted **Super Pressure Heat Chamber**.
     | ![](../../assets/textures/gtceu/icon/super_pressure_heat_chamber.png){align=center width=25} Super Pressure Heat Chamber | 1 |
     | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 4 |
     | ![](../../assets/textures/gtceu/icon/double_stellarium_plate.png){align=center width=25} Double Stellarium Plate | 1 |
-    | Double Nyanium Plate | 1 |
+    | ![](../../assets/textures/pack/gtceu/double_nyanium_plate.png){align=center width=25} Double Nyanium Plate | 1 |
     | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 1 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 288 |
-    | 1x Ancient Runicalium Wire | 48 |
-    | Ancient-Netherite | 6,912 mB |
+    | ![](../../assets/textures/pack/gtceu/ancient_runicalium_single_wire.png){align=center width=25} 1x Ancient Runicalium Wire | 48 |
+    | ![](../../assets/textures/pack/gtceu/fluid_ancient_netherite.png){align=center width=25} Ancient-Netherite | 6,912 mB |
     | ![](../../assets/textures/gtceu/fluids/calamatium.png){align=center width=25} Calamatium | 1,728 mB |
 
     **Time:** 240 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)
@@ -49,7 +49,7 @@ The Omega Pressure Heat Chamber is a boosted **Super Pressure Heat Chamber**.
     | --- | --- |
     | ![](../../assets/textures/gtceu/icon/high_temperature_smelting_casing.png){align=center width=25} High Temperature Smelting Casing | 72 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_machine_casing.png){align=center width=25} Reinforced Enriched Naquadah Machine Casing | 137 |
-    | Void Frame | 48 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 48 |
     | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 48 positions |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_heat_escape_casing.png){align=center width=25} Enriched Naquadah Heat Escape Casing | 4 |
     | ![](../../assets/textures/pack/kubejs/enriched_naquadah_pipe_casing.png){align=center width=25} Enriched Naquadah Pipe Casing | 12 |

@@ -45,7 +45,7 @@ The Cyclonic Sifter runs **sifting recipes** the normal sifters cannot.
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/quake_proof_casing.png){align=center width=25} Quake Proof Casing | 96 |
     | ![](../../assets/textures/gtceu/icon/fusion_glass.png){align=center width=25} Fusion Glass | 23 positions |
-    | Thacoloy NQ-42X Frame | 77 |
+    | ![](../../assets/textures/pack/gtceu/thacoloy_nq_42x_frame.png){align=center width=25} Thacoloy NQ-42X Frame | 77 |
     | ![](../../assets/textures/gtceu/icon/uv_machine_casing.png){align=center width=25} <UV>**UV**</UV> Machine Casing | 16 |
     | ![](../../assets/textures/gtceu/icon/vibration_safe_casing.png){align=center width=25} Vibration-Safe Casing | 16 |
     | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 26 |

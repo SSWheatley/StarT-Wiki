@@ -32,22 +32,22 @@ The Catalytic Hellfire Energized Furnace is the best **blast furnace**, with Boo
 
     | Item | Amount |
     | --- | --- |
-    | Abyssal Alloy Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/abyssal_alloy_frame.png){align=center width=25} Abyssal Alloy Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 8 |
-    | Dense Primordial Shadowyrm Plate | 4 |
+    | ![](../../assets/textures/pack/gtceu/dense_draco_abyssal_plate.png){align=center width=25} Dense Primordial Shadowyrm Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 6 |
     | ![](../../assets/textures/gtceu/icon/uiv_conveyor_module.png){align=center width=25} <UIV>**UIV**</UIV> Conveyor Module | 4 |
-    | Borealic Steel Gear | 8 |
+    | ![](../../assets/textures/pack/gtceu/borealic_steel_gear.png){align=center width=25} Borealic Steel Gear | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_electric_motor.png){align=center width=25} <UIV>**UIV**</UIV> Electric Motor | 4 |
-    | Small Ultispestalloy C/MSH Gear | 18 |
-    | Lepton-Resonant Thallium Antimonide Spring | 4 |
+    | ![](../../assets/textures/pack/gtceu/small_ultispestalloy_cmsh_gear.png){align=center width=25} Small Ultispestalloy C/MSH Gear | 18 |
+    | ![](../../assets/textures/pack/gtceu/lepton_resonant_thallium_antimonide_spring.png){align=center width=25} Lepton-Resonant Thallium Antimonide Spring | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 4 |
-    | Fine Rhenium Super-Composite Alloy Wire | 32 |
-    | Zeroidic Trinate-steel Screw | 16 |
-    | Naquadated Soldering Alloy | 24,768 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 19,008 mB |
-    | Corefire Nectar | 100,000 mB |
-    | Dragon Breath | 12,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fine_rhenium_super_composite_alloy_wire.png){align=center width=25} Fine Rhenium Super-Composite Alloy Wire | 32 |
+    | ![](../../assets/textures/pack/gtceu/zeroidic_trinate_steel_screw.png){align=center width=25} Zeroidic Trinate-steel Screw | 16 |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 24,768 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 19,008 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_corefire_nectar.png){align=center width=25} Corefire Nectar | 100,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_dragon_breath.png){align=center width=25} Dragon Breath | 12,500 mB |
 
     **Time:** 90 s | **Power:** 62,914,560 EU/t (<UXV>**UXV**</UXV>)
 
@@ -60,7 +60,7 @@ The Catalytic Hellfire Energized Furnace is the best **blast furnace**, with Boo
     | ![](../../assets/textures/pack/kubejs/reinforced_brimstone_casing.png){align=center width=25} Reinforced Brimstone Casing | 840 |
     | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 1,092 positions |
     | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 148 |
-    | Abyssal Alloy Frame | 436 |
+    | ![](../../assets/textures/pack/gtceu/abyssal_alloy_frame.png){align=center width=25} Abyssal Alloy Frame | 436 |
     | ![](../../assets/textures/pack/kubejs/nyanium_firebox_casing.png){align=center width=25} Nyanium Firebox Casing | 92 |
     | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 468 |
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 124 |

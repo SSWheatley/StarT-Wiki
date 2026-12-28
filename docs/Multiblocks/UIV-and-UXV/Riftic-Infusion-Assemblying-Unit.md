@@ -31,9 +31,9 @@ The Riftic Infusion Assemblying Unit builds **draconic Stargate parts and machin
     | ![](../../assets/textures/pack/kubejs/komaru_rift_caller.png){align=center width=25} Komaru Rift Caller | 2 |
     | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 32 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 8 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Pure Dragon Breath | 75,000 mB |
-    | Faematter | 250,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 75,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_faematter.png){align=center width=25} Faematter | 250,000 mB |
 
     **Time:** 90 s | **Power:** 125,829,120 EU/t (<UXV>**UXV**</UXV>)
 

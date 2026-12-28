@@ -33,12 +33,12 @@ The second **auxiliary boosted** Fusion Reactor. It can run several fusion recip
     | ![](../../assets/textures/pack/start_core/auxiliary_fusion_coil_mk2.png){align=center width=25} Auxiliary Fusion Coil MK II | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 4 |
     | Draconic Eye | 1 |
-    | Double Abyssal Alloy Plate | 1 |
+    | ![](../../assets/textures/pack/gtceu/double_abyssal_alloy_plate.png){align=center width=25} Double Abyssal Alloy Plate | 1 |
     | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 2 |
     | ![](../../assets/textures/pack/kubejs/uipic_chip.png){align=center width=25} UIPIC Chip | 96 |
-    | 1x Rhenium Super-Composite Alloy Wire | 32 |
-    | Naquadated Soldering Alloy | 1,152 mB |
-    | Polonium-Bismide | 1,152 mB |
+    | ![](../../assets/textures/pack/gtceu/rhenium_super_composite_alloy_single_wire.png){align=center width=25} 1x Rhenium Super-Composite Alloy Wire | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 1,152 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_polonium_bismide.png){align=center width=25} Polonium-Bismide | 1,152 mB |
 
     **Time:** 97.5 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 

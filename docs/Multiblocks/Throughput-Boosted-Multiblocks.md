@@ -297,7 +297,7 @@ The only machine here that also takes a **Parallel Hatch**, so both bonuses appl
     | Block | Amount |
     |---|---|
     | Palladium Substation Casing | 185 positions |
-    | Rhodium Plated Palladium Frame | 24 |
+    | ![](../assets/textures/pack/gtceu/rhodium_plated_palladium_frame.png){align=center width=25} Rhodium Plated Palladium Frame | 24 |
     | Pallaridium Engine Intake Casing | 3 |
     | ![](../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Machine Casing | 68 |
     | ![](../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 21 |

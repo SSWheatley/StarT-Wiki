@@ -32,12 +32,12 @@ The Rimula Extraction Unit pulls **riftic materials** out of the rift. It is a *
     | ![](../../assets/textures/pack/kubejs/komaru_rift_caller.png){align=center width=25} Komaru Rift Caller | 4 |
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 6 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 4 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Pure Dragon Breath | 75,000 mB |
-    | Borealic Concentrate | 3,456 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 6,480 mB |
-    | Netherite Triselex-Oxide | 3,168 mB |
-    | Faematter | 125,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 75,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_borealic_concentrate.png){align=center width=25} Borealic Concentrate | 3,456 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 6,480 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_netherite_triselex_oxide.png){align=center width=25} Netherite Triselex-Oxide | 3,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_faematter.png){align=center width=25} Faematter | 125,000 mB |
 
     **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 

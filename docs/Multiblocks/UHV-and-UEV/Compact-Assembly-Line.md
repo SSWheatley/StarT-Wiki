@@ -39,7 +39,7 @@ The Compact Assembly Line is a boosted **Assembly Line**.
     | ![](../../assets/textures/gtceu/icon/pure_netherite_screw.png){align=center width=25} Pure Netherite Screw | 16 |
     | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 96 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 14,688 mB |
-    | Tungsten Disulfide | 9,504 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_tungsten_disulfide.png){align=center width=25} Tungsten Disulfide | 9,504 mB |
     | ![](../../assets/textures/gtceu/fluids/naquadria.png){align=center width=25} Naquadria | 1,152 mB |
 
     **Time:** 75 s | **Power:** 983,040 EU/t (<UHV>**UHV**</UHV>)

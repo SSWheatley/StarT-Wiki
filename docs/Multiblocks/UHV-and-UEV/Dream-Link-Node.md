@@ -37,7 +37,7 @@ The Dream-Link Node sends **power through the air** to Dream-Link Energy Hatches
     | ![](../../assets/textures/gtceu/icon/dense_darmstadtium_plate.png){align=center width=25} Dense Darmstadtium Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/uv_emitter.png){align=center width=25} <UV>**UV**</UV> Emitter | 8 |
     | ![](../../assets/textures/gtceu/icon/enriched_naquadah_trinium_europium_duranide_quadruple_wire.png){align=center width=25} 4x Enriched Naquadah Trinium Europium Duranide Wire | 8 |
-    | Fine Melodium Wire | 64 |
+    | ![](../../assets/textures/pack/gtceu/fine_melodium_wire.png){align=center width=25} Fine Melodium Wire | 64 |
     | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 160 |
     | ![](../../assets/textures/gtceu/fluids/polyether_ether_ketone.png){align=center width=25} Polyether Ether Ketone | 12,800 mB |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 14,400 mB |

@@ -31,7 +31,7 @@ Runs **distilling, brewing, fermenting and fluid heating** recipes in one machin
 
     | Item | Amount |
     | --- | --- |
-    | Aerorelient Steel Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/aerorelient_steel_frame.png){align=center width=25} Aerorelient Steel Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 32 |
     | ![](../../assets/textures/gtceu/icon/uiv_fermenter.png){align=center width=25} <UIV>**UIV**</UIV> Fermenter | 6 |
     | ![](../../assets/textures/gtceu/icon/uiv_brewery.png){align=center width=25} <UIV>**UIV**</UIV> Brewery | 6 |
@@ -42,10 +42,10 @@ Runs **distilling, brewing, fermenting and fluid heating** recipes in one machin
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 16 |
     | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 24 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 24 |
-    | Aerorelient Steel Screw | 32 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
-    | Perfluoroelastomer Rubber | 285,964 mB |
-    | Naquadated Soldering Alloy | 221,184 mB |
+    | ![](../../assets/textures/pack/gtceu/aerorelient_steel_screw.png){align=center width=25} Aerorelient Steel Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 345,168 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 285,964 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 221,184 mB |
 
     **Time:** 900 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -57,7 +57,7 @@ Runs **distilling, brewing, fermenting and fluid heating** recipes in one machin
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/quantumly_resistant_casing.png){align=center width=25} Quantumly Resistant Casing | 622 positions |
     | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 231 |
-    | Aerorelient Steel Frame | 136 |
+    | ![](../../assets/textures/pack/gtceu/aerorelient_steel_frame.png){align=center width=25} Aerorelient Steel Frame | 136 |
     | Threading blocks (your choice, they set the threading stats) | 8 |
     | <UIV>**UIV**</UIV> Rotor Holder | 1 |
     | ![](../../assets/textures/pack/start_core/advanced_fusion_coil.png){align=center width=25} Advanced Fusion Coil | 1 |

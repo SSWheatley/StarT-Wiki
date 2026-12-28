@@ -31,8 +31,8 @@ The Riftion Injector makes **exotic materials and singularities**.
     | ![](../../assets/textures/gtceu/icon/uiv_emitter.png){align=center width=25} <UIV>**UIV**</UIV> Emitter | 24 |
     | ![](../../assets/textures/pack/kubejs/runic_wave_generator.png){align=center width=25} Runic Wave Generator | 16 |
     | ![](../../assets/textures/pack/kubejs/prismalic_neutron_reflector.png){align=center width=25} Prismalic Neutron Reflector | 128 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Pure Dragon Breath | 22,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 22,500 mB |
 
     **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 

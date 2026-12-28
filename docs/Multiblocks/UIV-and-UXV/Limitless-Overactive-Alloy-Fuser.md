@@ -35,18 +35,18 @@ The Limitless Overactive Alloy Fuser is the best **alloy smelter**, with Boostin
     | ![](../../assets/textures/gtceu/icon/uiv_alloy_smelter.png){align=center width=25} <UIV>**UIV**</UIV> Alloy Smelter | 1 |
     | ![](../../assets/textures/pack/kubejs/uxv_universal_circuit.png){align=center width=25} <UXV>**UXV**</UXV> Circuit | 6 |
     | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 4 |
-    | Dense Hyper Voidic Graviton Aborition Steel Plate | 8 |
+    | ![](../../assets/textures/pack/gtceu/dense_hvga_steel_plate.png){align=center width=25} Dense Hyper Voidic Graviton Aborition Steel Plate | 8 |
     | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 3 |
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 8 |
-    | 4x Rhenium Super-Composite Alloy Wire | 16 |
-    | Primordial Shadowyrm Rotor | 6 |
-    | Small Lepton-Resonant Thallium Antimonide Spring | 6 |
-    | Primordial Shadowyrm Screw | 16 |
-    | Neutrindium Soldering Alloy | 17,280 mB |
-    | Borealic Concentrate | 5,400 mB |
-    | Pure Dragon Breath | 22,500 mB |
-    | Riftic Concentrate | 28,500 mB |
-    | Corefire Nectar | 500,000 mB |
+    | ![](../../assets/textures/pack/gtceu/rhenium_super_composite_alloy_quadruple_wire.png){align=center width=25} 4x Rhenium Super-Composite Alloy Wire | 16 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_rotor.png){align=center width=25} Primordial Shadowyrm Rotor | 6 |
+    | ![](../../assets/textures/pack/gtceu/small_lepton_resonant_thallium_antimonide_spring.png){align=center width=25} Small Lepton-Resonant Thallium Antimonide Spring | 6 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_screw.png){align=center width=25} Primordial Shadowyrm Screw | 16 |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 17,280 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_borealic_concentrate.png){align=center width=25} Borealic Concentrate | 5,400 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_pure_dragon_breath.png){align=center width=25} Pure Dragon Breath | 22,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_riftic_concentrate.png){align=center width=25} Riftic Concentrate | 28,500 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_corefire_nectar.png){align=center width=25} Corefire Nectar | 500,000 mB |
 
     **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -57,7 +57,7 @@ The Limitless Overactive Alloy Fuser is the best **alloy smelter**, with Boostin
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/infernally_reinforced_casing.png){align=center width=25} Infernally Reinforced Casing | 1,624 |
-    | Primordial Shadowyrm Frame | 583 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 583 |
     | ![](../../assets/textures/pack/kubejs/absolute_temperature_smelting_casing.png){align=center width=25} Absolute Temperature Smelting Casing | 479 positions |
     | <UIV>**UIV**</UIV> Rotor Holder | 5 |
     | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 145 |

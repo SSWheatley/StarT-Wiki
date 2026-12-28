@@ -40,7 +40,7 @@ The Stargate Component Assembly builds the **parts of a Stargate**.
     | ![](../../assets/textures/gtceu/icon/prismalium_single_wire.png){align=center width=25} 1x Prismalium Wire | 32 |
     | ![](../../assets/textures/gtceu/fluids/prismalium.png){align=center width=25} Prismalium | 18,432 mB |
     | ![](../../assets/textures/gtceu/fluids/pcb_coolant.png){align=center width=25} PCB Coolant | 256,000 mB |
-    | Nether Star Concentrate | 3,456 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_nether_star_concentrate.png){align=center width=25} Nether Star Concentrate | 3,456 mB |
 
     **Time:** 320 s | **Power:** 61,440 EU/t (<ZPM>**ZPM**</ZPM>)
 

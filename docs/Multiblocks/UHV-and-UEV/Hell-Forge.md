@@ -41,15 +41,15 @@ The Hell Forge makes materials at millions of degrees. It needs both **power and
 
     | Item | Amount |
     | --- | --- |
-    | Calamatium Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/calamatium_frame.png){align=center width=25} Calamatium Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/uev_universal_circuit.png){align=center width=25} <UEV>**UEV**</UEV> Circuit | 12 |
     | ![](../../assets/textures/pack/kubejs/uhv_high_strength_panel.png){align=center width=25} <UHV>**UHV**</UHV> High Strength Panel | 32 |
     | ![](../../assets/textures/gtceu/icon/neutronium_huge_fluid_pipe.png){align=center width=25} Huge Neutronium Fluid Pipe | 8 |
     | ![](../../assets/textures/gtceu/icon/uhv_field_generator.png){align=center width=25} <UHV>**UHV**</UHV> Field Generator | 32 |
     | ![](../../assets/textures/gtceu/icon/uhv_electric_pump.png){align=center width=25} <UHV>**UHV**</UHV> Electric Pump | 24 |
-    | Calamatium Rotor | 4 |
-    | Isovol Screw | 32 |
-    | Flamewake Solvent | 240,000 mB |
+    | ![](../../assets/textures/pack/gtceu/calamatium_rotor.png){align=center width=25} Calamatium Rotor | 4 |
+    | ![](../../assets/textures/pack/gtceu/isovol_screw.png){align=center width=25} Isovol Screw | 32 |
+    | ![](../../assets/textures/pack/gtceu/fluid_flamewake_solvent.png){align=center width=25} Flamewake Solvent | 240,000 mB |
     | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 60,000 mB |
 
     **Time:** 140 s | **Power:** 7,864,320 EU/t (<UEV>**UEV**</UEV>)
@@ -61,7 +61,7 @@ The Hell Forge makes materials at millions of degrees. It needs both **power and
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/noble_mixing_casing.png){align=center width=25} Noble Mixing Casing | 346 |
-    | Astrenalloy NX Frame | 96 |
+    | ![](../../assets/textures/pack/gtceu/astrenalloy_nx_frame.png){align=center width=25} Astrenalloy NX Frame | 96 |
     | ![](../../assets/textures/thermal/icon/signalum_glass.png){align=center width=25} Signalum Glass | 76 |
     | ![](../../assets/textures/pack/kubejs/extreme_temperature_smelting_casing.png){align=center width=25} Extreme Temperature Smelting Casing | 289 positions |
     | ![](../../assets/textures/gtceu/icon/heat_vent.png){align=center width=25} Heat Vent | 157 |

@@ -34,12 +34,12 @@ The True Synthesis Array is a boosted **Advanced Synthesis Plant** with recipes 
     | ![](../../assets/textures/gtceu/icon/uiv_sensor.png){align=center width=25} <UIV>**UIV**</UIV> Sensor | 4 |
     | ![](../../assets/textures/gtceu/icon/uiv_robot_arm.png){align=center width=25} <UIV>**UIV**</UIV> Robot Arm | 4 |
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
-    | Abyssal Alloy Rotor | 2 |
-    | Large Nyanium Fluid Pipe | 6 |
+    | ![](../../assets/textures/pack/gtceu/abyssal_alloy_rotor.png){align=center width=25} Abyssal Alloy Rotor | 2 |
+    | ![](../../assets/textures/pack/gtceu/nyanium_large_fluid_pipe.png){align=center width=25} Large Nyanium Fluid Pipe | 6 |
     | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 6 |
-    | Lepton-Resonant Thallium Antimonide Spring | 2 |
-    | Naquadated Soldering Alloy | 1,872 mB |
-    | Dragon Breath | 1,750 mB |
+    | ![](../../assets/textures/pack/gtceu/lepton_resonant_thallium_antimonide_spring.png){align=center width=25} Lepton-Resonant Thallium Antimonide Spring | 2 |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 1,872 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_dragon_breath.png){align=center width=25} Dragon Breath | 1,750 mB |
 
     **Time:** 60 s | **Power:** 62,914,560 EU/t (<UXV>**UXV**</UXV>)
 
@@ -51,7 +51,7 @@ The True Synthesis Array is a boosted **Advanced Synthesis Plant** with recipes 
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/cattomolymer_casing.png){align=center width=25} Cattomolymer Casing | 480 positions |
     | ![](../../assets/textures/pack/kubejs/nyanium_heat_escape_casing.png){align=center width=25} Nyanium Heat Escape Casing | 54 |
-    | Draconyallium Frame | 97 |
+    | ![](../../assets/textures/pack/gtceu/draconyallium_frame.png){align=center width=25} Draconyallium Frame | 97 |
     | ![](../../assets/textures/pack/kubejs/nyanium_pipe_casing.png){align=center width=25} Nyanium Pipe Casing | 104 |
     | ![](../../assets/textures/pack/kubejs/nyanium_engine_intake_casing.png){align=center width=25} Nyinsane Engine Intake Casing | 77 |
     | ![](../../assets/textures/pack/kubejs/rhenotax_coil.png){align=center width=25} Rhenotax Coil | 96 |

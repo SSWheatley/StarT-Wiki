@@ -36,11 +36,11 @@ The Component Part Hub is a boosted **Component Part Assembly**. You can put ite
     | ![](../../assets/textures/pack/kubejs/uev_high_strength_panel.png){align=center width=25} <UEV>**UEV**</UEV> High Strength Panel | 8 |
     | ![](../../assets/textures/gtceu/icon/uev_robot_arm.png){align=center width=25} <UEV>**UEV**</UEV> Robot Arm | 4 |
     | ![](../../assets/textures/gtceu/icon/uev_field_generator.png){align=center width=25} <UEV>**UEV**</UEV> Field Generator | 4 |
-    | Void Screw | 24 |
+    | ![](../../assets/textures/pack/gtceu/void_screw.png){align=center width=25} Void Screw | 24 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 64 |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 14,400 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 14,400 mB |
     | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 10,000 mB |
-    | Tungsten Disulfide | 7,200 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_tungsten_disulfide.png){align=center width=25} Tungsten Disulfide | 7,200 mB |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 5,600 mB |
 
     **Time:** 120 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)

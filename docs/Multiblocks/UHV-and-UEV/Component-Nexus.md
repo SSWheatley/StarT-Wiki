@@ -36,11 +36,11 @@ The Component Nexus makes whole **components from <LuV>LuV</LuV> to <UV>UV</UV>*
     | ![](../../assets/textures/pack/kubejs/uhv_high_strength_panel.png){align=center width=25} <UHV>**UHV**</UHV> High Strength Panel | 8 |
     | ![](../../assets/textures/gtceu/icon/uhv_conveyor_module.png){align=center width=25} <UHV>**UHV**</UHV> Conveyor Module | 4 |
     | ![](../../assets/textures/pack/kubejs/uhv_voltage_coil.png){align=center width=25} Ultra High Voltage Coil | 4 |
-    | Fine Stellarium Wire | 64 |
+    | ![](../../assets/textures/pack/gtceu/fine_stellarium_wire.png){align=center width=25} Fine Stellarium Wire | 64 |
     | ![](../../assets/textures/gtceu/icon/neutronium_screw.png){align=center width=25} Neutronium Screw | 32 |
     | ![](../../assets/textures/gtceu/icon/uhpic_chip.png){align=center width=25} UHPIC Chip | 160 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 25,056 mB |
-    | Tungsten Disulfide | 16,000 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_tungsten_disulfide.png){align=center width=25} Tungsten Disulfide | 16,000 mB |
     | ![](../../assets/textures/gtceu/fluids/utopian_akreyrium.png){align=center width=25} Utopian Akreyrium | 1,000 mB |
 
     **Time:** 90 s | **Power:** 3,932,160 EU/t (<UEV>**UEV**</UEV>)

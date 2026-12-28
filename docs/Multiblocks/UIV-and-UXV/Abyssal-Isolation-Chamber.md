@@ -27,18 +27,18 @@ The Abyssal Isolation Chamber is a **cleanroom for the abyss**. Some recipes onl
 
     | Item | Amount |
     | --- | --- |
-    | Primordial Shadowyrm Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 8 |
     | ![](../../assets/textures/pack/kubejs/abyssal_inductor.png){align=center width=25} Abyssal Inductor | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_computational_matrix.png){align=center width=25} <UIV>**UIV**</UIV> Computational Matrix | 12 |
     | ![](../../assets/textures/pack/kubejs/uiv_micropower_router.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Power Router | 2 |
     | ![](../../assets/textures/pack/kubejs/uiv_microfluidic_flow_valve.png){align=center width=25} <UIV>**UIV**</UIV> Micro-Fluidic Flow Valve | 8 |
-    | Fine Rhenium Super-Composite Alloy Wire | 64 |
+    | ![](../../assets/textures/pack/gtceu/fine_rhenium_super_composite_alloy_wire.png){align=center width=25} Fine Rhenium Super-Composite Alloy Wire | 64 |
     | ![](../../assets/textures/gtceu/icon/uiv_field_generator.png){align=center width=25} <UIV>**UIV**</UIV> Field Generator | 4 |
     | ![](../../assets/textures/pack/kubejs/uepic_chip.png){align=center width=25} UEPIC Chip | 224 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 46,080 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 8,640 mB |
-    | Perfluoroelastomer Rubber | 5,760 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 8,640 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 5,760 mB |
 
     **Time:** 40 s | **Power:** 125,829,120 EU/t (<UXV>**UXV**</UXV>)
 
@@ -48,7 +48,7 @@ The Abyssal Isolation Chamber is a **cleanroom for the abyss**. Some recipes onl
 
     | Block | Amount |
     | --- | --- |
-    | Abyssal Alloy Frame | 396 |
+    | ![](../../assets/textures/pack/gtceu/abyssal_alloy_frame.png){align=center width=25} Abyssal Alloy Frame | 396 |
     | ![](../../assets/textures/pack/kubejs/draneko_casing.png){align=center width=25} Draneko Casing | 272 |
     | ![](../../assets/textures/gtceu/icon/atomic_casing.png){align=center width=25} Atomic Casing | 544 |
     | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 81 positions |

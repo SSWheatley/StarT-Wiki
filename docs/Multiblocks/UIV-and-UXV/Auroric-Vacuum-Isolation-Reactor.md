@@ -39,16 +39,16 @@ The Auroric Vacuum Isolation Reactor is the **vacuum chemistry** machine with Pa
 
     | Item | Amount |
     | --- | --- |
-    | Primordial Shadowyrm Frame | 8 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 8 |
     | Dual-Chambered Vacuum Complex | 4 |
     | ![](../../assets/textures/pack/kubejs/uiv_universal_circuit.png){align=center width=25} <UIV>**UIV**</UIV> Circuit | 4 |
     | ![](../../assets/textures/gtceu/icon/uiv_electric_pump.png){align=center width=25} <UIV>**UIV**</UIV> Electric Pump | 16 |
     | ![](../../assets/textures/gtceu/icon/uiv_fluid_regulator.png){align=center width=25} <UIV>**UIV**</UIV> Fluid Regulator | 4 |
-    | Quadruple Nyanium Fluid Pipe | 16 |
-    | Huge Nyanium Fluid Pipe | 4 |
-    | Naquadated Soldering Alloy | 9,216 mB |
-    | Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 4,320 mB |
-    | Perfluoroelastomer Rubber | 3,168 mB |
+    | ![](../../assets/textures/pack/gtceu/nyanium_quadruple_fluid_pipe.png){align=center width=25} Quadruple Nyanium Fluid Pipe | 16 |
+    | ![](../../assets/textures/pack/gtceu/nyanium_huge_fluid_pipe.png){align=center width=25} Huge Nyanium Fluid Pipe | 4 |
+    | ![](../../assets/textures/pack/gtceu/fluid_naquadated_soldering_alloy.png){align=center width=25} Naquadated Soldering Alloy | 9,216 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_poly_34_ethylenedioxythiophene_polystyrene_sulfonate.png){align=center width=25} Poly(3,4-Ethylenedioxythiophene):Polystyrene Sulfonate | 4,320 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_perfluoroelastomer_rubber.png){align=center width=25} Perfluoroelastomer Rubber | 3,168 mB |
 
     **Time:** 400 s | **Power:** 15,728,640 EU/t (<UIV>**UIV**</UIV>)
 
@@ -58,7 +58,7 @@ The Auroric Vacuum Isolation Reactor is the **vacuum chemistry** machine with Pa
 
     | Block | Amount |
     | --- | --- |
-    | Primordial Shadowyrm Frame | 156 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 156 |
     | ![](../../assets/textures/pack/kubejs/aberration_casing.png){align=center width=25} Aberration Casing | 847 |
     | ![](../../assets/textures/pack/kubejs/absolute_annihilation_casing.png){align=center width=25} Absolute Annihilation Casing | 500 positions |
     | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 66 |

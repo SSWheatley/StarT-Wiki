@@ -29,7 +29,7 @@ The K.O.M.A.R.U (Kaleidoscopically Omnipotent Mystically Ascendant Rift Umbilicu
 
     | Item | Amount |
     | --- | --- |
-    | Hyper Voidic Graviton Aborition Steel Frame | 3 |
+    | ![](../../assets/textures/pack/gtceu/hvga_steel_frame.png){align=center width=25} Hyper Voidic Graviton Aborition Steel Frame | 3 |
     | Multi-threaded Component Synthesis Forge | 1 |
     | Byteforce Unified Incomparable Logistics Depot | 1 |
     | Superior Particulate Isolation Nexus | 1 |
@@ -43,9 +43,9 @@ The K.O.M.A.R.U (Kaleidoscopically Omnipotent Mystically Ascendant Rift Umbilicu
     | Mars (Placeable Maxwell plush) | 1 |
     | Vasilisa (Placeable Maxwell plush) | 1 |
     | Valenok (Placeable Maxwell plush) | 1 |
-    | Neutrindium Soldering Alloy | 2,304 mB |
-    | Hyper Voidic Graviton Aborition Steel | 2,160 mB |
-    | Primordial Shadowyrm | 1,152 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_neutrindium_soldering_alloy.png){align=center width=25} Neutrindium Soldering Alloy | 2,304 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_hvga_steel.png){align=center width=25} Hyper Voidic Graviton Aborition Steel | 2,160 mB |
+    | ![](../../assets/textures/pack/gtceu/fluid_draco_abyssal.png){align=center width=25} Primordial Shadowyrm | 1,152 mB |
 
     **Time:** 60 s | **Power:** 31,457,280 EU/t (<UIV>**UIV**</UIV>)
 
@@ -56,7 +56,7 @@ The K.O.M.A.R.U (Kaleidoscopically Omnipotent Mystically Ascendant Rift Umbilicu
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/draco_assembly_grating.png){align=center width=25} Draconic-Assembly Grating | 5,751 positions |
-    | Primordial Shadowyrm Frame | 4,895 |
+    | ![](../../assets/textures/pack/gtceu/draco_abyssal_frame.png){align=center width=25} Primordial Shadowyrm Frame | 4,895 |
     | ![](../../assets/textures/pack/kubejs/superdense_machine_casing.png){align=center width=25} Superdense Machine Casing | 3,620 |
     | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 560 |
     | ![](../../assets/textures/pack/kubejs/draco_resilient_fusion_glass.png){align=center width=25} Draco-Breath Resilient Fusion Glass | 1,896 |

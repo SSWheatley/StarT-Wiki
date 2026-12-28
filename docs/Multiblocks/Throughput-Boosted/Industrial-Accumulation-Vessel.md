@@ -30,7 +30,7 @@ The Industrial Accumulation Vessel is a boosted **Industrial Barrel**. It is the
 
     | Item | Amount |
     | --- | --- |
-    | Rhodium Plated Palladium Frame | 8 |
+    | ![](../../assets/textures/pack/gtceu/rhodium_plated_palladium_frame.png){align=center width=25} Rhodium Plated Palladium Frame | 8 |
     | ![](../../assets/textures/gtceu/icon/double_niobium_titanium_plate.png){align=center width=25} Double Niobium Titanium Plate | 4 |
     | ![](../../assets/textures/gtceu/icon/stainless_steel_plate.png){align=center width=25} Stainless Steel Plate | 16 |
     | ![](../../assets/textures/gtceu/icon/niobium_titanium_huge_fluid_pipe.png){align=center width=25} Huge Niobium Titanium Fluid Pipe | 4 |
@@ -50,7 +50,7 @@ The Industrial Accumulation Vessel is a boosted **Industrial Barrel**. It is the
     | Block | Amount |
     | --- | --- |
     | ![](../../assets/textures/gtceu/icon/palladium_substation.png){align=center width=25} Secure Pallaridium Machine Casing | 185 positions |
-    | Rhodium Plated Palladium Frame | 24 |
+    | ![](../../assets/textures/pack/gtceu/rhodium_plated_palladium_frame.png){align=center width=25} Rhodium Plated Palladium Frame | 24 |
     | ![](../../assets/textures/pack/kubejs/pallaridium_engine_intake_casing.png){align=center width=25} Unreal Engine Intake Casing | 3 |
     | ![](../../assets/textures/gtceu/icon/clean_machine_casing.png){align=center width=25} Clean Stainless Steel Casing | 68 |
     | ![](../../assets/textures/pack/kubejs/pallaridium_pipe_casing.png){align=center width=25} Pallaridium Pipe Casing | 21 |

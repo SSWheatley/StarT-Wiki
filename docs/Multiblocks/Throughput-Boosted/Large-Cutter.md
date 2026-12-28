@@ -32,7 +32,7 @@ The Large Cutter is a boosted **Cutter**.
     | ![](../../assets/textures/pack/kubejs/ev_universal_circuit.png){align=center width=25} <EV>**EV**</EV> Circuit | 2 |
     | ![](../../assets/textures/gtceu/icon/gold_single_cable.png){align=center width=25} 1x Gold Cable | 2 |
     | ![](../../assets/textures/gtceu/icon/hv_cutter.png){align=center width=25} <HV>**HV**</HV> Cutter | 1 |
-    | Blue Steel Buzzsaw Blade | 2 |
+    | ![](../../assets/textures/pack/gtceu/blue_steel_buzz_saw_blade.png){align=center width=25} Blue Steel Buzzsaw Blade | 2 |
     | ![](../../assets/textures/gtceu/icon/hv_electric_pump.png){align=center width=25} <HV>**HV**</HV> Electric Pump | 1 |
     | ![](../../assets/textures/gtceu/icon/hv_conveyor_module.png){align=center width=25} <HV>**HV**</HV> Conveyor Module | 1 |
 

@@ -24,14 +24,14 @@ The Draconic Circuit Assembler makes the **highest tier circuits**, and makes lo
 
     | Item | Amount |
     | --- | --- |
-    | Void Frame | 1 |
+    | ![](../../assets/textures/pack/gtceu/void_frame.png){align=center width=25} Void Frame | 1 |
     | ![](../../assets/textures/pack/kubejs/draco_ware_casing.png){align=center width=25} Draconicware Casing | 6 |
     | ![](../../assets/textures/pack/kubejs/uev_computational_matrix.png){align=center width=25} <UEV>**UEV**</UEV> Computational Matrix | 6 |
     | ![](../../assets/textures/gtceu/icon/uev_sensor.png){align=center width=25} <UEV>**UEV**</UEV> Sensor | 4 |
     | ![](../../assets/textures/gtceu/icon/uev_robot_arm.png){align=center width=25} <UEV>**UEV**</UEV> Robot Arm | 8 |
     | ![](../../assets/textures/gtceu/icon/uev_conveyor_module.png){align=center width=25} <UEV>**UEV**</UEV> Conveyor Module | 4 |
-    | Fine Enriched Pallarovium Alloy Wire | 32 |
-    | Calamatium Screw | 8 |
+    | ![](../../assets/textures/pack/gtceu/fine_enriched_pallarovium_alloy_wire.png){align=center width=25} Fine Enriched Pallarovium Alloy Wire | 32 |
+    | ![](../../assets/textures/pack/gtceu/calamatium_screw.png){align=center width=25} Calamatium Screw | 8 |
     | ![](../../assets/textures/gtceu/fluids/indium_tin_lead_cadmium_soldering_alloy.png){align=center width=25} Indium-Tin-Lead-Cadmium Soldering Alloy | 125,000 mB |
     | ![](../../assets/textures/gtceu/fluids/isovol.png){align=center width=25} Isovol | 28,800 mB |
 
