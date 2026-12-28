@@ -37,6 +37,7 @@ Coils set how **hot** a machine gets. Hotter coils unlock more ingots, and make 
 | [Pyrolyse Oven](../../Multiblocks/LV-to-EV/Pyrolyse-Oven.md) | Speed |
 | [Cracker](../../Multiblocks/LV-to-EV/Cracker.md) | Less power |
 | [Multi Smelter](../../Multiblocks/LV-to-EV/Multi-Smelter.md) | More items at once |
+| [Large Chemical Reactor](../../Multiblocks/LV-to-EV/Large-Chemical-Reactor.md) (LCR) | Speed and less power |
 
 ## EBF heat bonuses
 
@@ -46,6 +47,28 @@ Coils set how **hot** a machine gets. Hotter coils unlock more ingots, and make 
 
 !!! example
     A recipe needs 1,800 K. With **Nichrome** coils (3,600 K) you are 1,800 K over, so you get 10% off the power and **1 perfect overclock**.
+
+## LCR coil bonuses
+
+The LCR uses **1 coil**, and any type works. Each step up adds **25% speed** and takes **5%** off the power.
+
+| Coil | Speed | Power |
+|---|---|---|
+| Cupronickel | 75% | 100% |
+| Kanthal | 100% | 95% |
+| Nichrome | 125% | 90% |
+| RTM Alloy | 150% | 85% |
+| HSS-G | 175% | 80% |
+| Naquadah | 200% | 75% |
+| Trinium | 225% | 70% |
+| Tritanium | 250% | 65% |
+| Zalloy | 275% | 60% |
+| Magmada Alloy | 300% | 55% |
+| Abyssal Alloy | 325% | 50% |
+
+The heat of the coil does not matter here, only which coil it is. The LCR does **not** get perfect overclocks from better coils.
+
+The Extreme Chemical Reactor, [Chemical Plant](../../Multiblocks/UHV-and-UEV/Chemical-Plant.md), [Incomprehensible Chemical Reactor](../../Multiblocks/UIV-and-UXV/Incomprehensible-Chemical-Reactor.md) and [Atomic Materialization Plant](../../Multiblocks/UIV-and-UXV/Atomic-Materialization-Plant.md) get the same bonuses.
 
 ## Which ones to make
 

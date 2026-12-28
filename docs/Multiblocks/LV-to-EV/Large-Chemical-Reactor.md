@@ -8,19 +8,20 @@ author: SSWheatley
 
 !!! quote ""
 
-The Large Chemical Reactor (LCR) runs **chemical reactions** with **perfect overclocks**, so extra power is never wasted. You will build a lot of these.
+The Large Chemical Reactor (LCR) runs **chemical reactions**, and gets faster and cheaper with **better coils**. You will build a lot of these.
 
 | | |
 |---|---|
 | **Get at** | <HV>**HV**</HV> |
 | **Runs** | Large Chemical Reactor |
-| **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc), with subtick parallels |
+| **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | Extreme Chemical Reactor |
 
 ## Good to know
 
-- It needs exactly **1 Cupronickel Coil Block**, touching the PTFE pipe casing in the middle.
+- It needs exactly **1 Heating Coil** of any type, touching the PTFE pipe casing in the middle.
+- **Coils set the speed.** Cupronickel runs at 75%, and each better coil adds 25% speed and takes 5% off the power. See [Heating Coils](../../Guides/GregTech/Heating-Coils.md#lcr-coil-bonuses).
 
 ## Building it
 
@@ -28,19 +29,19 @@ The Large Chemical Reactor (LCR) runs **chemical reactions** with **perfect over
 
     | Item | Amount |
     | --- | --- |
-    | <HV>**HV**</HV> Circuit | 4 |
-    | Stainless Steel Rotor | 1 |
-    | Large Polytetrafluoroethylene Fluid Pipe | 2 |
-    | <HV>**HV**</HV> Electric Motor | 1 |
-    | <HV>**HV**</HV> Machine Hull | 1 |
+    | ![](../../assets/textures/pack/kubejs/hv_universal_circuit.png){align=center width=25} <HV>**HV**</HV> Circuit | 4 |
+    | ![](../../assets/textures/gtceu/icon/stainless_steel_rotor.png){align=center width=25} Stainless Steel Rotor | 1 |
+    | ![](../../assets/textures/gtceu/icon/polytetrafluoroethylene_large_fluid_pipe.png){align=center width=25} Large Polytetrafluoroethylene Fluid Pipe | 2 |
+    | ![](../../assets/textures/gtceu/icon/hv_electric_motor.png){align=center width=25} <HV>**HV**</HV> Electric Motor | 1 |
+    | ![](../../assets/textures/gtceu/icon/hv_machine_hull.png){align=center width=25} <HV>**HV**</HV> Machine Hull | 1 |
 
 ??? abstract "Material list"
 
     | Block | Amount |
     | --- | --- |
-    | Chemically Inert PTFE Machine Casing | 20 positions (at least 10 casings) |
-    | PTFE Pipe Casing | 1 |
-    | Heating Coils (any type, all the same) | 5 positions (at least 1) |
+    | ![](../../assets/textures/gtceu/icon/inert_machine_casing.png){align=center width=25} Chemically Inert PTFE Machine Casing | 24 positions (at least 10 casings) |
+    | ![](../../assets/textures/gtceu/icon/ptfe_pipe_casing.png){align=center width=25} PTFE Pipe Casing | 1 |
+    | ![](../../assets/textures/gtceu/icon/cupronickel_coil_block.png){align=center width=25} Heating Coil (any type) | exactly 1 |
 
 **Hatches and buses**
 

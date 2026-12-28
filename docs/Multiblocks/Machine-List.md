@@ -67,7 +67,7 @@ Multiblocks grouped by what they run, with the bonuses they can use and what to 
 
 ## Chemistry
 
-The ECR, ICR, Chemical Plant and Atomic Materialization Plant use the **chemical overclock**, where better heating coils make recipes faster and cheaper:
+The LCR, ECR, ICR, Chemical Plant and Atomic Materialization Plant use the **chemical overclock**, where better heating coils make recipes faster and cheaper:
 
 - **Speed:** 75% with Cupronickel coils, then +25% for each coil tier above it.
 - **Energy:** 100% with Cupronickel coils, then -5% for each coil tier above it.
