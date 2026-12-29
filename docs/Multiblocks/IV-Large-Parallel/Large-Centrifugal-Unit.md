@@ -19,6 +19,7 @@ The Large Centrifugal Unit is the big version of the **Centrifuge and Thermal Ce
 | **Size** | 5 wide, 3 tall, 5 deep |
 | **Upgrade from** | [Large Centrifuge](../HV-Perfect-Overclock/Large-Centrifuge.md), [Large Thermal Centrifuge](../HV-Perfect-Overclock/Large-Thermal-Centrifuge.md) |
 | **Upgrade to** | [Superior Particulate Isolation Nexus](../UIV-Threaded/Superior-Particulate-Isolation-Nexus.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

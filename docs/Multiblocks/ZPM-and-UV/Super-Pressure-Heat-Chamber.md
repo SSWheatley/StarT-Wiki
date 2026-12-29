@@ -18,6 +18,7 @@ The Super Pressure Heat Chamber cooks **Stargate materials** under heat and pres
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 13 wide, 12 tall, 13 deep |
 | **Upgrade to** | [Omega Pressure Heat Chamber](../UHV-and-UEV/Omega-Pressure-Heat-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#heat-chambers) |
 
 ## Building it
 

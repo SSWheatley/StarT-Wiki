@@ -17,6 +17,7 @@ The Large Mixer is the **3x3x3 cube** version of the Mixer. It is cheap to build
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Mixing Vessel](../IV-Large-Parallel/Large-Mixing-Vessel.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

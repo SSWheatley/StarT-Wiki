@@ -18,6 +18,7 @@ The Atomic Materialization Plant is the best **Chemical Plant**, with Boosting, 
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 11 wide, 11 tall, 10 deep |
 | **Upgrade from** | [Chemical Plant](../UHV-and-UEV/Chemical-Plant.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#chemical-plant) |
 
 ## Good to know
 

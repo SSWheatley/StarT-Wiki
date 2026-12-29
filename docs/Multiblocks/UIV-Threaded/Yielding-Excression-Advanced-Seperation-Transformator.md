@@ -18,6 +18,7 @@ Runs **distilling, brewing, fermenting and fluid heating** recipes in one machin
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 17 wide, 12 tall, 11 deep |
 | **Upgrade from** | [Large Brewing Vat](../IV-Large-Parallel/Large-Brewing-Vat.md), [Large Fractionating Distillery](../IV-Large-Parallel/Large-Fractionating-Distillery.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

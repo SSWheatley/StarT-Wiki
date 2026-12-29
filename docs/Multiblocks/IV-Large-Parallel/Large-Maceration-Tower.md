@@ -19,6 +19,7 @@ The Large Maceration Tower is the big version of the **Macerator and Pulverizer*
 | **Size** | 5 wide, 4 tall, 5 deep |
 | **Upgrade from** | [Large Macerator](../HV-Perfect-Overclock/Large-Macerator.md), [Large Pulverizer](../HV-Perfect-Overclock/Large-Pulverizer.md) |
 | **Upgrade to** | [Material Annihilation Array](../UIV-Threaded/Material-Annihilation-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

@@ -19,6 +19,7 @@ The Large Mixing Vessel is the big version of the **Mixer**. It takes a **Parall
 | **Size** | 5 wide, 6 tall, 5 deep |
 | **Upgrade from** | [Large Mixer](../HV-Perfect-Overclock/Large-Mixer.md) |
 | **Upgrade to** | [Molecular Inducing Xanadu](../UIV-Threaded/Molecular-Inducing-Xanadu.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

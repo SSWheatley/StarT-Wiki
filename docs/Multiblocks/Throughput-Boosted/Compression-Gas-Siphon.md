@@ -18,6 +18,7 @@ The Compression Gas Siphon is a boosted **Gas Collector**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 7 wide, 7 tall, 7 deep |
 | **Upgrade to** | [Exotic Gas Siphon](../UHV-and-UEV/Exotic-Gas-Siphon.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#gas-collecting) |
 
 ## Good to know
 

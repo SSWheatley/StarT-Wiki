@@ -19,6 +19,7 @@ The Hardened Industrial Furnace is a boosted **Electric Blast Furnace**.
 | **Size** | 5 wide, 7 tall, 5 deep |
 | **Upgrade from** | [Electric Blast Furnace](../LV-to-EV/Electric-Blast-Furnace.md) |
 | **Upgrade to** | [Rotary Hearth Furnace](../UHV-and-UEV/Rotary-Hearth-Furnace.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#electric-blast-furnace) |
 
 ## Good to know
 

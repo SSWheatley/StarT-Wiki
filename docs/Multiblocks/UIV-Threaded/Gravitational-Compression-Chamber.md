@@ -18,6 +18,7 @@ Presses things: **bender, compressor, hammer, press and packer** recipes in one 
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 21 wide, 13 tall, 13 deep |
 | **Upgrade from** | [Large Packaging Machine](../IV-Large-Parallel/Large-Packaging-Machine.md), [Large Material Press](../IV-Large-Parallel/Large-Material-Press.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

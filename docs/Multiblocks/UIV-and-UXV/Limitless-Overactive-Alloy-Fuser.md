@@ -18,6 +18,7 @@ The Limitless Overactive Alloy Fuser is the best **alloy smelter**, with Boostin
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 31 wide, 44 tall, 31 deep |
 | **Upgrade from** | [Hellfire Alloy Materializer](../UHV-and-UEV/Hellfire-Alloy-Materializer.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#alloy-blast-smelter) |
 
 ## Good to know
 

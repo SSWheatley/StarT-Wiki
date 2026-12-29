@@ -19,6 +19,7 @@ The Large Sifting Funnel is the big version of the **Sifter**. It takes a **Para
 | **Size** | 5 wide, 5 tall, 5 deep |
 | **Upgrade from** | [Large Sifter](../HV-Perfect-Overclock/Large-Sifter.md) |
 | **Upgrade to** | [Superior Particulate Isolation Nexus](../UIV-Threaded/Superior-Particulate-Isolation-Nexus.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

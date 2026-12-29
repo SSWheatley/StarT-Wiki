@@ -17,6 +17,7 @@ The Large Lathe is the **3x3x3 cube** version of the Lathe. It is cheap to build
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Cutting Saw](../IV-Large-Parallel/Large-Cutting-Saw.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

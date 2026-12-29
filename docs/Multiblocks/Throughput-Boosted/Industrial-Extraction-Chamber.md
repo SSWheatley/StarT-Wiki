@@ -18,6 +18,7 @@ The Industrial Extraction Chamber is a boosted **Extractor**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 5 wide, 5 tall, 5 deep |
 | **Upgrade to** | [Large Extraction Machine](../IV-Large-Parallel/Large-Extraction-Machine.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

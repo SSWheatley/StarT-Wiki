@@ -17,6 +17,7 @@ The Large Sifter is the **3x3x3 cube** version of the Sifter. It is cheap to bui
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Sifting Funnel](../IV-Large-Parallel/Large-Sifting-Funnel.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

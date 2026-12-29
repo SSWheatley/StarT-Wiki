@@ -17,6 +17,7 @@ The Incomprehensible Chemical Reactor runs **Large Chemical Reactor** recipes wi
 | **Overclock** | Chemical, better with better coils |
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 14 wide, 7 tall, 7 deep |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#chemical-reactors) |
 
 ## Good to know
 

@@ -18,6 +18,7 @@ The Large Circuit Assembling Facility is the big version of the **Circuit Assemb
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 7 wide, 3 tall, 5 deep |
 | **Upgrade to** | [Byteforce Unified Incomparable Logistics Depot](../UIV-Threaded/Byteforce-Unified-Incomparable-Logistics-Depot.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

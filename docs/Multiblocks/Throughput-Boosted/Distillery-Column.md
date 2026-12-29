@@ -18,6 +18,7 @@ The Distillery Column is a boosted **Distillery**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 5 wide, 6 tall, 5 deep |
 | **Upgrade to** | [Large Fractionating Distillery](../IV-Large-Parallel/Large-Fractionating-Distillery.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

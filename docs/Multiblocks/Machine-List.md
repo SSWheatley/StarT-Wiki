@@ -7,6 +7,8 @@ author: SSWheatley
 
 Multiblocks grouped by what they run, with the bonuses they can use and what to upgrade to. Click a name to open its page. Some machines, such as the Hell Forge and the gCrop machines, are only listed on the category pages in the menu.
 
+To see how much faster each upgrade is, read [When to Upgrade](When-to-Upgrade.md).
+
 ??? info "What the columns mean"
 
     - **Subtick**: once a recipe reaches 1 tick, further overclocks run more recipes at once instead of being wasted.

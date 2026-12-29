@@ -18,6 +18,7 @@ The Component Part Hub is a boosted **Component Part Assembly**. You can put ite
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 15 wide, 3 tall, 11 deep |
 | **Upgrade from** | [Component Part Assembly](../ZPM-and-UV/Component-Part-Assembly.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#assembly-and-infusion) |
 
 ## Good to know
 

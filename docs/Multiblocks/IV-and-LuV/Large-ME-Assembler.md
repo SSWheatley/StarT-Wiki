@@ -18,6 +18,7 @@ The Large ME Assembler builds **AE2 parts** in bulk.
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 9 wide, 3 tall, 4 deep |
 | **Upgrade to** | [Byteforce Unified Incomparable Logistics Depot](../UIV-Threaded/Byteforce-Unified-Incomparable-Logistics-Depot.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#farming-me-and-runic-machines) |
 
 ## Building it
 
@@ -40,6 +41,7 @@ The Large ME Assembler builds **AE2 parts** in bulk.
     | --- | --- |
     | ![](../../assets/textures/pack/kubejs/fluix_steel_casing.png){align=center width=25} Fluix Steel Casing | 35 positions |
     | ![](../../assets/textures/gtceu/icon/assembly_line_grating.png){align=center width=25} Assembly Line Grating | 2 |
+    | ![](../../assets/textures/ae2/icon/quartz_glass.png){align=center width=25} Quartz Glass | 16 |
     | ![](../../assets/textures/gtceu/icon/high_power_casing.png){align=center width=25} High Power Casing | 8 |
     | ![](../../assets/textures/gtceu/icon/tungstensteel_pipe_casing.png){align=center width=25} Tungstensteel Pipe Casing | 8 |
     | ![](../../assets/textures/gtceu/icon/computer_heat_vent.png){align=center width=25} Computer Heat Vent | 20 |

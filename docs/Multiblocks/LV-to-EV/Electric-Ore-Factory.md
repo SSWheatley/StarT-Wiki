@@ -18,6 +18,7 @@ The Electric Ore Factory is the electric all-in-one **ore processing** machine. 
 | **Size** | 5 wide, 7 tall, 5 deep |
 | **Upgrade from** | [Primitive Ore Factory](../Primitive-and-Steam/Primitive-Ore-Factory.md), [Steam Ore Factory](../Primitive-and-Steam/Steam-Ore-Factory.md) |
 | **Upgrade to** | [Ore Processing Factory](../Throughput-Boosted/Ore-Processing-Factory.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#ore-factory) |
 
 ## Building it
 

@@ -18,6 +18,7 @@ The Ultra Barrel is the best barrel. It has **Boosting, Bulking and Parallel Hat
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 11 wide, 7 tall, 11 deep |
 | **Upgrade from** | [Industrial Accumulation Vessel](../Throughput-Boosted/Industrial-Accumulation-Vessel.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#barrels) |
 
 ## Good to know
 

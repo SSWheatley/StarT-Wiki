@@ -18,6 +18,7 @@ Takes things apart: **ore processing, arc furnace and macerator** recipes in one
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 17 wide, 12 tall, 25 deep |
 | **Upgrade from** | [Large Maceration Tower](../IV-Large-Parallel/Large-Maceration-Tower.md), [Large Arc Smelter](../IV-Large-Parallel/Large-Arc-Smelter.md), [Bulk Ore Processing Array](../UHV-and-UEV/Bulk-Ore-Processing-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

@@ -17,6 +17,7 @@ The Large Autoclave is the **3x3x3 cube** version of the Autoclave. It is cheap 
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Crystallization Chamber](../IV-Large-Parallel/Large-Crystallization-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

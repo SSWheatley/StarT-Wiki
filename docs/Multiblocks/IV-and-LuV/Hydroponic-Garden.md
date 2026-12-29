@@ -18,6 +18,7 @@ The Hydroponic Garden grows **crops** in bulk.
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 9 wide, 6 tall, 13 deep |
 | **Upgrade to** | [Fermenting Arboreal Rejuvenation Monstrosity](../UIV-Threaded/Fermenting-Arboreal-Rejuvenation-Monstrosity.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#farming-me-and-runic-machines) |
 
 ## Building it
 

@@ -18,6 +18,7 @@ The Industrial Barrel does most of what both Large Barrels can do, and gets fast
 | **Size** | 5 wide, 4 tall, 5 deep |
 | **Upgrade from** | [Large Barrel](../Primitive-and-Steam/Large-Barrel.md), [Large Stone Barrel](../Primitive-and-Steam/Large-Stone-Barrel.md) |
 | **Upgrade to** | [Industrial Accumulation Vessel](../Throughput-Boosted/Industrial-Accumulation-Vessel.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#barrels) |
 
 ## Good to know
 

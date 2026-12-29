@@ -18,6 +18,7 @@ The Catalytic Hellfire Energized Furnace is the best **blast furnace**, with Boo
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 21 wide, 33 tall, 21 deep |
 | **Upgrade from** | [Rotary Hearth Furnace](../UHV-and-UEV/Rotary-Hearth-Furnace.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#electric-blast-furnace) |
 
 ## Good to know
 

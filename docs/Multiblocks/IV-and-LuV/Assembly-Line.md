@@ -17,6 +17,7 @@ The Assembly Line builds the most **advanced parts and machines**. Almost everyt
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc) |
 | **Size** | 5 to 17 wide, 4 tall, 3 deep (room for 4 to 16 items) |
 | **Upgrade to** | [Compact Assembly Line](../UHV-and-UEV/Compact-Assembly-Line.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#assembly-and-infusion) |
 
 ## Good to know
 

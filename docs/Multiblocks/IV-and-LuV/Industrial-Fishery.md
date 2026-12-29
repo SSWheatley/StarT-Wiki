@@ -18,6 +18,7 @@ The Industrial Fishery catches **fish** in bulk.
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 7 wide, 6 tall, 7 deep |
 | **Upgrade to** | [Fermenting Arboreal Rejuvenation Monstrosity](../UIV-Threaded/Fermenting-Arboreal-Rejuvenation-Monstrosity.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#farming-me-and-runic-machines) |
 
 ## Building it
 

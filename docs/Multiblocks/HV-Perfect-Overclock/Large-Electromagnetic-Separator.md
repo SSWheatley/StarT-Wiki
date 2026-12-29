@@ -17,6 +17,7 @@ The Large Electromagnetic Separator is the **3x3x3 cube** version of the Electro
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Electromagnet](../IV-Large-Parallel/Large-Electromagnet.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

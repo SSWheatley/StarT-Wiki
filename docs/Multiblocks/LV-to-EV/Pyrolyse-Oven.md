@@ -18,6 +18,7 @@ The Pyrolyse Oven makes **charcoal, coke and Creosote** much faster than a Coke 
 | **Size** | 3 wide, 3 tall, 4 deep |
 | **Upgrade from** | [Coke Oven](../Primitive-and-Steam/Coke-Oven.md) |
 | **Upgrade to** | [Thermal Decomposition Array](../Throughput-Boosted/Thermal-Decomposition-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#pyrolyse-oven-and-cracker) |
 
 ## Good to know
 

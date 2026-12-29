@@ -19,6 +19,7 @@ The Large Fractionating Distillery is the big version of the **Distillation Towe
 | **Size** | 5 wide, 5 deep, 4 to 15 tall |
 | **Upgrade from** | [Distillation Tower](../LV-to-EV/Distillation-Tower.md), [Distillery Column](../Throughput-Boosted/Distillery-Column.md) |
 | **Upgrade to** | [Yielding Excression Advanced Seperation Transformator](../UIV-Threaded/Yielding-Excression-Advanced-Seperation-Transformator.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#distillation-tower) |
 
 ## Good to know
 

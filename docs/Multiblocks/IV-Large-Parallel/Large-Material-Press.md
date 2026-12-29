@@ -19,6 +19,7 @@ The Large Material Press is the big version of the **Bender, Compressor, Forge H
 | **Size** | 7 wide, 3 tall, 3 deep |
 | **Upgrade from** | [High Pressure Steam Hammer](../Primitive-and-Steam/High-Pressure-Steam-Hammer.md), [Large Bender](../HV-Perfect-Overclock/Large-Bender.md), [Large Forming Press](../HV-Perfect-Overclock/Large-Forming-Press.md) |
 | **Upgrade to** | [Gravitational Compression Chamber](../UIV-Threaded/Gravitational-Compression-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

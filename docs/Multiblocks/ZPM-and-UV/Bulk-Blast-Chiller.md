@@ -19,6 +19,7 @@ The Bulk Blast Chiller is a **Vacuum Freezer with Parallel Hatches**.
 | **Size** | 11 wide, 7 tall, 6 deep |
 | **Upgrade from** | [Arctic Chilling Unit](../Throughput-Boosted/Arctic-Chilling-Unit.md) |
 | **Upgrade to** | [Cryostate Quantum Chiller](../UHV-and-UEV/Cryostate-Quantum-Chiller.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-freezer) |
 
 ## Building it
 

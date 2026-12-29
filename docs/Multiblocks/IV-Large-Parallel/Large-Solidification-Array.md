@@ -18,6 +18,7 @@ The Large Solidification Array is the big version of the **Fluid Solidifier**. I
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 5 wide, 4 tall, 5 deep |
 | **Upgrade to** | [Aqueous Transformation Processing Center](../UIV-Threaded/Aqueous-Transformation-Processing-Center.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

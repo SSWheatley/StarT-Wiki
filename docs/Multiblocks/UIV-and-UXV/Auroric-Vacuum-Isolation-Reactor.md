@@ -18,6 +18,7 @@ The Auroric Vacuum Isolation Reactor is the **vacuum chemistry** machine with Pa
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 33 wide, 15 tall, 7 deep |
 | **Upgrade from** | [Dual-Chambered Vacuum Complex](../UHV-and-UEV/Dual-Chambered-Vacuum-Complex.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-chemistry) |
 
 ## Good to know
 

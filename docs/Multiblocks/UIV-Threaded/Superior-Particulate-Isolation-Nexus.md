@@ -18,6 +18,7 @@ Separates things: **sifter and centrifuge** recipes in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 13 wide, 17 tall, 13 deep |
 | **Upgrade from** | [Large Centrifugal Unit](../IV-Large-Parallel/Large-Centrifugal-Unit.md), [Large Sifting Funnel](../IV-Large-Parallel/Large-Sifting-Funnel.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

@@ -19,6 +19,7 @@ The Rotary Hearth Furnace is an **Electric Blast Furnace with Parallel Hatches**
 | **Size** | 13 wide, 17 tall, 13 deep |
 | **Upgrade from** | [Hardened Industrial Furnace](../Throughput-Boosted/Hardened-Industrial-Furnace.md) |
 | **Upgrade to** | [Catalytic Hellfire Energized Furnace](../UIV-and-UXV/Catalytic-Hellfire-Energized-Furnace.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#electric-blast-furnace) |
 
 ## Good to know
 

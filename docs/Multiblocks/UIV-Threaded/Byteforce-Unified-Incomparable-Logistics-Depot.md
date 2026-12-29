@@ -18,6 +18,7 @@ Builds things: **assembler, circuit assembler and ME assembler** recipes in one 
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 21 wide, 9 tall, 11 deep |
 | **Upgrade from** | [Large Assembling Factory](../IV-Large-Parallel/Large-Assembling-Factory.md), [Large Circuit Assembling Facility](../IV-Large-Parallel/Large-Circuit-Assembling-Facility.md), [Large ME Assembler](../IV-and-LuV/Large-ME-Assembler.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

@@ -18,6 +18,7 @@ Shapes things: **cutter, lathe, wiremill and extruder** recipes in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 21 wide, 7 tall, 11 deep |
 | **Upgrade from** | [Large Cutting Saw](../IV-Large-Parallel/Large-Cutting-Saw.md), [Large Extrusion Machine](../IV-Large-Parallel/Large-Extrusion-Machine.md), [Large Wire Factory](../IV-Large-Parallel/Large-Wire-Factory.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

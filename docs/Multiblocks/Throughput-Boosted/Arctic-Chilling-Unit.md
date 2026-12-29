@@ -19,6 +19,7 @@ The Arctic Chilling Unit is a boosted **Vacuum Freezer**.
 | **Size** | 5 wide, 5 tall, 4 deep |
 | **Upgrade from** | [Vacuum Freezer](../LV-to-EV/Vacuum-Freezer.md) |
 | **Upgrade to** | [Bulk Blast Chiller](../ZPM-and-UV/Bulk-Blast-Chiller.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-freezer) |
 
 ## Good to know
 

@@ -18,6 +18,7 @@ The Omega Pressure Heat Chamber is a boosted **Super Pressure Heat Chamber**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 11 wide, 9 tall, 11 deep |
 | **Upgrade from** | [Super Pressure Heat Chamber](../ZPM-and-UV/Super-Pressure-Heat-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#heat-chambers) |
 
 ## Good to know
 

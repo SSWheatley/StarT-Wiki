@@ -18,6 +18,7 @@ Runs **electrolyzer, magnetic separator and polarizer** recipes in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 20 wide, 10 tall, 9 deep |
 | **Upgrade from** | [Large Electrolysis Chamber](../IV-Large-Parallel/Large-Electrolysis-Chamber.md), [Large Electromagnet](../IV-Large-Parallel/Large-Electromagnet.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

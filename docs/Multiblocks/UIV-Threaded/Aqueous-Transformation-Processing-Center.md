@@ -18,6 +18,7 @@ Runs **extractor, canner and fluid solidifier** recipes in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 19 wide, 9 tall, 17 deep |
 | **Upgrade from** | [Large Extraction Machine](../IV-Large-Parallel/Large-Extraction-Machine.md), [Large Solidification Array](../IV-Large-Parallel/Large-Solidification-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

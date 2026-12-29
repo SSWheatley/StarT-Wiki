@@ -18,6 +18,7 @@ The Heat Chamber uses extreme heat to **purify materials** and run hot reactions
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 13 wide, 13 tall, 13 deep |
 | **Upgrade to** | [Super-Compact Heat Chamber](../UHV-and-UEV/Super-Compact-Heat-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#heat-chambers) |
 
 ## Building it
 

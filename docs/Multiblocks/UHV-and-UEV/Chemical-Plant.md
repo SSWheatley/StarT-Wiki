@@ -18,6 +18,7 @@ The Chemical Plant squeezes a whole **chemical line into one recipe**.
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 5 wide, 6 tall, 5 deep |
 | **Upgrade to** | [Atomic Materialization Plant](../UIV-and-UXV/Atomic-Materialization-Plant.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#chemical-plant) |
 
 ## Good to know
 

@@ -17,6 +17,7 @@ The Large Ore Washer is the **3x3x3 cube** version of the Ore Washer. It is chea
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Chemical Bath](../IV-Large-Parallel/Large-Chemical-Bath.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

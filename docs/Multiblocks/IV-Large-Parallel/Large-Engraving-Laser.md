@@ -18,6 +18,7 @@ The Large Engraving Laser is the big version of the **Laser Engraver**. It takes
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 5 wide, 4 tall, 5 deep |
 | **Upgrade to** | [Ascendant Engraving Matrix](../UIV-Threaded/Ascendant-Engraving-Matrix.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

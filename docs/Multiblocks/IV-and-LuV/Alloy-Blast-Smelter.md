@@ -17,6 +17,7 @@ The Alloy Blast Smelter (ABS) mixes and smelts an **alloy in one step**, and giv
 | **Overclock** | Regular, or perfect with hot enough coils |
 | **Size** | 5 wide, 5 tall, 5 deep |
 | **Upgrade to** | [Chambered Alloy Transmuter](../Throughput-Boosted/Chambered-Alloy-Transmuter.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#alloy-blast-smelter) |
 
 ## Good to know
 

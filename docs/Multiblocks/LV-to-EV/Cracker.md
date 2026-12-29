@@ -17,6 +17,7 @@ The Cracker turns oil products into their **cracked** versions, which give more 
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 5 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Fractional Disruption Furnace](../Throughput-Boosted/Fractional-Disruption-Furnace.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#pyrolyse-oven-and-cracker) |
 
 ## Good to know
 

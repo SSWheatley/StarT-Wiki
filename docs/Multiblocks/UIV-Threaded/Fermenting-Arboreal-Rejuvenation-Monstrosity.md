@@ -18,6 +18,7 @@ Grows things: **crops, trees, fish and bonemeal** in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 21 wide, 7 tall, 19 deep |
 | **Upgrade from** | [Tree Synthesizer](../IV-and-LuV/Tree-Synthesizer.md), [Hydroponic Garden](../IV-and-LuV/Hydroponic-Garden.md), [Industrial Fishery](../IV-and-LuV/Industrial-Fishery.md), [Composting Factory](../IV-and-LuV/Composting-Factory.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#farming-me-and-runic-machines) |
 
 ## Good to know
 

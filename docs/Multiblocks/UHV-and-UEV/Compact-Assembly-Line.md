@@ -18,6 +18,7 @@ The Compact Assembly Line is a boosted **Assembly Line**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 3 tall, 5 deep, 5 to 17 wide |
 | **Upgrade from** | [Assembly Line](../IV-and-LuV/Assembly-Line.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#assembly-and-infusion) |
 
 ## Good to know
 

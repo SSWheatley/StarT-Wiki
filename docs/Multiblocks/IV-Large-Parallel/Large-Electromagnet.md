@@ -19,6 +19,7 @@ The Large Electromagnet is the big version of the **Electromagnetic Separator an
 | **Size** | 5 wide, 3 tall, 4 deep |
 | **Upgrade from** | [Large Electromagnetic Separator](../HV-Perfect-Overclock/Large-Electromagnetic-Separator.md) |
 | **Upgrade to** | [Electromagnetic Material Ripper](../UIV-Threaded/Electromagnetic-Material-Ripper.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

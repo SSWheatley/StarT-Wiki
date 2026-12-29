@@ -19,6 +19,7 @@ The Large Cutting Saw is the big version of the **Cutter and Lathe**. It takes a
 | **Size** | 7 wide, 4 tall, 4 deep |
 | **Upgrade from** | [Large Cutter](../Throughput-Boosted/Large-Cutter.md), [Large Lathe](../HV-Perfect-Overclock/Large-Lathe.md) |
 | **Upgrade to** | [Subatomic Particle Lattice Isolation Terminal](../UIV-Threaded/Subatomic-Particle-Lattice-Isolation-Terminal.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

@@ -19,6 +19,7 @@ The Large Wire Factory is the big version of the **Wiremill**. It takes a **Para
 | **Size** | 5 wide, 3 tall, 3 deep |
 | **Upgrade from** | [Large Wiremill](../HV-Perfect-Overclock/Large-Wiremill.md) |
 | **Upgrade to** | [Subatomic Particle Lattice Isolation Terminal](../UIV-Threaded/Subatomic-Particle-Lattice-Isolation-Terminal.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

@@ -18,6 +18,7 @@ The Exotic Gas Siphon collects **air and splits it for you** in one step. It als
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 23 wide, 21 tall, 9 deep |
 | **Upgrade from** | [Compression Gas Siphon](../Throughput-Boosted/Compression-Gas-Siphon.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#gas-collecting) |
 
 ## Good to know
 

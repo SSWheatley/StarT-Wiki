@@ -19,6 +19,7 @@ The Large Chemical Bath is the big version of the **Ore Washer and Chemical Bath
 | **Size** | 5 wide, 3 tall, 7 deep |
 | **Upgrade from** | [Large Ore Washer](../HV-Perfect-Overclock/Large-Ore-Washer.md) |
 | **Upgrade to** | [Molecular Inducing Xanadu](../UIV-Threaded/Molecular-Inducing-Xanadu.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

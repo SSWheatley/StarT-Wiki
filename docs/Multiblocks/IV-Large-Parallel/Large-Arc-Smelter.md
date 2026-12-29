@@ -19,6 +19,7 @@ The Large Arc Smelter is the big version of the **Arc Furnace**. It takes a **Pa
 | **Size** | 5 wide, 4 tall, 5 deep |
 | **Upgrade from** | [Large Arc Furnace](../HV-Perfect-Overclock/Large-Arc-Furnace.md) |
 | **Upgrade to** | [Material Annihilation Array](../UIV-Threaded/Material-Annihilation-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

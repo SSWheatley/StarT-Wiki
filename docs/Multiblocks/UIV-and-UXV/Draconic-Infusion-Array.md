@@ -17,6 +17,7 @@ The Draconic Infusion Array **awakens and enhances** items with draconic energy.
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 15 wide, 21 tall, 15 deep |
 | **Upgrade to** | [Primordial Infusion Array](Primordial-Infusion-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#assembly-and-infusion) |
 
 ## Good to know
 

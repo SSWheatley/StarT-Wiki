@@ -18,6 +18,7 @@ The Fractional Disruption Furnace is a boosted **Cracker**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 13 wide, 5 tall, 5 deep |
 | **Upgrade from** | [Cracker](../LV-to-EV/Cracker.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#pyrolyse-oven-and-cracker) |
 
 ## Good to know
 

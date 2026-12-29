@@ -18,6 +18,7 @@ The Advanced Synthesis Plant makes complex chemicals by adding ingredients **in 
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 9 wide, 6 tall, 9 deep |
 | **Upgrade to** | [True Synthesis Array](../UIV-and-UXV/True-Synthesis-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#synthesis) |
 
 ## Good to know
 

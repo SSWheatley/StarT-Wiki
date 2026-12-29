@@ -17,6 +17,7 @@ The Electric Blast Furnace (EBF) smelts the metals a furnace cannot, starting wi
 | **Overclock** | Regular, or perfect with hot enough coils |
 | **Size** | 3 wide, 4 tall, 3 deep |
 | **Upgrade to** | [Hardened Industrial Furnace](../Throughput-Boosted/Hardened-Industrial-Furnace.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#electric-blast-furnace) |
 
 ## Good to know
 

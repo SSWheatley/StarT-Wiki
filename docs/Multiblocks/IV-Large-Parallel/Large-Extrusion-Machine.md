@@ -19,6 +19,7 @@ The Large Extrusion Machine is the big version of the **Extruder**. It takes a *
 | **Size** | 5 wide, 3 tall, 6 deep |
 | **Upgrade from** | [Large Extruder](../HV-Perfect-Overclock/Large-Extruder.md) |
 | **Upgrade to** | [Subatomic Particle Lattice Isolation Terminal](../UIV-Threaded/Subatomic-Particle-Lattice-Isolation-Terminal.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

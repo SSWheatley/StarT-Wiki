@@ -18,6 +18,7 @@ The Large Cutter is a boosted **Cutter**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 5 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Cutting Saw](../IV-Large-Parallel/Large-Cutting-Saw.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

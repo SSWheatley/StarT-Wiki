@@ -17,6 +17,7 @@ The Large Macerator is the **3x3x3 cube** version of the Macerator. It is cheap 
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Maceration Tower](../IV-Large-Parallel/Large-Maceration-Tower.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

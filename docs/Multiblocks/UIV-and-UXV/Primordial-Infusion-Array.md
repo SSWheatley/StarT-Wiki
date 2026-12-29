@@ -18,6 +18,7 @@ The Primordial Infusion Array is a boosted **Draconic Infusion Array**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 15 wide, 21 tall, 15 deep |
 | **Upgrade from** | [Draconic Infusion Array](Draconic-Infusion-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#assembly-and-infusion) |
 
 ## Good to know
 

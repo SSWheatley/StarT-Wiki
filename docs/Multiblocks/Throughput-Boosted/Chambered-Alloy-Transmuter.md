@@ -19,6 +19,7 @@ The Chambered Alloy Transmuter is a boosted **Alloy Blast Smelter**.
 | **Size** | 9 wide, 11 tall, 9 deep |
 | **Upgrade from** | [Alloy Blast Smelter](../IV-and-LuV/Alloy-Blast-Smelter.md) |
 | **Upgrade to** | [Hellfire Alloy Materializer](../UHV-and-UEV/Hellfire-Alloy-Materializer.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#alloy-blast-smelter) |
 
 ## Good to know
 

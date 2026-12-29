@@ -19,6 +19,7 @@ The Large Extraction Machine is the big version of the **Extractor and Canner**.
 | **Size** | 5 wide, 3 tall, 3 deep |
 | **Upgrade from** | [Industrial Extraction Chamber](../Throughput-Boosted/Industrial-Extraction-Chamber.md) |
 | **Upgrade to** | [Aqueous Transformation Processing Center](../UIV-Threaded/Aqueous-Transformation-Processing-Center.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

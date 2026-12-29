@@ -18,6 +18,7 @@ The True Synthesis Array is a boosted **Advanced Synthesis Plant** with recipes 
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 19 wide, 8 tall, 19 deep |
 | **Upgrade from** | [Advanced Synthesis Plant](../UHV-and-UEV/Advanced-Synthesis-Plant.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#synthesis) |
 
 ## Good to know
 

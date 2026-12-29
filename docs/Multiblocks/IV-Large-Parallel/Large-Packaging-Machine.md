@@ -18,6 +18,7 @@ The Large Packaging Machine is the big version of the **Packer**. It takes a **P
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 3 wide, 3 tall, 6 deep |
 | **Upgrade to** | [Gravitational Compression Chamber](../UIV-Threaded/Gravitational-Compression-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 
@@ -35,7 +36,7 @@ The Large Packaging Machine is the big version of the **Packer**. It takes a **P
 
     | Block | Amount |
     | --- | --- |
-    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 49 positions (at least 30 casings) |
+    | ![](../../assets/textures/gtceu/icon/robust_machine_casing.png){align=center width=25} Robust Tungstensteel Machine Casing | 41 positions (at least 30 casings) |
 
 **Hatches and buses**
 

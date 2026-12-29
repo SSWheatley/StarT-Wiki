@@ -18,6 +18,7 @@ The Industrial Brewing Station is a boosted **Brewery**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 5 wide, 4 tall, 5 deep |
 | **Upgrade to** | [Large Brewing Vat](../IV-Large-Parallel/Large-Brewing-Vat.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

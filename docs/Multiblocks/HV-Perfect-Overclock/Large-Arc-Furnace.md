@@ -17,6 +17,7 @@ The Large Arc Furnace is the **3x3x3 cube** version of the Arc Furnace. It is ch
 | **Overclock** | [Perfect](../../Guides/GregTech/Overclock.md#perfect-overclock-poc) |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Large Arc Smelter](../IV-Large-Parallel/Large-Arc-Smelter.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

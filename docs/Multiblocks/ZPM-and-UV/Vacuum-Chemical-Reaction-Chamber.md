@@ -17,6 +17,7 @@ The Vacuum Chemical Reaction Chamber runs **chemical reactions under vacuum**.
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc) |
 | **Size** | 10 wide, 5 tall, 9 deep |
 | **Upgrade to** | [Dual-Chambered Vacuum Complex](../UHV-and-UEV/Dual-Chambered-Vacuum-Complex.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-chemistry) |
 
 ## Good to know
 

@@ -17,6 +17,7 @@ The Vacuum Freezer cools **hot ingots** and other hot things much faster than a 
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Arctic Chilling Unit](../Throughput-Boosted/Arctic-Chilling-Unit.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-freezer) |
 
 ## When to upgrade
 
@@ -38,7 +39,7 @@ Blocks include the controller, hatches and buses.
 - **Cryostate Quantum Chiller:** about 3x a Bulk Blast Chiller for 9x the blocks. Build it to save power or for its own recipes.
 
 !!! note "What you need for these speeds"
-    - The Arctic Chilling Unit and Cryostate Quantum Chiller need inputs for at least **4 recipes** at once to get Throughput Boosting. The Cryostate Quantum Chiller figure also uses 64 recipe Bulking.
+    - The Arctic Chilling Unit and Cryostate Quantum Chiller need full inputs. The Arctic Chilling Unit needs enough for **4 recipes** at once. The Cryostate Quantum Chiller needs enough for **4,096**, because Boosting and Bulking both count after the <UV>UV</UV> Parallel Hatch.
     - The <LuV>LuV</LuV>, <ZPM>ZPM</ZPM> and <UV>UV</UV> Parallel Hatches need an Energy Hatch **2, 3 and 4 tiers** above the recipe. A 16A hatch counts as two tiers higher.
     - With 0 or 1 spare tiers, the Arctic Chilling Unit is faster than the Bulk Blast Chiller.
 

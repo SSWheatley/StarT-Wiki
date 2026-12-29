@@ -19,6 +19,7 @@ The Large Crystallization Chamber is the big version of the **Autoclave**. It ta
 | **Size** | 3 wide, 3 tall, 5 deep |
 | **Upgrade from** | [Large Autoclave](../HV-Perfect-Overclock/Large-Autoclave.md) |
 | **Upgrade to** | [Molecular Inducing Xanadu](../UIV-Threaded/Molecular-Inducing-Xanadu.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

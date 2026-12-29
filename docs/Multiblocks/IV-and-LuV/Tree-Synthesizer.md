@@ -19,6 +19,7 @@ The Tree Synthesizer grows and cuts down **trees** in bulk.
 | **Size** | 9 wide, 13 tall, 9 deep |
 | **Upgrade from** | [Greenhouse](../LV-to-EV/Greenhouse.md) |
 | **Upgrade to** | [Fermenting Arboreal Rejuvenation Monstrosity](../UIV-Threaded/Fermenting-Arboreal-Rejuvenation-Monstrosity.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#farming-me-and-runic-machines) |
 
 ## Building it
 

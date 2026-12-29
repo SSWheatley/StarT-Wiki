@@ -19,6 +19,7 @@ The Ore Processing Factory is a boosted **Electric Ore Factory**.
 | **Size** | 5 wide, 7 tall, 5 deep |
 | **Upgrade from** | [Electric Ore Factory](../LV-to-EV/Electric-Ore-Factory.md) |
 | **Upgrade to** | [Ore Processing Plant](../IV-and-LuV/Ore-Processing-Plant.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#ore-factory) |
 
 ## Good to know
 

@@ -17,6 +17,7 @@ The Component Part Assembly makes the **small parts** that go into high tier com
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 7 wide, 3 tall, 5 deep |
 | **Upgrade to** | [Component Part Hub](../UIV-and-UXV/Component-Part-Hub.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#assembly-and-infusion) |
 
 ## Good to know
 

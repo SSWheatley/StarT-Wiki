@@ -18,6 +18,7 @@ The Runic Circuitry Assembly Station writes **runes** onto dense plates.
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 11 wide, 11 tall, 11 deep |
 | **Upgrade to** | [Ascendant Engraving Matrix](../UIV-Threaded/Ascendant-Engraving-Matrix.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#farming-me-and-runic-machines) |
 
 ## Building it
 

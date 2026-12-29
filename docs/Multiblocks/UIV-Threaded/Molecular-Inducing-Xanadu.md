@@ -18,6 +18,7 @@ Mixes things: **mixer, autoclave and washing** recipes in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 15 wide, 14 tall, 15 deep |
 | **Upgrade from** | [Large Chemical Bath](../IV-Large-Parallel/Large-Chemical-Bath.md), [Large Mixing Vessel](../IV-Large-Parallel/Large-Mixing-Vessel.md), [Large Crystallization Chamber](../IV-Large-Parallel/Large-Crystallization-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

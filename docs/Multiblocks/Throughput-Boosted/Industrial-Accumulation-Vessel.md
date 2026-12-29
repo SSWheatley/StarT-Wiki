@@ -19,6 +19,7 @@ The Industrial Accumulation Vessel is a boosted **Industrial Barrel**. It is the
 | **Size** | 11 wide, 5 tall, 11 deep |
 | **Upgrade from** | [Industrial Barrel](../LV-to-EV/Industrial-Barrel.md) |
 | **Upgrade to** | [Ultra Barrel](../UHV-and-UEV/Ultra-Barrel.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#barrels) |
 
 ## Good to know
 

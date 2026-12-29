@@ -17,6 +17,7 @@ The Large Chemical Reactor (LCR) runs **chemical reactions**, and gets faster an
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 3 wide, 3 tall, 3 deep |
 | **Upgrade to** | Extreme Chemical Reactor |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#chemical-reactors) |
 
 ## Good to know
 

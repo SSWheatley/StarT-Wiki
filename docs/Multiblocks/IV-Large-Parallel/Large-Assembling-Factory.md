@@ -18,6 +18,7 @@ The Large Assembling Factory is the big version of the **Assembler**. It takes a
 | **Bonuses** | [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 9 wide, 3 tall, 3 deep |
 | **Upgrade to** | [Byteforce Unified Incomparable Logistics Depot](../UIV-Threaded/Byteforce-Unified-Incomparable-Logistics-Depot.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 

@@ -19,6 +19,7 @@ The Dual-Chambered Vacuum Complex is a boosted **Vacuum Chemical Reaction Chambe
 | **Size** | 15 wide, 8 tall, 10 deep |
 | **Upgrade from** | [Vacuum Chemical Reaction Chamber](../ZPM-and-UV/Vacuum-Chemical-Reaction-Chamber.md) |
 | **Upgrade to** | [Auroric Vacuum Isolation Reactor](../UIV-and-UXV/Auroric-Vacuum-Isolation-Reactor.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-chemistry) |
 
 ## Good to know
 

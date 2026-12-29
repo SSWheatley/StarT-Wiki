@@ -17,6 +17,7 @@ The Distillation Tower splits a fluid into **all of its products at once**. A si
 | **Overclock** | [Regular](../../Guides/GregTech/Overclock.md#regular-overclock-oc), with subtick parallels |
 | **Size** | 3 wide, 3 deep, 3 to 13 tall |
 | **Upgrade to** | [Large Fractionating Distillery](../IV-Large-Parallel/Large-Fractionating-Distillery.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#distillation-tower) |
 
 ## Good to know
 

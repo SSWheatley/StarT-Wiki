@@ -19,6 +19,7 @@ The Hellfire Alloy Materializer is an **Alloy Blast Smelter with Parallel Hatche
 | **Size** | 17 wide, 24 tall, 17 deep |
 | **Upgrade from** | [Chambered Alloy Transmuter](../Throughput-Boosted/Chambered-Alloy-Transmuter.md) |
 | **Upgrade to** | [Limitless Overactive Alloy Fuser](../UIV-and-UXV/Limitless-Overactive-Alloy-Fuser.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#alloy-blast-smelter) |
 
 ## Good to know
 

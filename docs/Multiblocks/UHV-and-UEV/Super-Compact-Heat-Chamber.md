@@ -18,6 +18,7 @@ The Super-Compact Heat Chamber is a boosted **Heat Chamber**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 7 wide, 6 tall, 7 deep |
 | **Upgrade from** | [Heat Chamber](../ZPM-and-UV/Heat-Chamber.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#heat-chambers) |
 
 ## Good to know
 

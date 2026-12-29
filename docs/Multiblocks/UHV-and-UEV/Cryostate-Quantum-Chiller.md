@@ -18,6 +18,7 @@ The Cryostate Quantum Chiller is the best **freezer**, with recipes that cool to
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works), Bulking, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 21 wide, 23 tall, 21 deep |
 | **Upgrade from** | [Bulk Blast Chiller](../ZPM-and-UV/Bulk-Blast-Chiller.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#vacuum-freezer) |
 
 ## Good to know
 

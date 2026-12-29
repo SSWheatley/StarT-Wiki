@@ -18,6 +18,7 @@ The Thermal Decomposition Array is a boosted **Pyrolyse Oven**.
 | **Bonuses** | [Throughput Boosting](../Throughput-Boosted-Multiblocks.md#how-throughput-boosting-works) |
 | **Size** | 5 wide, 5 tall, 9 deep |
 | **Upgrade from** | [Pyrolyse Oven](../LV-to-EV/Pyrolyse-Oven.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#pyrolyse-oven-and-cracker) |
 
 ## Good to know
 

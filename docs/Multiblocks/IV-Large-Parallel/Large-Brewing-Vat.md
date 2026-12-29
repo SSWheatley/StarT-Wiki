@@ -19,6 +19,7 @@ The Large Brewing Vat is the big version of the **Brewery, Fermenter and Fluid H
 | **Size** | 5 wide, 5 tall, 5 deep |
 | **Upgrade from** | [Industrial Brewing Station](../Throughput-Boosted/Industrial-Brewing-Station.md) |
 | **Upgrade to** | [Yielding Excression Advanced Seperation Transformator](../UIV-Threaded/Yielding-Excression-Advanced-Seperation-Transformator.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

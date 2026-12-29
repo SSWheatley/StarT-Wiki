@@ -19,6 +19,7 @@ The Large Electrolysis Chamber is the big version of the **Electrolyzer**. It ta
 | **Size** | 5 wide, 3 tall, 4 deep |
 | **Upgrade from** | [Large Electrolyzer](../HV-Perfect-Overclock/Large-Electrolyzer.md) |
 | **Upgrade to** | [Electromagnetic Material Ripper](../UIV-Threaded/Electromagnetic-Material-Ripper.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Building it
 

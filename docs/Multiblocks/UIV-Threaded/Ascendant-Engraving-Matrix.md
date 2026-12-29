@@ -18,6 +18,7 @@ Runs **laser engraver and rune** recipes in one machine.
 | **Bonuses** | Bulking, Threading, [Parallel Hatch](../../Guides/GregTech/Parallelization.md#parallel-hatches) |
 | **Size** | 17 wide, 17 tall, 17 deep |
 | **Upgrade from** | [Large Engraving Laser](../IV-Large-Parallel/Large-Engraving-Laser.md), [Runic Circuitry Assembly Station](../ZPM-and-UV/Runic-Circuitry-Assembly-Station.md), [Runic Inscriber and Manifold Manipulator](../UHV-and-UEV/Runic-Inscriber-and-Manifold-Manipulator.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#basic-machines) |
 
 ## Good to know
 
