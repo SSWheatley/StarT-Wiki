@@ -27,12 +27,17 @@ When a recipe is run at a Speed Tier higher than its base voltage tier, it will 
 ### Perfect Overclock (POC)
 Some machines have POC, instead of Regular OC. This means that, for every tier above the base, a recipe will run 4x faster while using 4x the energy like normal. It should be noted that POC is an inherent attribute of a multiblock. You cannot force a multiblock to POC, or take away  its POC. the only exception to this is POC where heat is involved.
 
-!!! example "Example: Chem Plant"
+!!! example "Example: Large Centrifuge"
 
-    ![POC_Example](Overclock_img/POCExampleLightTheme.png#only-light)
-    ![POC_Example](Overclock_img/POCExampleDarkTheme.png#only-dark)
+    The [Large Centrifuge](../../Multiblocks/HV-Perfect-Overclock/Large-Centrifuge.md) is one of the [Perfect Overclock Multiblocks](../../Multiblocks/Perfect-Overclock-Multiblocks.md). This is its recipe for separating 10,000 mB of Nether Air:
 
-    As the Chem Plant is capable of POC, the recipe time is divide by 4 when going from <IV>IV</IV> to <LuV>LuV</Luv>. The energy usage also quadruples like normal (1A LuV = 4A IV), but the net power draw is still the same, as the recipe is 4 times faster. 
+    | | <MV>MV</MV> (base) | <HV>HV</HV> (1 tier up) |
+    | --- | --- | --- |
+    | **Duration** | 80 s | 20 s |
+    | **Usage** | 120 EU/t | 480 EU/t |
+    | **Total** | 192,000 EU | 192,000 EU |
+
+    Going up one tier divides the time by 4 and multiplies the EU/t by 4, so the total energy stays the same. With a regular overclock, the same recipe would take 40 s and use 384,000 EU.
 
 ### Fusion Overclock (FOC)
 Fusion reactors behave differently when overclocking, having a number of quirks. 
