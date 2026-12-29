@@ -48,7 +48,7 @@ These recipes can use either regular or Large Chemical Reactors. While they are 
 
         ![Acet from Elem](C2H4O2_img/chemical_reactor_acetic_acid_from_elements.png)
 
-        This recipe is a good choice once you have the LCR and can take advantage of the perfect overclock. It's also only one step, which is a nice bonus.
+        This recipe is a good choice once you have the LCR and better [heating coils](../../Guides/GregTech/Heating-Coils.md), which make it run faster and use less power. It's also only one step, which is a nice bonus.
 
     === "Ethylene + Oxygen"
 
