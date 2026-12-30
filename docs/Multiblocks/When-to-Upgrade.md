@@ -10,7 +10,7 @@ How much faster each multiblock is than the one before it, and when it is worth 
 ## Quick answer
 
 - **Boosted machines:** build one when you would need **3** of the older machine. One does the work of 2.5, uses about 38% of the energy, and needs one Energy Hatch.
-- **Parallel Hatch machines:** wait for a <LuV>LuV</LuV> Parallel Hatch or better. The <IV>IV</IV> one is slower than a boosted machine.
+- **Parallel Hatch machines:** wait for a <LuV>LuV</LuV> Parallel Hatch or better. The <IV>IV</IV> one is slower than a boosted machine on most recipes.
 - **Machines with both:** build them for speed and power savings. They do not always save blocks.
 
 ## What each bonus gives
@@ -30,6 +30,8 @@ How much faster each multiblock is than the one before it, and when it is worth 
 If a machine has more than one bonus, multiply them. Boosting and Bulking together give 3.1x for 31% of the energy.
 
 **Spare tiers** are how far your Energy Hatch is above the recipe. A 16A hatch counts as two tiers higher. With fewer spare tiers than the table says, a Parallel Hatch gives less.
+
+**Low power recipes** gain more from two of the hatches. If a recipe uses half of its tier's voltage or less (16 EU/t for <LV>LV</LV>, 64 for <MV>MV</MV>), an <IV>IV</IV> hatch gives **4x** and a <UEV>UEV</UEV> hatch gives **64x**. Each needs one less spare tier.
 
 ## How to read the tables
 
@@ -160,12 +162,83 @@ Each pair has the **same coils**.
 
 Block counts depend on the height.
 
-## Ore Factory
+## Ore processing {#ore-factory}
 
-| Machine | Get at | Blocks | No Parallel Hatch | <LuV>LuV</LuV> | <ZPM>ZPM</ZPM> | <UV>UV</UV> | <UHV>UHV</UHV> | <UIV>UIV</UIV> | Fewer blocks? |
-|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
-| [Electric Ore Factory](LV-to-EV/Electric-Ore-Factory.md) | <LV>LV</LV> | 78 | 1x | - | - | - | - | - | - |
-| [Ore Processing Factory](Throughput-Boosted/Ore-Processing-Factory.md) | <HV>HV</HV> | 78 | 2.5x | - | - | - | - | - | Yes |
+These machines run **different recipes** for the same ore, so the tables compare **crushed ore per second**, not recipes. All of them are on the same Energy Hatch.
+
+**What to build**
+
+1. **Steam:** build the Steam Ore Factory. It is 5.7x as fast as the Primitive one.
+2. **<LV>LV</LV>:** add an Electric Ore Factory for the ores steam cannot do. Keep the steam one for the early ores until <HV>HV</HV>.
+3. **<HV>HV</HV>:** replace the Electric Ore Factory with an Ore Processing Factory. It is the same size.
+4. **<IV>IV</IV>:** build an Ore Processing Plant **with a Parallel Hatch**. Any size is worth it, and only this machine or a later one can do <IV>IV</IV> ores such as Naquadah.
+5. **<UHV>UHV</UHV>:** build a Bulk Ore Processing Array. One does the work of 3 Ore Processing Plants with the same hatch.
+
+### Early ores
+
+Iron, Magnetite, Copper, Tin, Sphalerite, Galena and Stibnite. These are the only ores the Primitive and Steam Ore Factories can do.
+
+| Machine | Blocks | Time for one crushed ore |
+|---|:-:|:-:|
+| [Primitive Ore Factory](Primitive-and-Steam/Primitive-Ore-Factory.md) | 73 | 16 s, or 14.4 s with coal blocks |
+| [Steam Ore Factory](Primitive-and-Steam/Steam-Ore-Factory.md), 6 at once | 73 | **2.8 s** |
+| Electric Ore Factory on <LV>LV</LV> / <MV>MV</MV> / <HV>HV</HV> power | 78 | 8 s / 4 s / 2 s |
+| Ore Processing Factory on <HV>HV</HV> power, 4 at once | 78 | 0.8 s |
+
+From <LV>LV</LV> on:
+
+| Machine | Get at | Blocks | Energy per ore | No Parallel Hatch | <IV>IV</IV> or <LuV>LuV</LuV> | <ZPM>ZPM</ZPM> | <UV>UV</UV> | <UHV>UHV</UHV> | <UEV>UEV</UEV> or <UIV>UIV</UIV> | Fewer blocks? |
+|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
+| [Electric Ore Factory](LV-to-EV/Electric-Ore-Factory.md) | <LV>LV</LV> | 78 | 100% | 1x | - | - | - | - | - | - |
+| [Ore Processing Factory](Throughput-Boosted/Ore-Processing-Factory.md) | <HV>HV</HV> | 78 | 38% | 2.5x | - | - | - | - | - | Yes |
+| [Ore Processing Plant](IV-and-LuV/Ore-Processing-Plant.md) | <IV>IV</IV> | 78 | 75% | 0.67x | 2.7x | 5.3x | 10.7x | 21.3x | 42.7x | With any Parallel Hatch |
+| [Bulk Ore Processing Array](UHV-and-UEV/Bulk-Ore-Processing-Array.md) | <UHV>UHV</UHV> | 140 | 23% | 2.1x | 8.2x | 16.4x | 32.8x | 65.6x | 131x | Yes |
+| [Material Annihilation Array](UIV-Threaded/Material-Annihilation-Array.md) | <UIV>UIV</UIV> | 1,556 | 61% | 0.82x | 3.3x | 6.6x | 13.1x | 26.3x | 52.5x | No |
+
+### <LV>LV</LV> to <EV>EV</EV> ores
+
+| Machine | Get at | Blocks | Energy per ore | No Parallel Hatch | <IV>IV</IV> or <LuV>LuV</LuV> | <ZPM>ZPM</ZPM> | <UV>UV</UV> | <UHV>UHV</UHV> | <UEV>UEV</UEV> or <UIV>UIV</UIV> | Fewer blocks? |
+|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
+| [Electric Ore Factory](LV-to-EV/Electric-Ore-Factory.md) | <LV>LV</LV> | 78 | 100% | 1x | - | - | - | - | - | - |
+| [Ore Processing Factory](Throughput-Boosted/Ore-Processing-Factory.md) | <HV>HV</HV> | 78 | 38% | 2.5x | - | - | - | - | - | Yes |
+| [Ore Processing Plant](IV-and-LuV/Ore-Processing-Plant.md) | <IV>IV</IV> | 78 | 38% | 1.3x | 5.3x | 10.7x | 21.3x | 42.7x | 85.3x | With any Parallel Hatch |
+| [Bulk Ore Processing Array](UHV-and-UEV/Bulk-Ore-Processing-Array.md) | <UHV>UHV</UHV> | 140 | 12% | 4.1x | 16.4x | 32.8x | 65.6x | 131x | 263x | Yes |
+| [Material Annihilation Array](UIV-Threaded/Material-Annihilation-Array.md) | <UIV>UIV</UIV> | 1,556 | 30% | 1.6x | 6.6x | 13.1x | 26.3x | 52.5x | 105x | No |
+
+### <IV>IV</IV> ores
+
+Speed is compared with the Ore Processing Plant, because the earlier machines cannot do these.
+
+| Machine | Get at | Blocks | Energy per ore | No Parallel Hatch | <IV>IV</IV> | <LuV>LuV</LuV> | <ZPM>ZPM</ZPM> | <UV>UV</UV> | <UHV>UHV</UHV> or <UEV>UEV</UEV> | <UIV>UIV</UIV> | Fewer blocks? |
+|---|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
+| [Ore Processing Plant](IV-and-LuV/Ore-Processing-Plant.md) | <IV>IV</IV> | 78 | 100% | 1x | 2x | 4x | 8x | 16x | 32x | 64x | - |
+| [Bulk Ore Processing Array](UHV-and-UEV/Bulk-Ore-Processing-Array.md) | <UHV>UHV</UHV> | 140 | 31% | 3.1x | 6.2x | 12.3x | 24.6x | 49.2x | 98.5x | 197x | Yes |
+| [Material Annihilation Array](UIV-Threaded/Material-Annihilation-Array.md) | <UIV>UIV</UIV> | 1,556 | 81% | 1.2x | 2.5x | 4.9x | 9.8x | 19.7x | 39.4x | 78.8x | No |
+
+**Fewer blocks?** for the Material Annihilation Array is before Threading. It has no Boosting, so on ore it is slower than the Bulk Ore Processing Array until Threading makes it more than **2.5x** faster. **Energy per ore** is without a Parallel Hatch, which lowers it further.
+
+### Dust from each ore
+
+Average dusts from **one** crushed ore. The main dust is the ore itself.
+
+| Ores | Machine | Main | 2nd | 3rd | 4th | 5th |
+|---|---|:-:|:-:|:-:|:-:|:-:|
+| Early | Primitive, Steam | 1.5 | 0.25 | 0.125 | - | - |
+| Early | Electric Ore Factory, Ore Processing Factory | 1.75 | 0.45 | 0.325 | - | - |
+| Early | Ore Processing Plant | 1.95 | 0.65 | 0.525 | - | - |
+| Early | Bulk Ore Processing Array | 2 | 0.8 | 0.6 | - | - |
+| <LV>LV</LV> to <EV>EV</EV> | Electric Ore Factory, Ore Processing Factory | 1.5 | 0.25 | 0.125 | 0.075 | - |
+| <LV>LV</LV> to <EV>EV</EV> | Ore Processing Plant | 1.75 | 0.55 | 0.325 | 0.175 | - |
+| <LV>LV</LV> to <EV>EV</EV> | Bulk Ore Processing Array | 1.9 | 0.7 | 0.4 | 0.3 | - |
+| <IV>IV</IV> | Ore Processing Plant | 1.8 | 0.6 | 0.36 | 0.2 | 0.1 |
+| <IV>IV</IV> | Bulk Ore Processing Array | 1.9 | 0.7 | 0.5 | 0.3 | 0.2 |
+
+- The Material Annihilation Array gives the same dusts as the Bulk Ore Processing Array.
+- On <LV>LV</LV> to <EV>EV</EV> ores, overclocking the Electric Ore Factory or Ore Processing Factory raises the byproduct chances a little.
+- The Bulk Ore Processing Array uses **half the fluid** per ore of the Ore Processing Plant.
+
+!!! warning "Bulk recipes take 10 ores"
+    Each Bulk Ore Processing Array recipe takes **10** crushed ore. For full speed with a <UV>UV</UV> Parallel Hatch, it needs 40,960 crushed ore at once.
 
 ## Assembly and infusion
 
@@ -249,5 +322,4 @@ These all take a Parallel Hatch. The threaded upgrade is 1.23x as fast with the 
 ## Not compared
 
 - **Multi Smelter and Implosion Compressor:** their upgrades get parallels from heating coils, so there is no single number.
-- **Ore Processing Plant and Bulk Ore Processing Array:** they use different recipes from the Ore Processing Factory.
 - **Threading:** the gain depends on how you set the machine up.

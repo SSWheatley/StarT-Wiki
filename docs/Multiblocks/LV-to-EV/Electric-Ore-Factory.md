@@ -8,7 +8,7 @@ author: SSWheatley
 
 !!! quote ""
 
-The Electric Ore Factory is the electric all-in-one **ore processing** machine. It is faster than the steam one and handles higher tier ores.
+The Electric Ore Factory is the electric all-in-one **ore processing** machine. It handles many more ores than the steam one and gives more byproducts. On the early ores it is only faster from <HV>**HV**</HV> power.
 
 | | |
 |---|---|

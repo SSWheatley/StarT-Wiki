@@ -16,6 +16,7 @@ The Primitive Ore Factory is your first all-in-one **ore processing** machine. I
 | **Runs** | Primitive Ore Processing |
 | **Size** | 5 wide, 7 tall, 5 deep |
 | **Upgrade to** | [Electric Ore Factory](../LV-to-EV/Electric-Ore-Factory.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#ore-factory) |
 
 ## Building it
 

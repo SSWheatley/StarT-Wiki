@@ -16,6 +16,7 @@ The Steam Ore Factory does the job of the Primitive Ore Factory with **steam**, 
 | **Runs** | Steam Ore Processing |
 | **Size** | 5 wide, 7 tall, 5 deep |
 | **Upgrade to** | [Electric Ore Factory](../LV-to-EV/Electric-Ore-Factory.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#ore-factory) |
 
 ## Good to know
 

@@ -19,6 +19,7 @@ The Bulk Ore Processing Array has **Boosting, Bulking and Parallel Hatches** tog
 | **Size** | 7 wide, 9 tall, 7 deep |
 | **Upgrade from** | [Ore Processing Plant](../IV-and-LuV/Ore-Processing-Plant.md) |
 | **Upgrade to** | [Material Annihilation Array](../UIV-Threaded/Material-Annihilation-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#ore-factory) |
 
 ## Good to know
 

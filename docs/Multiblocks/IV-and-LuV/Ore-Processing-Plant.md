@@ -19,6 +19,7 @@ The Ore Processing Plant is the first ore machine that takes a **Parallel Hatch*
 | **Size** | 5 wide, 7 tall, 5 deep |
 | **Upgrade from** | [Ore Processing Factory](../Throughput-Boosted/Ore-Processing-Factory.md) |
 | **Upgrade to** | [Bulk Ore Processing Array](../UHV-and-UEV/Bulk-Ore-Processing-Array.md) |
+| **Compare** | [When to Upgrade](../When-to-Upgrade.md#ore-factory) |
 
 ## Building it
 
