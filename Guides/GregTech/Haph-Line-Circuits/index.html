@@ -1,0 +1,5524 @@
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="How to build a Haph line with stocking buses and toggle buses, and every programmed circuit number its machines need." name="description"/>
+<link href="https://sswheatley.github.io/StarT-Wiki/Guides/GregTech/Haph-Line-Circuits/" rel="canonical"/>
+<link href="../Circuits/" rel="prev"/>
+<link href="../Heating-Coils/" rel="next"/>
+<link href="../../../assets/flavicon.ico" rel="icon"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.8.3" name="generator"/>
+<title>Circuits for Haph Lines - Star Technology Wiki</title>
+<link href="../../../assets/stylesheets/main.57a0d79d.min.css" rel="stylesheet"/>
+<link href="../../../assets/stylesheets/palette.fb2fffe2.min.css" rel="stylesheet"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i%7CRed+Hat+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
+<style>:root{--md-text-font:"Merriweather Sans";--md-code-font:"Red Hat Mono"}</style>
+<link href="../../../assets/styles/styles.css" rel="stylesheet"/>
+<link href="../../../assets/styles/extra.css" rel="stylesheet"/>
+<link href="../../../assets/stylesheets/panzoom.css" rel="stylesheet"/>
+<script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+<meta content="Circuits for Haph Lines" property="og:title"/>
+<meta content="How to build a Haph line with stocking buses and toggle buses, and every programmed circuit number its machines need." property="og:description"/>
+<meta name="panzoom-theme" content="material">
+<meta name="panzoom-data" content='{"selectors": [".mermaid", ".d2"], "initial_zoom_level": 1.0}'> </head>
+<body data-md-color-accent="light-blue" data-md-color-primary="deep-purple" data-md-color-scheme="default" dir="ltr">
+<input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
+<input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a class="md-skip" href="#circuits-for-haph-lines">
+          Skip to content
+        </a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header" data-md-component="header">
+<nav aria-label="Header" class="md-header__inner md-grid">
+<a aria-label="Star Technology Wiki" class="md-header__button md-logo" data-md-component="logo" href="../../.." title="Star Technology Wiki">
+<img alt="logo" src="../../../assets/logo.png"/>
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+            Star Technology Wiki
+          </span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+            
+              Circuits for Haph Lines
+            
+          </span>
+</div>
+</div>
+</div>
+<form class="md-header__option" data-md-component="palette">
+<input aria-label="Light mode" class="md-option" data-md-color-accent="light-blue" data-md-color-media="(prefers-color-scheme: light)" data-md-color-primary="deep-purple" data-md-color-scheme="default" id="__palette_0" name="__palette" type="radio"/>
+<label class="md-header__button md-icon" for="__palette_1" hidden="" title="Light mode">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+</label>
+<input aria-label="Dark mode" class="md-option" data-md-color-accent="amber" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-primary="deep-purple" data-md-color-scheme="slate" id="__palette_1" name="__palette" type="radio"/>
+<label class="md-header__button md-icon" for="__palette_0" hidden="" title="Dark mode">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input aria-label="Search" autocapitalize="off" autocomplete="off" autocorrect="off" class="md-search__input" data-md-component="search-query" name="query" placeholder="Search" required="" spellcheck="false" type="text"/>
+<label class="md-search__icon md-icon" for="__search">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+</label>
+<nav aria-label="Search" class="md-search__options">
+<button aria-label="Clear" class="md-search__icon md-icon" tabindex="-1" title="Clear" type="reset">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" data-md-scrollfix="" tabindex="0">
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+            Initializing search
+          </div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="md-header__source">
+<a class="md-source" data-md-component="source" href="https://github.com/StarT-Dev-Team/Star-Technology" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+</div>
+<div class="md-source__repository">
+    Star Technology
+  </div>
+</a>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<nav aria-label="Tabs" class="md-tabs" data-md-component="tabs">
+<div class="md-grid">
+<ul class="md-tabs__list">
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../..">
+          
+  
+  
+    
+  
+  Welcome to Star Technology
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Progression/">
+          
+  
+  
+    
+  
+  Progression
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Resources/">
+          
+  
+  
+    
+  
+  Resource Gen
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Energy-Generation/Generators/">
+          
+  
+  
+    
+  
+  Power Gen
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Chemical-Lines/">
+          
+  
+  
+    
+  
+  Chemical Lines
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Multiblocks/Machine-List/">
+          
+  
+  
+    
+  
+  Multiblocks
+
+        </a>
+</li>
+<li class="md-tabs__item md-tabs__item--active">
+<a class="md-tabs__link" href="../../LaserIO/">
+          
+  
+  
+    
+  
+  Guides
+
+        </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Tools/">
+        
+  
+  
+    
+  
+  Tools
+
+      </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../Acronyms/">
+        
+  
+  
+    
+  
+  Acronyms
+
+      </a>
+</li>
+<li class="md-tabs__item">
+<a class="md-tabs__link" href="../../../FAQ/">
+        
+  
+  
+    
+  
+  FAQ
+
+      </a>
+</li>
+</ul>
+</div>
+</nav>
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Navigation" class="md-nav md-nav--primary md-nav--lifted" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a aria-label="Star Technology Wiki" class="md-nav__button md-logo" data-md-component="logo" href="../../.." title="Star Technology Wiki">
+<img alt="logo" src="../../../assets/logo.png"/>
+</a>
+    Star Technology Wiki
+  </label>
+<div class="md-nav__source">
+<a class="md-source" data-md-component="source" href="https://github.com/StarT-Dev-Team/Star-Technology" title="Go to repository">
+<div class="md-source__icon md-icon">
+<svg viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+</div>
+<div class="md-source__repository">
+    Star Technology
+  </div>
+</a>
+</div>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_1" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../..">
+<span class="md-ellipsis">
+    
+  
+    Welcome to Star Technology
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_1_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_1">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Welcome to Star Technology
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_1_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_1_2" id="__nav_1_2_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Meet the Team
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_1_2_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_1_2">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Meet the Team
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Meet-the-Team/Developer-Team/">
+<span class="md-ellipsis">
+    
+  
+    Developer Team
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Meet-the-Team/Credits/">
+<span class="md-ellipsis">
+    
+  
+    Credits
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Patch-Notes/">
+<span class="md-ellipsis">
+    
+  
+    Patch Notes
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Challenges/">
+<span class="md-ellipsis">
+    
+  
+    Challenges
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Contributing-to-This-Wiki/">
+<span class="md-ellipsis">
+    
+  
+    Contributing to this Wiki
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Pages-That-Need-Writing/">
+<span class="md-ellipsis">
+    
+  
+    Pages That Need Writing
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_2" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../../Progression/">
+<span class="md-ellipsis">
+    
+  
+    Progression
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_2_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_2">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Progression
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/Getting-Started/">
+<span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/LV-and-MV/">
+<span class="md-ellipsis">
+    
+  
+    LV and MV
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/HV-to-IV/">
+<span class="md-ellipsis">
+    
+  
+    HV to IV
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/LuV-and-ZPM/">
+<span class="md-ellipsis">
+    
+  
+    LuV and ZPM
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/UV-and-UHV/">
+<span class="md-ellipsis">
+    
+  
+    UV and UHV
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/UEV-and-UIV/">
+<span class="md-ellipsis">
+    
+  
+    UEV and UIV
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Progression/UXV/">
+<span class="md-ellipsis">
+    
+  
+    UXV
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_3" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../../Resources/">
+<span class="md-ellipsis">
+    
+  
+    Resource Gen
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_3_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_3">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Resource Gen
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_3_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Resource Production
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_3_2_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_2">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Resource Production
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production/Hydrogen/">
+<span class="md-ellipsis">
+    
+  
+    Hydrogen
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production/Nitrogen/">
+<span class="md-ellipsis">
+    
+  
+    Nitrogen
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production/Oxygen/">
+<span class="md-ellipsis">
+    
+  
+    Oxygen
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_3_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Resource Production Lines
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_3_3_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_3">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Resource Production Lines
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production/Oxygen/">
+<span class="md-ellipsis">
+    
+  
+    Oxygen
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_3_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Resource Producing Machines
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_3_4_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_3_4">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Resource Producing Machines
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Sieving/">
+<span class="md-ellipsis">
+    
+  
+    Sieving
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Rock-Filtration/">
+<span class="md-ellipsis">
+    
+  
+    Rock Filtration
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/GeodeFiltration/">
+<span class="md-ellipsis">
+    
+  
+    Geode Filtration
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Void-Extraction/">
+<span class="md-ellipsis">
+    
+  
+    Void Extraction
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Air-Distilation/">
+<span class="md-ellipsis">
+    
+  
+    Air Distilation
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Drilling%20Rigs/">
+<span class="md-ellipsis">
+    
+  
+    Drilling Rigs
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Wood-Distilation/">
+<span class="md-ellipsis">
+    
+  
+    Wood Distilation
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Resources/Resource-Production-Machines-Lines/Industrial-Barrel/">
+<span class="md-ellipsis">
+    
+  
+    Barrel
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Power Gen
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_4_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_4">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Power Gen
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Generators/">
+<span class="md-ellipsis">
+    
+  
+    Generators
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Combustion-Engine/">
+<span class="md-ellipsis">
+    
+  
+    Combustion Engine
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Gas%20Turbine/">
+<span class="md-ellipsis">
+    
+  
+    Gas Turbine
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Steam%20Turbine/">
+<span class="md-ellipsis">
+    
+  
+    Steam Turbine
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Plasma%20Turbine/">
+<span class="md-ellipsis">
+    
+  
+    Plasma Turbine
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Solar%20Panels/">
+<span class="md-ellipsis">
+    
+  
+    Solar Panels
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Carbon-Brushes-and-Magnets/">
+<span class="md-ellipsis">
+    
+  
+    Create Power
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Dynamos/">
+<span class="md-ellipsis">
+    
+  
+    Dynamos
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Energy-Generation/Nuclear-Fission/">
+<span class="md-ellipsis">
+    
+  
+    Nuclear Fission
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_5" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../../Chemical-Lines/">
+<span class="md-ellipsis">
+    
+  
+    Chemical Lines
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_5_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_5">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Chemical Lines
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_5_2" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/">
+<span class="md-ellipsis">
+    
+  
+    Plastics
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_5_2_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_2">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Plastics
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polyethylene/">
+<span class="md-ellipsis">
+    
+  
+    Polyethylene
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polyvinyl-Chloride/">
+<span class="md-ellipsis">
+    
+  
+    Polyvinyl Chloride
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polytetrafluoroethylene/">
+<span class="md-ellipsis">
+    
+  
+    Polytetrafluoroethylene
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polycaprolactam/">
+<span class="md-ellipsis">
+    
+  
+    Polycaprolactam
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polyvinyl-Acetate/">
+<span class="md-ellipsis">
+    
+  
+    Polyvinyl Acetate
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polyvinyl-Butyral/">
+<span class="md-ellipsis">
+    
+  
+    Polyvinyl Butyral
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Epoxy/">
+<span class="md-ellipsis">
+    
+  
+    Epoxy
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polyphenylene-Sulfide/">
+<span class="md-ellipsis">
+    
+  
+    Polyphenylene Sulfide
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polybenzimidazole/">
+<span class="md-ellipsis">
+    
+  
+    Polybenzimidazole
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/PEEK/">
+<span class="md-ellipsis">
+    
+  
+    Polyether Ether Ketone
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/Polyimide/">
+<span class="md-ellipsis">
+    
+  
+    Polyimide
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Plastics/PEDOT-PSS/">
+<span class="md-ellipsis">
+    
+  
+    PEDOT:PSS
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_5_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Rubbers
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_5_3_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_3">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Rubbers
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Rubbers/Rubber/">
+<span class="md-ellipsis">
+    
+  
+    Latex Rubber
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Rubbers/Silicone-Rubber/">
+<span class="md-ellipsis">
+    
+  
+    Silicone Rubber
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Rubbers/Styrene-Butadiene/">
+<span class="md-ellipsis">
+    
+  
+    Styrene Butadiene
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_5_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Acids
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_5_4_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_4">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Acids
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Sulfuric-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Sulfuric Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Acetic-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Acetic Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Formic-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Formic Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Hydrochloric-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Hydrochloric Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Hydrofluoric-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Hydrofluoric Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Nitric-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Nitric Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Phosphoric-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Phosphoric Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Hypochlorous-acid/">
+<span class="md-ellipsis">
+    
+  
+    Hypochlorous Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Fluoroantimonic-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Fluoroantimonic Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Phthalic-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Phthalic Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Perchloric-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Perchloric Acid
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Acids/Carbonic-Acid/">
+<span class="md-ellipsis">
+    
+  
+    Carbonic Acid
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_5_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Metals
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_5_5_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_5_5">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Metals
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Metals/Platinum-Line/">
+<span class="md-ellipsis">
+    
+  
+    Platinum Line
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Chemical-Lines/Metals/Naquadah-Line/">
+<span class="md-ellipsis">
+    
+  
+    Naquadah Line
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../../Multiblocks/Primitive-and-Steam/">
+<span class="md-ellipsis">
+    
+  
+    Multiblocks
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_6_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_6">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Multiblocks
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Machine-List/">
+<span class="md-ellipsis">
+    
+  
+    Machine List
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/When-to-Upgrade/">
+<span class="md-ellipsis">
+    
+  
+    When to Upgrade
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/LV-to-EV/">
+<span class="md-ellipsis">
+    
+  
+    LV to EV Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Multiblocks/LV/LV-Multis/">
+<span class="md-ellipsis">
+    
+  
+    LV Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Perfect-Overclock-Multiblocks/">
+<span class="md-ellipsis">
+    
+  
+    HV Perfect Overclock Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Throughput-Boosted-Multiblocks/">
+<span class="md-ellipsis">
+    
+  
+    Throughput Boosted Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/IV-Large-Parallel/">
+<span class="md-ellipsis">
+    
+  
+    IV Large Parallel Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/IV-and-LuV/">
+<span class="md-ellipsis">
+    
+  
+    IV and LuV Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/ZPM-and-UV/">
+<span class="md-ellipsis">
+    
+  
+    ZPM and UV Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/UHV-and-UEV/">
+<span class="md-ellipsis">
+    
+  
+    UHV and UEV Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/UIV-and-UXV/">
+<span class="md-ellipsis">
+    
+  
+    UIV and UXV Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/UIV-Threaded/">
+<span class="md-ellipsis">
+    
+  
+    UIV Threaded Multiblocks
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/">
+<span class="md-ellipsis">
+    
+  
+    Contest Submissions
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_6_14" id="__nav_6_14_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_6_14">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Contest Submissions
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_2" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_2" id="__nav_6_14_2_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    ULV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_2_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_2">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    ULV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/high-pressure-steam-crucible-furnace/">
+<span class="md-ellipsis">
+    
+  
+    High Pressure Steam Crucible Furnace (HPSCF)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/steam-centrifuge/">
+<span class="md-ellipsis">
+    
+  
+    Steam Centrifuge
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/steam-forge/">
+<span class="md-ellipsis">
+    
+  
+    Steam Forge
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/steam-glassworks-and-glass-factory/">
+<span class="md-ellipsis">
+    
+  
+    Steam Glassworks and Glass Factory
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/water-cooled-steam-solidifier/">
+<span class="md-ellipsis">
+    
+  
+    Water Cooled Steam Solidifier (W.C.S.S)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_3" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_3" id="__nav_6_14_3_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    LV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_3_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_3">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    LV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/bio-diesel-refinery/">
+<span class="md-ellipsis">
+    
+  
+    BIO Diesel Refinery (BDR)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-fermenting-casket/">
+<span class="md-ellipsis">
+    
+  
+    Large Fermenting Casket (LFC)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/mega-mechanical-plate-presser/">
+<span class="md-ellipsis">
+    
+  
+    Mega Mechanical Plate Presser (MMPP)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/solar-array-of-mirrors-and-lumium-overheater/">
+<span class="md-ellipsis">
+    
+  
+    Solar Array of Mirrors for Steam and Giant Lumium Overheater of Water (SAMS / GLOW)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/syngas-processing-facility/">
+<span class="md-ellipsis">
+    
+  
+    Syngas Processing Facility (SPF)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/waterlogged-mechanical-sieve/">
+<span class="md-ellipsis">
+    
+  
+    Waterlogged Mechanical Sieve (WMSv)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/wire-insulation-plant/">
+<span class="md-ellipsis">
+    
+  
+    Wire Insulation Plant (WIP)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_4" id="__nav_6_14_4_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    MV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_4_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_4">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    MV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-electric-anemic-fermenter/">
+<span class="md-ellipsis">
+    
+  
+    Large Electric Anemic Fermenter (L.E.A.F.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/low-temperature-pressure-chambers/">
+<span class="md-ellipsis">
+    
+  
+    Low Temperature Pressure Chambers
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_5" id="__nav_6_14_5_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    HV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_5_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_5">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    HV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/bio-reactor/">
+<span class="md-ellipsis">
+    
+  
+    Bio Reactor
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/crude-biodiesel-generator/">
+<span class="md-ellipsis">
+    
+  
+    Crude Biodiesel Generator (CBdG)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/industrial-fermentation-tank/">
+<span class="md-ellipsis">
+    
+  
+    Industrial Fermentation Tank (IFT)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-item-vault-and-large-fluid-tank/">
+<span class="md-ellipsis">
+    
+  
+    Large Item Vault / Large Fluid Tank
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/rotary-kiln/">
+<span class="md-ellipsis">
+    
+  
+    Rotary Kiln
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/sieving-apparatus/">
+<span class="md-ellipsis">
+    
+  
+    Sieving Apparatus
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/sieving-in-extraordinaire-velocity-and-efficiency/">
+<span class="md-ellipsis">
+    
+  
+    Sieving in Extraordinaire Velocity and Efficiency (S.I.E.V.E.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/slurry-leaching-ore-plant/">
+<span class="md-ellipsis">
+    
+  
+    Slurry Leaching Ore Plant (S.L.O.P.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/thermal-plant/">
+<span class="md-ellipsis">
+    
+  
+    Thermal Plant
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/thermic-fluid-heater/">
+<span class="md-ellipsis">
+    
+  
+    Thermic Fluid Heater (TFH)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/trace-ore-extractor-and-processing-plant/">
+<span class="md-ellipsis">
+    
+  
+    Trace Ore Extractor / Trace Ore Processing Plant (TOE / TOPP)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/wind-turbines-mills/">
+<span class="md-ellipsis">
+    
+  
+    Wind Turbines/Mills
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_6" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_6" id="__nav_6_14_6_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    EV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_6_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_6">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    EV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/geothermal-plant/">
+<span class="md-ellipsis">
+    
+  
+    Geothermal Plant (G.P)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/lapidary-extraction-unit-and-matrix/">
+<span class="md-ellipsis">
+    
+  
+    Lapidary Extraction Unit and Lapidary Extraction Matrix (LEU / LEM)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-assembler/">
+<span class="md-ellipsis">
+    
+  
+    Large Assembler (LA)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/mass-multi-ore-processing-facility/">
+<span class="md-ellipsis">
+    
+  
+    Mass Multi Ore Processing Facility (MMOPF)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/thermal-cascade-furnace/">
+<span class="md-ellipsis">
+    
+  
+    Thermal Cascade Furnace (TCF)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_7" id="__nav_6_14_7_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    IV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_7_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_7">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    IV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/acoustic-entanglement-device/">
+<span class="md-ellipsis">
+    
+  
+    Acoustic Entanglement Device (AED)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/catalytic-reaction-chamber/">
+<span class="md-ellipsis">
+    
+  
+    Catalytic Reaction Chamber (CRC)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/joule-driven-unit-for-industrial-coating/">
+<span class="md-ellipsis">
+    
+  
+    Joule-driven Unit for Industrial Coating &amp; Electrodeposition (JUICE)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-compressor/">
+<span class="md-ellipsis">
+    
+  
+    Large Compressor
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-turbine/">
+<span class="md-ellipsis">
+    
+  
+    Large Turbine
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_8" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_8" id="__nav_6_14_8_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    LuV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_8_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_8">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    LuV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/atmosphere-dust-collector/">
+<span class="md-ellipsis">
+    
+  
+    Atmosphere Dust Collector (A.D.C)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/modular-ingot-processing-facility/">
+<span class="md-ellipsis">
+    
+  
+    Modular Ingot Processing Facility (MIPF)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/modular-thermal-distillation-plant/">
+<span class="md-ellipsis">
+    
+  
+    Modular Thermal Distillation Plant (MTDP)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/pattern-distribution-machine/">
+<span class="md-ellipsis">
+    
+  
+    Pattern Distribution Machine (PDM)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/stellar-nucleosynthesis-astrochemistry-disassembler/">
+<span class="md-ellipsis">
+    
+  
+    Stellar Nucleosynthesis Astrochemistry Disassembler (S.N.A.D)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/synergistic-gas-turbine/">
+<span class="md-ellipsis">
+    
+  
+    Synergistic Gas Turbine (SGT)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_9" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_9" id="__nav_6_14_9_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    ZPM
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_9_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_9">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    ZPM
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/large-cleaving-factory/">
+<span class="md-ellipsis">
+    
+  
+    Large Cleaving Factory (LCF)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/layered-universal-circuit-machines/">
+<span class="md-ellipsis">
+    
+  
+    Layered Universal Circuit Machines
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/ocean-draining-device/">
+<span class="md-ellipsis">
+    
+  
+    Ocean Draining Device (O.D.D)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/thermal-dissociation-complex/">
+<span class="md-ellipsis">
+    
+  
+    Thermal Dissociation Complex (TDC)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_10" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_10" id="__nav_6_14_10_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    UV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_10_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_10">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    UV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/data-optimization-sanctum-and-eye-of-horus/">
+<span class="md-ellipsis">
+    
+  
+    Ancient Belief Yielding Data Optimization Sanctum and Eye of Horus (A.B.Y.D.O.S. and E.O.H.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/diffracting-resource-inter-dimensional-lithic-loader/">
+<span class="md-ellipsis">
+    
+  
+    Diffracting Resource Inter-Dimensional Lithic Loader (D.R.I.L.L.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/dimensional-resonator/">
+<span class="md-ellipsis">
+    
+  
+    Dimensional Resonator (D.R.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/hawking-radiation-reactor/">
+<span class="md-ellipsis">
+    
+  
+    Hawking Radiation Reactor (H.R.R)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/industrial-kitchen-and-protein-synthesis-vat/">
+<span class="md-ellipsis">
+    
+  
+    Industrial Kitchen and Protein Synthesis Vat (IK / PSV)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/lagrangian-anchored-rift-generator/">
+<span class="md-ellipsis">
+    
+  
+    Lagrangian Anchored Rift Pulsing Inductive Negating Generator (L.A.R.P.I.N.G.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/me-wireless-bridge/">
+<span class="md-ellipsis">
+    
+  
+    ME Wireless Bridge
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/mega-epic-omni-wheel/">
+<span class="md-ellipsis">
+    
+  
+    Mega Epic Omni Wheel (M.E.O.W)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/plasma-factory/">
+<span class="md-ellipsis">
+    
+  
+    Plasma Factory (PF)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/pyrolytic-compound-breakdown-unit/">
+<span class="md-ellipsis">
+    
+  
+    Pyrolytic Compound Breakdown Unit
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_11" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_11" id="__nav_6_14_11_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    UHV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_11_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_11">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    UHV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/chilled-ihpca/">
+<span class="md-ellipsis">
+    
+  
+    Chilled IHPCA (CIHPCA)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/cells-fluid-and-item/">
+<span class="md-ellipsis">
+    
+  
+    Cryothermal Equilibrium Layered Liquidising Synthesiser, FLUID and ITEM (CELLS)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/dimensional-runically-engraved-energy-access-medium/">
+<span class="md-ellipsis">
+    
+  
+    Dimensional Runically Engraved Energy Access Medium (DREEAM)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/dyson-swarm-rail-cannon/">
+<span class="md-ellipsis">
+    
+  
+    Dyson Swarm Rail Cannon (DSRC)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/forgotten-phase-shifter/">
+<span class="md-ellipsis">
+    
+  
+    Forgotten Phase Shifter (FPS)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/frozen-and-crucible/">
+<span class="md-ellipsis">
+    
+  
+    Fusion Reactor On Zero Energy Nodes and Crushed Riftic μonic Cold Internal Borealic Engine (FROZEN and CRμCIBLE)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/neutron-conserving-atom-destabilizer/">
+<span class="md-ellipsis">
+    
+  
+    Neutron-conserving Atom Destabilizer (NCAD)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/small-modular-nuclear-reactor/">
+<span class="md-ellipsis">
+    
+  
+    Small Modular Nuclear Reactor (SMNR)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/solar-plasma-extractor/">
+<span class="md-ellipsis">
+    
+  
+    Solar Plasma Extractor (SPEx)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/stabilised-artificial-singularity-harvester/">
+<span class="md-ellipsis">
+    
+  
+    Stabilised Artificial Singularity Harvester (S.A.S.H.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/void-breaking-accelerator/">
+<span class="md-ellipsis">
+    
+  
+    Void Breaking Accelerator (VBA)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_12" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_12" id="__nav_6_14_12_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    UEV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_12_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_12">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    UEV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/cyclotron-and-ambient-neutron-activator/">
+<span class="md-ellipsis">
+    
+  
+    Cyclotron and Ambient Neutron Activator (ANA)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/draconic-nuclear-reactor/">
+<span class="md-ellipsis">
+    
+  
+    Draconic Nuclear Reactor (DNR)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/gcrop-breeding-havesting-complex-array/">
+<span class="md-ellipsis">
+    
+  
+    gCrop Breeding-havesting Complex Array (gBhCA)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/hyperpolarizing-object-radiation-thermojunction-holder/">
+<span class="md-ellipsis">
+    
+  
+    Hyperpolarizing Object Radiation Thermojunction Holder (HORTH)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/kamiokande-oscillation-engine/">
+<span class="md-ellipsis">
+    
+  
+    Kamiokande Oscillation Engine (KOE)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_13" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_13" id="__nav_6_14_13_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    UIV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_13_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_13">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    UIV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/underworld-puncturing-extractor/">
+<span class="md-ellipsis">
+    
+  
+    Colossal Amazing Nano Technology Astronomical Legendary Ominous Underworld Puncturing Extractor (C.A.N.T.A.L.O.U.P.E)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/concentrated-overthermal-reaction-engine/">
+<span class="md-ellipsis">
+    
+  
+    Concentrated Overthermal Reaction Engine (C.O.R.E.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/chronos/">
+<span class="md-ellipsis">
+    
+  
+    Condensed Horizon Relativistic Oscillation Nucleus for Output Synthesis (C.H.R.O.N.O.S.)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/draconic-life-breeding-chamber/">
+<span class="md-ellipsis">
+    
+  
+    Draconic Life Breeding Chamber (DLBC)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/temporally-insurgent-monocrystal-energizer/">
+<span class="md-ellipsis">
+    
+  
+    Temporally Insurgent Monocrystal Energizer (TIME)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_14" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_14" id="__nav_6_14_14_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    UXV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_14_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_14">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    UXV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/beacon-of-lucidity-and-paragon-of-the-veil/">
+<span class="md-ellipsis">
+    
+  
+    Beacon of Lucidity and Paragon of the Veil
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/nefarious-extradimensional-roaster/">
+<span class="md-ellipsis">
+    
+  
+    Nefarious Extradimensional Temporally Hyper Energetic Roaster (N.E.T.H.E.R)
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/star-breeding/">
+<span class="md-ellipsis">
+    
+  
+    Star Breeding
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_15" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_15" id="__nav_6_14_15_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    OpV
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_15_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_15">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    OpV
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/draconic-reactor/">
+<span class="md-ellipsis">
+    
+  
+    Draconic Reactor for Accelerated Generation of Ouroboric Nanofusion (DRAGoN)
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_6_14_16" type="checkbox"/>
+<label class="md-nav__link" for="__nav_6_14_16" id="__nav_6_14_16_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    No tier given
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_6_14_16_label" class="md-nav" data-md-level="3">
+<label class="md-nav__title" for="__nav_6_14_16">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    No tier given
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Multiblocks/Contest/draconic-stargate-guided-circuit-assembler/">
+<span class="md-ellipsis">
+    
+  
+    Draconic Stargate Guided Circuit Assembler
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" id="__nav_7" type="checkbox"/>
+<label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+<span class="md-ellipsis">
+    
+  
+    Guides
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="true" aria-labelledby="__nav_7_label" class="md-nav" data-md-level="1">
+<label class="md-nav__title" for="__nav_7">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Guides
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_7_1" type="checkbox"/>
+<div class="md-nav__link md-nav__container">
+<a class="md-nav__link" href="../../LaserIO/">
+<span class="md-ellipsis">
+    
+  
+    LaserIO
+  
+
+    
+  </span>
+</a>
+<label class="md-nav__link" for="__nav_7_1" id="__nav_7_1_label" tabindex="0">
+<span class="md-nav__icon md-icon"></span>
+</label>
+</div>
+<nav aria-expanded="false" aria-labelledby="__nav_7_1_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_7_1">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    LaserIO
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../LaserIO/Tools/">
+<span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../LaserIO/Connectors-%26-Nodes/">
+<span class="md-ellipsis">
+    
+  
+    Connectors &amp; Nodes
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../LaserIO/Cards/">
+<span class="md-ellipsis">
+    
+  
+    Cards
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../LaserIO/Filters/">
+<span class="md-ellipsis">
+    
+  
+    Filters
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Applied-Energistics-2/AE2-Introduction/">
+<span class="md-ellipsis">
+    
+  
+    AE2
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Applied-Energistics-2/Assembler-Matrix/">
+<span class="md-ellipsis">
+    
+  
+    Assembler Matrix
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--nested">
+<input class="md-nav__toggle md-toggle md-toggle--indeterminate" id="__nav_7_4" type="checkbox"/>
+<label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Transportation
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="false" aria-labelledby="__nav_7_4_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_7_4">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Transportation
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Transportation-Methods/Energy/">
+<span class="md-ellipsis">
+    
+  
+    Energy
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Transportation-Methods/Fluids/">
+<span class="md-ellipsis">
+    
+  
+    Fluids
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Transportation-Methods/Items/">
+<span class="md-ellipsis">
+    
+  
+    Items
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item md-nav__item--active md-nav__item--nested">
+<input checked="" class="md-nav__toggle md-toggle" id="__nav_7_5" type="checkbox"/>
+<label class="md-nav__link" for="__nav_7_5" id="__nav_7_5_label" tabindex="0">
+<span class="md-ellipsis">
+    
+  
+    Gregtech
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<nav aria-expanded="true" aria-labelledby="__nav_7_5_label" class="md-nav" data-md-level="2">
+<label class="md-nav__title" for="__nav_7_5">
+<span class="md-nav__icon md-icon"></span>
+            
+  
+    Gregtech
+  
+
+          </label>
+<ul class="md-nav__list" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Energy/">
+<span class="md-ellipsis">
+    
+  
+    Electricity
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Overclock/">
+<span class="md-ellipsis">
+    
+  
+    Overclocking
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Parallelization/">
+<span class="md-ellipsis">
+    
+  
+    Parallelization
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Single-Block-Machines/">
+<span class="md-ellipsis">
+    
+  
+    Single Block Machines
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Multiblock-Basics/">
+<span class="md-ellipsis">
+    
+  
+    Multiblock Basics
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Circuits/">
+<span class="md-ellipsis">
+    
+  
+    Circuits
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" id="__toc" type="checkbox"/>
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+    
+  
+    Circuits for Haph Lines
+  
+
+    
+  </span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a class="md-nav__link md-nav__link--active" href="./">
+<span class="md-ellipsis">
+    
+  
+    Circuits for Haph Lines
+  
+
+    
+  </span>
+</a>
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#how-it-works">
+<span class="md-ellipsis">
+      
+        How it works
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#building-the-line">
+<span class="md-ellipsis">
+      
+        Building the line
+      
+    </span>
+</a>
+<nav aria-label="Building the line" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#1-pattern-providers">
+<span class="md-ellipsis">
+      
+        1. Pattern providers
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#2-storage-slices">
+<span class="md-ellipsis">
+      
+        2. Storage slices
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#3-slice-outputs">
+<span class="md-ellipsis">
+      
+        3. Slice outputs
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#4-toggle-bus-chain">
+<span class="md-ellipsis">
+      
+        4. Toggle bus chain
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#5-crossing-networks">
+<span class="md-ellipsis">
+      
+        5. Crossing networks
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#6-connecting-to-machines">
+<span class="md-ellipsis">
+      
+        6. Connecting to machines
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#7-handling-outputs">
+<span class="md-ellipsis">
+      
+        7. Handling outputs
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#8-pattern-programming">
+<span class="md-ellipsis">
+      
+        8. Pattern programming
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#9-blocking-modes">
+<span class="md-ellipsis">
+      
+        9. Blocking modes
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#10-passive-recipes">
+<span class="md-ellipsis">
+      
+        10. Passive recipes
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#circuit-quick-reference">
+<span class="md-ellipsis">
+      
+        Circuit quick reference
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#assembler">
+<span class="md-ellipsis">
+      
+        Assembler
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#distillery">
+<span class="md-ellipsis">
+      
+        Distillery
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#chemical-reactor">
+<span class="md-ellipsis">
+      
+        Chemical Reactor
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mixer">
+<span class="md-ellipsis">
+      
+        Mixer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#bender">
+<span class="md-ellipsis">
+      
+        Bender
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#packer">
+<span class="md-ellipsis">
+      
+        Packer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#wiremill">
+<span class="md-ellipsis">
+      
+        Wiremill
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ore-washer">
+<span class="md-ellipsis">
+      
+        Ore Washer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pulverizer">
+<span class="md-ellipsis">
+      
+        Pulverizer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fluid-heater">
+<span class="md-ellipsis">
+      
+        Fluid Heater
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#gas-collector">
+<span class="md-ellipsis">
+      
+        Gas Collector
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#air-scrubber">
+<span class="md-ellipsis">
+      
+        Air Scrubber
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#machines-that-do-not-use-circuits">
+<span class="md-ellipsis">
+      
+        Machines that do not use circuits
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Heating-Coils/">
+<span class="md-ellipsis">
+    
+  
+    Heating Coils
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../Fusion/">
+<span class="md-ellipsis">
+    
+  
+    Fusion
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Stargates-and-Dimensions/">
+<span class="md-ellipsis">
+    
+  
+    Stargates and Dimensions
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../gCrops/">
+<span class="md-ellipsis">
+    
+  
+    gCrops
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../Bacteria/">
+<span class="md-ellipsis">
+    
+  
+    Bacteria
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Tools/">
+<span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../Acronyms/">
+<span class="md-ellipsis">
+    
+  
+    Acronyms
+  
+
+    
+  </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../../../FAQ/">
+<span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#how-it-works">
+<span class="md-ellipsis">
+      
+        How it works
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#building-the-line">
+<span class="md-ellipsis">
+      
+        Building the line
+      
+    </span>
+</a>
+<nav aria-label="Building the line" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#1-pattern-providers">
+<span class="md-ellipsis">
+      
+        1. Pattern providers
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#2-storage-slices">
+<span class="md-ellipsis">
+      
+        2. Storage slices
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#3-slice-outputs">
+<span class="md-ellipsis">
+      
+        3. Slice outputs
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#4-toggle-bus-chain">
+<span class="md-ellipsis">
+      
+        4. Toggle bus chain
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#5-crossing-networks">
+<span class="md-ellipsis">
+      
+        5. Crossing networks
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#6-connecting-to-machines">
+<span class="md-ellipsis">
+      
+        6. Connecting to machines
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#7-handling-outputs">
+<span class="md-ellipsis">
+      
+        7. Handling outputs
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#8-pattern-programming">
+<span class="md-ellipsis">
+      
+        8. Pattern programming
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#9-blocking-modes">
+<span class="md-ellipsis">
+      
+        9. Blocking modes
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#10-passive-recipes">
+<span class="md-ellipsis">
+      
+        10. Passive recipes
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#circuit-quick-reference">
+<span class="md-ellipsis">
+      
+        Circuit quick reference
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#assembler">
+<span class="md-ellipsis">
+      
+        Assembler
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#distillery">
+<span class="md-ellipsis">
+      
+        Distillery
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#chemical-reactor">
+<span class="md-ellipsis">
+      
+        Chemical Reactor
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#mixer">
+<span class="md-ellipsis">
+      
+        Mixer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#bender">
+<span class="md-ellipsis">
+      
+        Bender
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#packer">
+<span class="md-ellipsis">
+      
+        Packer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#wiremill">
+<span class="md-ellipsis">
+      
+        Wiremill
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#ore-washer">
+<span class="md-ellipsis">
+      
+        Ore Washer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#pulverizer">
+<span class="md-ellipsis">
+      
+        Pulverizer
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#fluid-heater">
+<span class="md-ellipsis">
+      
+        Fluid Heater
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#gas-collector">
+<span class="md-ellipsis">
+      
+        Gas Collector
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#air-scrubber">
+<span class="md-ellipsis">
+      
+        Air Scrubber
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#machines-that-do-not-use-circuits">
+<span class="md-ellipsis">
+      
+        Machines that do not use circuits
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<nav aria-label="Navigation" class="md-path">
+<ol class="md-path__list">
+<li class="md-path__item">
+<a class="md-path__link" href="../../LaserIO/">
+<span class="md-ellipsis">
+    Guides
+  </span>
+</a>
+</li>
+<li class="md-path__item">
+<a class="md-path__link" href="../Energy/">
+<span class="md-ellipsis">
+    Gregtech
+  </span>
+</a>
+</li>
+</ol>
+</nav>
+<article class="md-content__inner md-typeset">
+<h1 id="circuits-for-haph-lines">Circuits for Haph Lines<a class="headerlink" href="#circuits-for-haph-lines" title="Permanent link">¶</a></h1>
+<p>A Haph line is an infinite parallelizing system built from AE2 and GregTech machines. One AE2 network feeds many machines at once and switches between circuits, molds and other non-consumed items by itself.</p>
+<div class="admonition info">
+<p class="admonition-title">Original guide by Haph</p>
+<p>The design, guide and screenshots are by Haph. This page is an edited version for the wiki.</p>
+<p><strong><a href="https://discord.com/channels/1177211394039484477/1440874995327959040/1440877256947007679">Read the original guide on the Star Technology Discord</a></strong> (you need to be a member of the server)</p>
+</div>
+<p>This page has two parts:</p>
+<ul>
+<li><a href="#building-the-line">Building the line</a>: Haph's guide, step by step.</li>
+<li><a href="#circuit-quick-reference">Circuit quick reference</a>: every circuit number each single-block machine uses, so you know which slices to build.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Checked against Theta 2 Hotfix 4</p>
+<p>Numbers can change between versions. If a recipe does not run, check its circuit in EMI.</p>
+</div>
+<h2 id="how-it-works">How it works<a class="headerlink" href="#how-it-works" title="Permanent link">¶</a></h2>
+<p>ME Stocking Input Buses and Hatches become available around IV. With <strong>Auto-Pull</strong> on, they read what is in the attached AE2 network or subnetwork and match recipes against it directly. Items only leave the network when a recipe runs.</p>
+<p>This means many machines can share one small network. The line is split into <strong>slices</strong>, one for each non-consumed item, and only one slice is connected to the machines at a time.</p>
+<div class="panzoom-box panzoom-has-controls" data-key="alt" id="panzoom0" oncontextmenu="return false;">
+<nav class="panzoom-nav">
+<button class="panzoom-info panzoom-button">
+<svg class="panzoom-icon" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M464 256A208 208 0 1 0 48 256a208 208 0 1 0 416 0zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zm169.8-90.7c7.9-22.3 29.1-37.3 52.8-37.3l58.3 0c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24l0-13.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1l-58.3 0c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM224 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z"></path>
+</svg>
+</button><button class="panzoom-max panzoom-button">
+<svg class="panzoom-icon" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M32 32C14.3 32 0 46.3 0 64l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 32zM64 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 32c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM448 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c17.7 0 32-14.3 32-32l0-96z"></path>
+</svg>
+</button><button class="panzoom-min panzoom-button panzoom-hidden">
+<svg class="panzoom-icon" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M160 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c17.7 0 32-14.3 32-32l0-96zM32 320c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM352 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 320c-17.7 0-32 14.3-32 32l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-96 0z"></path>
+</svg>
+</button>
+</nav>
+<pre class="mermaid"><code>flowchart LR
+    A[Pattern Provider] --&gt; B[Storage slice]
+    B --&gt; C[Slice output]
+    C --&gt; D[Toggle bus chain]
+    D --&gt; E[Stocking buses and hatches]
+    E --&gt; F[Machines]
+    F --&gt; G[ME Output Buses and Hatches]</code></pre>
+<div class="panzoom-controls">
+<button aria-label="Pan up" class="panzoom-pan-up panzoom-button" title="Pan up" type="button">
+<svg aria-hidden="true" class="panzoom-icon" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M201.4 105.4c12.5-12.5 32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L224 173.3 54.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l192-192z"></path>
+</svg>
+</button>
+<button aria-label="Zoom in" class="panzoom-zoom-in panzoom-button" title="Zoom in" type="button">
+<svg aria-hidden="true" class="panzoom-icon" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M416 208c0 45.9-14.9 88.3-40 122.7l126.6 126.7c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.1-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0s208 93.1 208 208m-208-96c-13.3 0-24 10.7-24 24v48h-48c-13.3 0-24 10.7-24 24s10.7 24 24 24h48v48c0 13.3 10.7 24 24 24s24-10.7 24-24v-48h48c13.3 0 24-10.7 24-24s-10.7-24-24-24h-48v-48c0-13.3-10.7-24-24-24"></path>
+</svg>
+</button>
+<button aria-label="Pan left" class="panzoom-pan-left panzoom-button" title="Pan left" type="button">
+<svg aria-hidden="true" class="panzoom-icon" viewbox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"></path>
+</svg>
+</button>
+<button class="panzoom-reset panzoom-button">
+<svg class="panzoom-icon" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M125.7 160l50.3 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L48 224c-17.7 0-32-14.3-32-32L16 64c0-17.7 14.3-32 32-32s32 14.3 32 32l0 51.2L97.6 97.6c87.5-87.5 229.3-87.5 316.8 0s87.5 229.3 0 316.8s-229.3 87.5-316.8 0c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0c62.5 62.5 163.8 62.5 226.3 0s62.5-163.8 0-226.3s-163.8-62.5-226.3 0L125.7 160z"></path>
+</svg>
+</button>
+<button aria-label="Pan right" class="panzoom-pan-right panzoom-button" title="Pan right" type="button">
+<svg aria-hidden="true" class="panzoom-icon" viewbox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M311.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L243.2 256 73.9 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"></path>
+</svg>
+</button>
+<button aria-label="Pan down" class="panzoom-pan-down panzoom-button" title="Pan down" type="button">
+<svg aria-hidden="true" class="panzoom-icon" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M201.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 338.7 54.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+</svg>
+</button>
+<button aria-label="Zoom out" class="panzoom-zoom-out panzoom-button" title="Zoom out" type="button">
+<svg aria-hidden="true" class="panzoom-icon" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M416 208c0 45.9-14.9 88.3-40 122.7l126.6 126.7c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.1-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0s208 93.1 208 208m-280-24c-13.3 0-24 10.7-24 24s10.7 24 24 24h144c13.3 0 24-10.7 24-24s-10.7-24-24-24z"></path>
+</svg>
+</button>
+</div>
+<div class="panzoom-info-box panzoom-info-box-bottom panzoom-hidden">
+Hold "Alt" / "Option" to enable pan &amp; zoom
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slice</td>
+<td>One pattern provider, its storage and its output, for one non-consumed item</td>
+</tr>
+<tr>
+<td>Non-consumed item</td>
+<td>An item the recipe needs but does not use up, such as a circuit or an extruder mold</td>
+</tr>
+<tr>
+<td>[0], [1], [2]</td>
+<td>A programmed circuit set to that number</td>
+</tr>
+</tbody>
+</table>
+<h2 id="building-the-line">Building the line<a class="headerlink" href="#building-the-line" title="Permanent link">¶</a></h2>
+<h3 id="1-pattern-providers">1. Pattern providers<a class="headerlink" href="#1-pattern-providers" title="Permanent link">¶</a></h3>
+<p><img alt="Four pattern providers in a row, labelled Bender 1, 2, 9 and 10" loading="lazy" src="../Haph_img/1-pattern-providers.webp" width="650"/></p>
+<p>Each pattern provider holds the patterns for one group of recipes that share the same non-consumed items. It inserts into the slice for that group.</p>
+<ul>
+<li><strong>Bender:</strong> one slice each for [1], [2], [9] and [10], as in the picture.</li>
+<li><strong>Extruder:</strong> one slice each for the gear, small gear and bolt extruder molds.</li>
+</ul>
+<h3 id="2-storage-slices">2. Storage slices<a class="headerlink" href="#2-storage-slices" title="Permanent link">¶</a></h3>
+<p><strong>Parts:</strong> Interfaces, cables in alternating colors, Quartz Fiber, drives, and terminals if the slice has non-consumed items.</p>
+<ol>
+<li>
+<p>Put an Interface on each pattern provider.</p>
+<p><img alt="An interface on the back of each pattern provider" loading="lazy" src="../Haph_img/2-interfaces.webp" width="650"/></p>
+</li>
+<li>
+<p>Run a cable up from each Interface. Alternate the colors so neighboring slices do not connect.</p>
+<p><img alt="Cables in alternating colors, one per slice" loading="lazy" src="../Haph_img/2-cables.webp" width="650"/></p>
+</li>
+<li>
+<p>Link the slices with Quartz Fiber. It shares power without joining the networks.</p>
+<p><img alt="Quartz fiber between the slices" loading="lazy" src="../Haph_img/2-quartz-fiber.webp" width="650"/></p>
+</li>
+<li>
+<p>Add a drive to each slice.</p>
+<p><img alt="One drive for each slice" loading="lazy" src="../Haph_img/2-drives.webp" width="650"/></p>
+</li>
+<li>
+<p>If a slice has non-consumed items, add a terminal to it.</p>
+<p><img alt="One terminal for each slice" loading="lazy" src="../Haph_img/2-terminals.webp" width="650"/></p>
+</li>
+<li>
+<p>Put the non-consumed items in by hand through that terminal. They should end up in that slice's drive.</p>
+<p><img alt="Terminal of the first slice holding one circuit set to 1" loading="lazy" src="../Haph_img/2-terminal-gui.webp" width="400"/></p>
+<p><img alt="The same circuit stored in the cell in that slice's drive" loading="lazy" src="../Haph_img/2-drive-gui.webp" width="500"/></p>
+</li>
+</ol>
+<p>The non-consumed items stay in the drive permanently. Leave them out of the patterns.</p>
+<div class="admonition warning">
+<p class="admonition-title">A freshly crafted circuit is not [0]</p>
+<p>Circuit [0] looks the same as a circuit straight from crafting, but it is a different item. Open the circuit's GUI and set it to 0, as you would for any other number.</p>
+</div>
+<h3 id="3-slice-outputs">3. Slice outputs<a class="headerlink" href="#3-slice-outputs" title="Permanent link">¶</a></h3>
+<p><strong>Parts:</strong> Level Emitters, Interfaces, Storage Buses, cables in alternating colors.</p>
+<ol>
+<li>
+<p>Add a Level Emitter to the top of each slice.</p>
+<p><img alt="A level emitter at the top of each slice" loading="lazy" src="../Haph_img/3-level-emitters.webp" width="650"/></p>
+</li>
+<li>
+<p>Add an Interface to each slice, below the Level Emitter.</p>
+<p><img alt="An interface on each slice" loading="lazy" src="../Haph_img/3-interfaces.webp" width="650"/></p>
+</li>
+<li>
+<p>Put a Storage Bus against each Interface.</p>
+<p><img alt="A storage bus facing each interface" loading="lazy" src="../Haph_img/3-storage-buses.webp" width="650"/></p>
+</li>
+<li>
+<p>Put a cable on each Storage Bus. Alternate the colors again, so the outputs stay separate.</p>
+<p><img alt="Output cables in alternating colors" loading="lazy" src="../Haph_img/3-output-cables.webp" width="650"/></p>
+</li>
+<li>
+<p>Set each Storage Bus to <strong>extract only</strong>. This avoids slow network reboots and stops items being pushed back into the slice.</p>
+<p><img alt="Storage bus settings, with the setting buttons on the left" loading="lazy" src="../Haph_img/3-storage-bus-gui.webp" width="400"/></p>
+</li>
+<li>
+<p>Set each Level Emitter to <strong>one more than the amount of non-consumed ingredients</strong> in the slice. This slice holds one circuit, so it is set to 2.</p>
+<p><img alt="Level emitter set to 2" loading="lazy" src="../Haph_img/3-level-emitter-gui.webp" width="500"/></p>
+</li>
+</ol>
+<p>The Level Emitter turns the slice's output on when there is something to craft.</p>
+<table>
+<thead>
+<tr>
+<th>Non-consumed ingredients in the slice</th>
+<th>Level Emitter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1 item</td>
+<td>2</td>
+</tr>
+<tr>
+<td>1 bucket of fluid</td>
+<td>1001</td>
+</tr>
+</tbody>
+</table>
+<p>Fluids are counted in millibuckets, so one bucket counts as 1000.</p>
+<h3 id="4-toggle-bus-chain">4. Toggle bus chain<a class="headerlink" href="#4-toggle-bus-chain" title="Permanent link">¶</a></h3>
+<p><strong>Parts:</strong> ME cable, Toggle Buses, Inverted Toggle Buses.</p>
+<p>The chain repeats one Toggle Bus and one Inverted Toggle Bus per slice. It makes sure only one slice is selected at a time.</p>
+<ol>
+<li>
+<p>Run a line of cable along the slices, next to the Level Emitters.</p>
+<p><img alt="Cable running along the top of the slices" loading="lazy" src="../Haph_img/4-cable.webp" width="650"/></p>
+</li>
+<li>
+<p>Put Inverted Toggle Buses <strong>between</strong> the slices.</p>
+<p><img alt="Inverted toggle buses between the slices" loading="lazy" src="../Haph_img/4-inverted-toggle-buses.webp" width="650"/></p>
+</li>
+<li>
+<p>Put a normal Toggle Bus <strong>down to each slice's output</strong>.</p>
+<p><img alt="A toggle bus going down to each slice output" loading="lazy" src="../Haph_img/4-toggle-buses.webp" width="650"/></p>
+</li>
+</ol>
+<p>When a slice's Level Emitter is on:</p>
+<ul>
+<li>its <strong>Toggle Bus</strong> connects that slice's Storage Bus to the output</li>
+<li>its <strong>Inverted Toggle Bus</strong> disconnects every slice after it</li>
+</ul>
+<p>The chain behaves like a long if/elif statement:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>if (first level emitter):
+</span><span id="__span-0-2"><a href="#__codelineno-0-2" id="__codelineno-0-2" name="__codelineno-0-2"></a>    first storage bus
+</span><span id="__span-0-3"><a href="#__codelineno-0-3" id="__codelineno-0-3" name="__codelineno-0-3"></a>elif (second level emitter):
+</span><span id="__span-0-4"><a href="#__codelineno-0-4" id="__codelineno-0-4" name="__codelineno-0-4"></a>    second storage bus
+</span><span id="__span-0-5"><a href="#__codelineno-0-5" id="__codelineno-0-5" name="__codelineno-0-5"></a>elif (third level emitter):
+</span><span id="__span-0-6"><a href="#__codelineno-0-6" id="__codelineno-0-6" name="__codelineno-0-6"></a>    third storage bus
+</span><span id="__span-0-7"><a href="#__codelineno-0-7" id="__codelineno-0-7" name="__codelineno-0-7"></a>...
+</span></code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">The chain only works in one direction</p>
+<p>Connect your output to the end that has two toggle buses facing away from it and none facing towards it.</p>
+</div>
+<h3 id="5-crossing-networks">5. Crossing networks<a class="headerlink" href="#5-crossing-networks" title="Permanent link">¶</a></h3>
+<p>Connect the root of the toggle bus chain to your machines with one of these:</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"/><input id="__tabbed_1_2" name="__tabbed_1" type="radio"/><input id="__tabbed_1_3" name="__tabbed_1" type="radio"/><div class="tabbed-labels"><label for="__tabbed_1_1">ME P2P Tunnel</label><label for="__tabbed_1_2">Wireless Connector</label><label for="__tabbed_1_3">Cable</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>For long distances.</p>
+<p><img alt="The chain connected to an ME P2P tunnel" loading="lazy" src="../Haph_img/5-p2p.webp" width="650"/></p>
+</div>
+<div class="tabbed-block">
+<p>For long distances.</p>
+<p><img alt="The chain connected to a wireless connector" loading="lazy" src="../Haph_img/5-wireless-connector.webp" width="650"/></p>
+</div>
+<div class="tabbed-block">
+<p>The simplest option.</p>
+<p><img alt="The chain connected to a plain cable" loading="lazy" src="../Haph_img/5-cable.webp" width="650"/></p>
+</div>
+</div>
+</div>
+<p>Whichever you pick, power the output with a Quartz Fiber. Place it on the <strong>output side</strong> of the chain, or a toggle bus may disconnect it.</p>
+<h3 id="6-connecting-to-machines">6. Connecting to machines<a class="headerlink" href="#6-connecting-to-machines" title="Permanent link">¶</a></h3>
+<p><img alt="A cable going into a stocking bus shared by two machines" loading="lazy" src="../Haph_img/6-stocking-bus.webp" width="650"/></p>
+<ol>
+<li>Give each machine one ME Stocking Input Bus, one ME Stocking Input Hatch, or both if its recipes use items and fluids. Machines can share them through walls.</li>
+<li>Turn on <strong>Auto-Pull</strong> in each one.</li>
+<li>
+<p>Check that the network status says <strong>Online</strong>.</p>
+<p><img alt="Stocking bus showing Online, with the Auto-Pull button at the bottom left" loading="lazy" src="../Haph_img/6-auto-pull.webp" width="650"/></p>
+</li>
+</ol>
+<p>Each stocking bus handles up to 16 item types, and each stocking hatch up to 16 fluid types. With Auto-Pull on, they take the 16 with the largest amounts.</p>
+<p>If you need more types than that, use more than one bus or hatch per machine. This can happen on machines with many ingredients and no blocking, such as the Circuit Assembler.</p>
+<div class="admonition warning">
+<p class="admonition-title">Wallsharing more than one bus or hatch</p>
+<p>If a machine has two or more stocking buses, every machine sharing one of them must share all of them. The same goes for two or more stocking hatches. One bus and one hatch do not need to be shared by the same machines.</p>
+</div>
+<p><img alt="Four stocking buses on a pair of machines" loading="lazy" src="../Haph_img/6-multiple-buses.webp" width="650"/></p>
+<h3 id="7-handling-outputs">7. Handling outputs<a class="headerlink" href="#7-handling-outputs" title="Permanent link">¶</a></h3>
+<p><img alt="The underside of the machines, with the output bus connected to the main network" loading="lazy" src="../Haph_img/7-outputs.webp" width="650"/></p>
+<p>Use ME Output Buses and ME Output Hatches. They can be wallshared with almost no risk of losing items, because their internal storage is very large and holds many types.</p>
+<h3 id="8-pattern-programming">8. Pattern programming<a class="headerlink" href="#8-pattern-programming" title="Permanent link">¶</a></h3>
+<ol>
+<li>
+<p>Encode the recipe <strong>without</strong> its non-consumed ingredients. In EMI these are marked <strong>NC</strong>.</p>
+<p><img alt="Bender recipe with the circuit marked NC" loading="lazy" src="../Haph_img/8-recipe.webp" width="400"/></p>
+<p><img alt="The same recipe as a pattern, without the circuit" loading="lazy" src="../Haph_img/8-pattern.webp" width="500"/></p>
+</li>
+<li>
+<p>Put the pattern in the pattern provider for the slice that holds those ingredients.</p>
+</li>
+</ol>
+<p>Recipes with no non-consumed ingredients can go in some slices, but not always any slice. Haph puts them in [0], and knows of no conflicts there.</p>
+<h3 id="9-blocking-modes">9. Blocking modes<a class="headerlink" href="#9-blocking-modes" title="Permanent link">¶</a></h3>
+<p>The pattern provider has two blocking buttons:</p>
+<ul>
+<li>
+<p>The first turns blocking on or off. It is off by default, and shown here turned on.</p>
+<p><img alt="The blocking mode button, second from the top" loading="lazy" src="../Haph_img/9-blocking-mode.webp" width="650"/></p>
+</li>
+<li>
+<p>The second, added by Expanded AE, picks the type: <strong>default</strong>, <strong>block from anything</strong>, or <strong>allow same pattern to be pushed</strong>.</p>
+<p><img alt="The blocking type button, at the bottom" loading="lazy" src="../Haph_img/9-blocking-type.webp" width="650"/></p>
+</li>
+</ul>
+<p>Which one to use depends on <strong>recipe conflicts</strong>. A conflict is when the ingredients of two recipes together also make a third recipe. The machine may then craft the third one instead.</p>
+<table>
+<thead>
+<tr>
+<th>Slice</th>
+<th>Blocking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No recipe conflicts</td>
+<td>Off</td>
+</tr>
+<tr>
+<td>Has conflicts, and its non-consumed items are only circuits</td>
+<td>On, <strong>allow same pattern to be pushed</strong></td>
+</tr>
+<tr>
+<td>Has conflicts, and holds other non-consumed items</td>
+<td>On, <strong>default</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Allow same pattern to be pushed</strong> is the fastest type of blocking, and almost always better than <strong>block from anything</strong>. To use it with non-consumed items that are not circuits, move those items to separate storage on the slice's output, such as this chest with its own Storage Bus:</p>
+<p><img alt="A chest on its own storage bus, connected to one slice's output cable" loading="lazy" src="../Haph_img/9-separate-storage.webp" width="650"/></p>
+<p>Slices that usually have no conflicts:</p>
+<ul>
+<li><strong>One consumed ingredient per recipe:</strong> Wiremill, Bender, Lathe, Extruder, Fluid Solidifier.</li>
+<li><strong>Well-behaved Assembler slices:</strong> [4], [5], [6] and [8].</li>
+<li><strong>Slices you limit on purpose:</strong> for example, an Assembler [0] slice with only cable recipes that all use the same rubber.</li>
+</ul>
+<h3 id="10-passive-recipes">10. Passive recipes<a class="headerlink" href="#10-passive-recipes" title="Permanent link">¶</a></h3>
+<p>The same design can also prioritize passive recipes on the same machines. Haph suggests these targets:</p>
+<ul>
+<li>Fusion</li>
+<li>Extractor</li>
+<li>Rotary Hearth Furnace</li>
+<li>Mixing and Large Chemical Reactor</li>
+<li>Ore processing machines</li>
+</ul>
+<p>Haph's <a href="https://discord.com/channels/1177211394039484477/1440874995327959040/1440877256947007679">Discord post</a> has a world download with examples.</p>
+<h2 id="circuit-quick-reference">Circuit quick reference<a class="headerlink" href="#circuit-quick-reference" title="Permanent link">¶</a></h2>
+<p>Build one slice for each circuit you want the line to cover.</p>
+<table>
+<thead>
+<tr>
+<th>Machine</th>
+<th>Circuits used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#assembler">Assembler</a></td>
+<td>1 to 16, 24</td>
+</tr>
+<tr>
+<td><a href="#distillery">Distillery</a></td>
+<td>1 to 11</td>
+</tr>
+<tr>
+<td><a href="#chemical-reactor">Chemical Reactor</a></td>
+<td>0, 1, 2, 3, 4, 5</td>
+</tr>
+<tr>
+<td><a href="#mixer">Mixer</a></td>
+<td>1, 2, 3, 4</td>
+</tr>
+<tr>
+<td><a href="#bender">Bender</a></td>
+<td>1, 2, 4, 9, 10, 12</td>
+</tr>
+<tr>
+<td><a href="#packer">Packer</a></td>
+<td>1, 2, 3, 4, 8, 9, 16</td>
+</tr>
+<tr>
+<td><a href="#wiremill">Wiremill</a></td>
+<td>1, 2, 3, 4, 8, 16</td>
+</tr>
+<tr>
+<td><a href="#ore-washer">Ore Washer</a></td>
+<td>1, 2</td>
+</tr>
+<tr>
+<td><a href="#pulverizer">Pulverizer</a></td>
+<td>0, 1</td>
+</tr>
+<tr>
+<td><a href="#fluid-heater">Fluid Heater</a></td>
+<td>1, 6</td>
+</tr>
+<tr>
+<td><a href="#gas-collector">Gas Collector</a></td>
+<td>1, 2, 3</td>
+</tr>
+<tr>
+<td><a href="#air-scrubber">Air Scrubber</a></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Circuit 0 is a real setting. It is not the same as having no circuit.</p>
+<p>Some recipes in these machines need no circuit at all. See <a href="#8-pattern-programming">pattern programming</a> for where to put them.</p>
+<h2 id="assembler">Assembler<a class="headerlink" href="#assembler" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Category</th>
+<th>What it makes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Input hatches and buses</td>
+<td>Input Buses, Input Hatches, Dual Input Hatches, Dual ME Input Hatch</td>
+</tr>
+<tr>
+<td></td>
+<td>Components</td>
+<td>Conveyor Modules (ULV to IV), Emitters (LV to IV), Fluid Regulators, Voltage Coils, Vacuum Tubes, Phenolic Circuit Boards</td>
+</tr>
+<tr>
+<td></td>
+<td>Storage and logistics</td>
+<td>Metal Crates, Long Distance Pipeline Endpoints</td>
+</tr>
+<tr>
+<td></td>
+<td>AE2</td>
+<td>Extended AE upgrades (Pattern Provider, Interface, IO Bus, Drive, Pattern Terminal), MEGA Fluid Cell Housing, Bulk Item Cell</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Rails, Powered Rails, Chains, Dispensers, Note Blocks, Compasses, Paintings</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Output hatches and buses</td>
+<td>Output Buses, Output Hatches, Dual Output Hatches, Dual ME Output Hatch</td>
+</tr>
+<tr>
+<td></td>
+<td>Multiblock controllers</td>
+<td>Large Miners, Fluid Drilling Rigs</td>
+</tr>
+<tr>
+<td></td>
+<td>Storage and logistics</td>
+<td>Drums, Wooden Barrel (GregTech), Long Distance Pipes, Large Wooden Pipes</td>
+</tr>
+<tr>
+<td></td>
+<td>Power</td>
+<td>Modular Conduit Nodes and Terminals (2A to 64A)</td>
+</tr>
+<tr>
+<td></td>
+<td>AE2</td>
+<td>MEGA Item Cell Housing</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Fence Gates, Droppers, Heavy Weighted Pressure Plates</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Power</td>
+<td>Rotor Holders, Basic Energy Core, 2A Dream-Link Covers, Modular Auto Scaling Conduit Node and Terminal</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Wooden Trapdoors, Iron Bars, Redstone Torches, Nether Brick Fences, Light Weighted Pressure Plates</td>
+</tr>
+<tr>
+<td></td>
+<td>Other</td>
+<td>Voidic Saturation Sponge</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Multiblock parts</td>
+<td>Frames, Gearbox Casings, Redstone Variadic Interface</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Signs, Iron Trapdoors, White Wool, Crafting Tables, polished stone and stone bricks</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Circuits</td>
+<td>Universal Circuits (ULV to UXV)</td>
+</tr>
+<tr>
+<td></td>
+<td>Machine parts</td>
+<td>Bricked Bronze and Bricked Steel Hulls, Wooden Crate</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Hanging Signs, Detector Rails, Activator Rails, Quartz Pillars</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Multiblock casings</td>
+<td>Most multiblock casings, including solid, heatproof, frostproof, turbine, inert and large multiblock casings</td>
+</tr>
+<tr>
+<td></td>
+<td>Resource multiblocks</td>
+<td>Mythrolic and Starium Drill Casings, Treated Wood Reinforced Casing and Mesh</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla and pipes</td>
+<td>Doors, Iron Doors, Banners, Normal Wooden Pipes</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Steam machine parts</td>
+<td>Bronze Hull, Steel Hull</td>
+</tr>
+<tr>
+<td></td>
+<td>Infusion casings</td>
+<td>The Prismalium, Runicalium and Draconic Designation Ready casings</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla building</td>
+<td>Wooden and Stone Stairs, Wooden Pressure Plates, Ladders, Scaffolding, Cauldrons</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla workstations</td>
+<td>Cartography Table, Fletching Table, Smithing Table, Grindstone, Loom, Smoker, Composter, Beehive</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Machine casings</td>
+<td>Tiered Machine Casings (ULV and up), Draneko Casing</td>
+</tr>
+<tr>
+<td></td>
+<td>Multiblock parts</td>
+<td>Maintenance Hatch</td>
+</tr>
+<tr>
+<td></td>
+<td>Decoration and vanilla</td>
+<td>Metal Sheets, Studs, Chests, Furnaces</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Pipe casings</td>
+<td>Pipe Casings</td>
+</tr>
+<tr>
+<td></td>
+<td>Decoration and vanilla</td>
+<td>Large Metal Sheets, Chiseled Bookshelves</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Hermetic casings</td>
+<td>Hermetic Casings</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Bows, Lecterns</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Firebox casings</td>
+<td>Firebox Casings</td>
+</tr>
+<tr>
+<td></td>
+<td>Vanilla</td>
+<td>Crossbows</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Pipes</td>
+<td>Small Wooden Pipes</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Vanilla building</td>
+<td>Wooden Fences, Stone Walls</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Lamps only</td>
+<td>See below</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Vanilla</td>
+<td>Boats</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Vanilla</td>
+<td>Boats with Chest, Fishing Rods</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Vanilla</td>
+<td>Barrels</td>
+</tr>
+</tbody>
+</table>
+<p>Lamps use a different circuit for each lamp variant:</p>
+<ul>
+<li><strong>1 to 8:</strong> Lamps</li>
+<li><strong>9 to 16:</strong> Borderless Lamps</li>
+</ul>
+<p>Circuits 17 to 23 are not used.</p>
+<h2 id="distillery">Distillery<a class="headerlink" href="#distillery" title="Permanent link">¶</a></h2>
+<p>The circuit picks which output of a Distillation Tower recipe you get. Circuit 1 gives the first output, circuit 2 gives the second, and so on.</p>
+<p>These recipes are only in the Distillery:</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Toluene</td>
+<td>1</td>
+<td>Light Fuel</td>
+</tr>
+<tr>
+<td>Heavy Fuel</td>
+<td>1</td>
+<td>Toluene</td>
+</tr>
+<tr>
+<td>Heavy Fuel</td>
+<td>2</td>
+<td>Benzene</td>
+</tr>
+<tr>
+<td>Heavy Fuel</td>
+<td>3</td>
+<td>Phenol</td>
+</tr>
+<tr>
+<td>Water</td>
+<td>5</td>
+<td>Distilled Water</td>
+</tr>
+<tr>
+<td>Enriched Bacterial Sludge</td>
+<td>1</td>
+<td>Mutagen</td>
+</tr>
+</tbody>
+</table>
+<p>Water also has a circuit 1 recipe for Distilled Water, which comes from the Distillation Tower.</p>
+<details class="example">
+<summary>Oil and fuel processing</summary>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oil, Light Oil, Heavy Oil, Raw Oil</td>
+<td>Sulfuric Heavy Fuel</td>
+<td>Sulfuric Light Fuel</td>
+<td>Sulfuric Naphtha</td>
+<td>Sulfuric Gas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Refinery Gas</td>
+<td>Butane</td>
+<td>Propane</td>
+<td>Ethane</td>
+<td>Methane</td>
+<td>Helium</td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Heavy Fuel</td>
+<td>Light Fuel</td>
+<td>Naphtha</td>
+<td>Butane</td>
+<td>Propane</td>
+<td>Ethane</td>
+<td>Methane</td>
+</tr>
+<tr>
+<td>Hydro-Cracked Light Fuel</td>
+<td>Naphtha</td>
+<td>Octane</td>
+<td>Butane</td>
+<td>Propane</td>
+<td>Ethane</td>
+<td>Methane</td>
+</tr>
+<tr>
+<td>Hydro-Cracked Naphtha</td>
+<td>Butane</td>
+<td>Propane</td>
+<td>Ethane</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Gas</td>
+<td>Methane</td>
+<td>Hydrogen</td>
+<td>Helium</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Gas</td>
+<td>Propene</td>
+<td>Ethane</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td>Helium</td>
+<td></td>
+</tr>
+<tr>
+<td>Hydrofined Kerosene</td>
+<td>RP-1</td>
+<td>Light Fuel</td>
+<td>Refinery Gas</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Lightly and severely cracked versions use the same circuits.</p>
+</details>
+<details class="example">
+<summary>Steam-cracked fuels (circuits 1 to 11)</summary>
+<p>Lightly and severely cracked versions use the same circuits.</p>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Heavy Fuel</th>
+<th>Light Fuel</th>
+<th>Naphtha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Light Fuel</td>
+<td>Heavy Fuel</td>
+<td>Heavy Fuel</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Naphtha</td>
+<td>Naphtha</td>
+<td>Light Fuel</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Toluene</td>
+<td>Toluene</td>
+<td>Toluene</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Benzene</td>
+<td>Benzene</td>
+<td>Benzene</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Butene</td>
+<td>Butene</td>
+<td>Butene</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Butadiene</td>
+<td>Butadiene</td>
+<td>Butadiene</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Propane</td>
+<td>Propane</td>
+<td>Propane</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Propene</td>
+<td>Propene</td>
+<td>Propene</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Ethane</td>
+<td>Ethane</td>
+<td>Ethane</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Ethylene</td>
+<td>Ethylene</td>
+<td>Ethylene</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Methane</td>
+<td>Methane</td>
+<td>Methane</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="example">
+<summary>Cracked gases</summary>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydro-Cracked Ethane</td>
+<td>Methane</td>
+<td>Hydrogen</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Ethane</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Ethylene</td>
+<td>Ethane</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Propene</td>
+<td>Propane</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Propene</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Propane</td>
+<td>Ethane</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Propane</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Butane</td>
+<td>Propane</td>
+<td>Ethane</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Butane</td>
+<td>Propane</td>
+<td>Ethane</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Butene</td>
+<td>Butane</td>
+<td>Propene</td>
+<td>Ethane</td>
+<td>Ethylene</td>
+<td>Methane</td>
+</tr>
+<tr>
+<td>Steam-Cracked Butene</td>
+<td>Propene</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hydro-Cracked Butadiene</td>
+<td>Butene</td>
+<td>Ethylene</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Steam-Cracked Butadiene</td>
+<td>Propene</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="example">
+<summary>Wood, coal and biomass</summary>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Charcoal Byproducts</td>
+<td>Wood Tar</td>
+<td>Wood Vinegar</td>
+<td>Wood Gas</td>
+<td>Dimethylbenzene</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Wood Tar</td>
+<td>Creosote</td>
+<td>Phenol</td>
+<td>Benzene</td>
+<td>Toluene</td>
+<td>Dimethylbenzene</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Wood Vinegar</td>
+<td>Acetic Acid</td>
+<td>Water</td>
+<td>Ethanol</td>
+<td>Methanol</td>
+<td>Acetone</td>
+<td>Methyl Acetate</td>
+<td></td>
+</tr>
+<tr>
+<td>Wood Gas</td>
+<td>Carbon Dioxide</td>
+<td>Ethylene</td>
+<td>Methane</td>
+<td>Carbon Monoxide</td>
+<td>Hydrogen</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Coal Gas</td>
+<td>Coal Tar</td>
+<td>Ammonia</td>
+<td>Ethylbenzene</td>
+<td>Carbon Dioxide</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Coal Tar</td>
+<td>Naphthalene</td>
+<td>Creosote</td>
+<td>Kerosene</td>
+<td>Hydrogen Sulfide</td>
+<td>Phenol</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fermented Biomass</td>
+<td>Acetic Acid</td>
+<td>Water</td>
+<td>Ethanol</td>
+<td>Methanol</td>
+<td>Ammonia</td>
+<td>Carbon Dioxide</td>
+<td>Methane</td>
+</tr>
+<tr>
+<td>Biomass</td>
+<td>Ethanol</td>
+<td>Water</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="example">
+<summary>Everything else</summary>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Creosote, Seed Oil, Fish Oil</td>
+<td>Lubricant</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Raw Silkworm Oil</td>
+<td>Refined Silkworm Oil</td>
+<td>Lubricant</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Diluted Hydrochloric Acid</td>
+<td>Hydrochloric Acid</td>
+<td>Water</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Diluted Sulfuric Acid</td>
+<td>Sulfuric Acid</td>
+<td>Water</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fuming Nitric Acid</td>
+<td>White Fuming Nitric Acid</td>
+<td>Nitrogen Dioxide</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Acetone</td>
+<td>Ethenone</td>
+<td>Methane</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dissolved Calcium Acetate</td>
+<td>Acetone</td>
+<td>Carbon Dioxide</td>
+<td>Water</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Concentrated Bromine Solution</td>
+<td>Chlorine</td>
+<td>Bromine</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Acidic Osmium Solution</td>
+<td>Hydrochloric Acid</td>
+<td>Water</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Enriched Naquadah Waste</td>
+<td>Sulfuric Acid</td>
+<td>Enriched Naquadah Solution</td>
+<td>Naquadria Solution</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Naquadria Waste</td>
+<td>Sulfuric Acid</td>
+<td>Naquadria Solution</td>
+<td>Enriched Naquadah Solution</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Molten Ore Mixture</td>
+<td>Bauxite</td>
+<td>Pitchblende</td>
+<td>Molybdenite</td>
+<td>Ilmenite</td>
+<td>Bastnasite</td>
+<td>Tungstate</td>
+<td>Cooperite</td>
+</tr>
+<tr>
+<td>Light Tau Infusion Flux</td>
+<td>Superlight Tau Infusion Flux</td>
+<td>Heavy Tau Infusion Flux</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mono-Phase Electron Infusion Flux</td>
+<td>Lepton Coalescing Superalloy</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The Molten Ore Mixture outputs are all molten ores.</p>
+</details>
+<p>Liquid Air, Liquid Nether Air, Liquid Ender Air and Acidic Water cannot be processed this way. They need a Distillation Tower.</p>
+<h2 id="chemical-reactor">Chemical Reactor<a class="headerlink" href="#chemical-reactor" title="Permanent link">¶</a></h2>
+<p>The Large Chemical Reactor runs these recipes with the same circuits. It also has extra recipes of its own, which are not listed here.</p>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Ethylene Glycol, 12-Crown-4</td>
+</tr>
+<tr>
+<td>1</td>
+<td><strong>Polymers:</strong> Polyethylene, Polyvinyl Chloride, Polytetrafluoroethylene, Polyvinyl Acetate, Raw Rubber</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Acids:</strong> Nitric Acid (Nitrogen Dioxide + Water), Hypochlorous Acid</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Gases:</strong> Ammonia, Nitric Oxide, Nitrogen Dioxide, Carbon Monoxide, Carbon Dioxide (from Methane), Sulfur Dioxide (from Hydrogen Sulfide), Methane</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Organics:</strong> Methanol (from Carbon Monoxide), Chloromethane (from Methanol), Chloroform, Vinyl Chloride (Ethylene + Chlorine), Dichloroethane (from Ethane), Allyl Chloride, Chlorobenzene, Cumene, Bisphenol A, Biphenyl, Methyl Acetate, Dissolved Calcium Acetate, Methylamine, Diethylene Glycol, 15-Crown-5, Hexafluorobutadiene</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Other:</strong> Hydrogen Peroxide, Monochloramine, Iron III Chloride, Sodium Bisulfate, Phosphorus Pentoxide, Quicklime</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Sulfuric Acid (from Hydrogen Sulfide), Sulfur Dioxide (from Sulfur), Acetic Acid (from Ethylene or Carbon Monoxide), Methanol (from Carbon Dioxide), Carbon Dioxide (from Carbon, Coal or Charcoal), Dinitrogen Tetroxide (from Nitrogen Dioxide), Dimethylamine, Dichlorobenzene, Dichloroethane (from Ethylene), Vinyl Chloride (from Ethane), Polydimethylsiloxane, Sodium Diphenoxide, Triethylene Glycol, 18-Crown-6</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Nitric Acid (Nitrogen Dioxide + Water + Oxygen), Dinitrogen Tetroxide (from Ammonia), Methanol (from Carbon), Chloromethane (from Methane), Vinyl Chloride (from Hydrochloric Acid), Vinyl Acetate, Isoprene (from Propene), Styrene (from Benzene)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Nitrous Oxide, Acetic Acid (from Carbon, Hydrogen and Oxygen)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ethylene Oxide</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mixer">Mixer<a class="headerlink" href="#mixer" title="Permanent link">¶</a></h2>
+<p>All outputs are dusts unless noted.</p>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Alloys:</strong> Bronze, Brass, Bismuth Bronze, Black Bronze, Beryllium Bronze, Silicon Bronze, Cobalt Brass, Invar, Electrum, Sterling Silver, Cupronickel, Kanthal, Tin Alloy, Battery Alloy, Magnalium, Black Steel, Red Steel, Blue Steel, Stainless Steel (from Invar), Vanadium Steel, Tungstensteel, Ultimet, Osmiridium, Ruridit, Rhodium Plated Palladium, HSS-G, HSS-E, RTM Alloy, Vanadium Gallium, Niobium Titanium, Beryllium Aluminium Alloy</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Other:</strong> Gallium Arsenide, Indium Gallium Phosphide, Borosilicate Glass, Graphene, Electrotine, Energium, Ender Pearl, Gunpowder, Mud (block), Raw Growth Medium (fluid)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Red Alloy, Blue Alloy, Nichrome, Ferrite Mixture, Tungsten Carbide, HSS-S, Naquadah Alloy, Yttrium Barium Cuprate, Lapotron, Hydronalium, Polonium-Bismide, Neutronium-Silicon Carbide</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Soldering Alloy, Potin, Rose Gold, Stainless Steel (from Iron and Nickel), Titanium Carbide, Signalum, Osthendah, Birmabright, Kovar, Zamak</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Superconductors:</strong> Manganese Phosphide, Magnesium Diboride, Mercury Barium Calcium Cuprate, Uranium Triplatinum, Samarium Iron Arsenic Oxide, Indium Tin Barium Titanium Cuprate, Uranium Rhodium Dinaquadide, Enriched Naquadah Trinium Europium Duranide, Ruthenium Trinium Americium Neutronate</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Other:</strong> Duralumin, Tumbaga, Manganin, Galvanized Steel, Cerium Tritelluride, Thorium Plut-Duranide 241, Sky Stone Dust</td>
+</tr>
+</tbody>
+</table>
+<h2 id="bender">Bender<a class="headerlink" href="#bender" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Input</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ingot</td>
+<td>Plate</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Plate</td>
+<td>Foil</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Rod</td>
+<td>Small Spring</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Long Rod</td>
+<td>Spring</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2 Plates or 2 Ingots</td>
+<td>Double Plate</td>
+</tr>
+<tr>
+<td>4</td>
+<td>4 Steel Plates</td>
+<td>Empty Mold</td>
+</tr>
+<tr>
+<td>4</td>
+<td>16 Dense Zalloy Plates</td>
+<td>Zalloyic Empty Mold</td>
+</tr>
+<tr>
+<td>9</td>
+<td>9 Plates or 9 Ingots</td>
+<td>Dense Plate</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Ingot</td>
+<td>Foil</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Plates</td>
+<td>Buckets, Fluid Cells</td>
+</tr>
+</tbody>
+</table>
+<h2 id="packer">Packer<a class="headerlink" href="#packer" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4 Small Dusts or 9 Tiny Dusts into a Dust</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Dust into 9 Tiny Dusts</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Dust Block into 9 Dusts</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Splits larger wires into 1x Wires</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Combines 2 wires</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Dust into 4 Small Dusts</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Unpacks lapotronic batteries, the Ultimate Battery, AE2 storage cells and crafting storage</td>
+</tr>
+<tr>
+<td>3</td>
+<td>9 Dusts into a Dust Block</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Combines 4 wires, or 4 pipes into a Quadruple Pipe, Prismarine</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Combines 8 wires, Hay Bale</td>
+</tr>
+<tr>
+<td>9</td>
+<td>9 pipes into a Nonuple Pipe, Prismarine Bricks, Nether Wart Block, Melon, Hay Bale into Wheat</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Combines 16 wires</td>
+</tr>
+</tbody>
+</table>
+<h2 id="wiremill">Wiremill<a class="headerlink" href="#wiremill" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1x Wire</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2x Wire</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fine Wire</td>
+</tr>
+<tr>
+<td>4</td>
+<td>4x Wire</td>
+</tr>
+<tr>
+<td>8</td>
+<td>8x Wire</td>
+</tr>
+<tr>
+<td>16</td>
+<td>16x Wire</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ore-washer">Ore Washer<a class="headerlink" href="#ore-washer" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Full wash: 1,000 mB of Water per Crushed Ore, with byproducts</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Fast wash: 100 mB of Water per Crushed Ore, no byproducts</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Impure or Purified Dust into Dust</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pulverizer">Pulverizer<a class="headerlink" href="#pulverizer" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Raw Ore into Crushed Ore, and Crushed Ore into Dust for ore factory materials</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Raw Ore or Crushed Ore straight into the smelted result</td>
+</tr>
+</tbody>
+</table>
+<h2 id="fluid-heater">Fluid Heater<a class="headerlink" href="#fluid-heater" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Steam, Water (from Ice), Acetone, Ethenone, Sterile Growth Medium</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Sorbitan</td>
+</tr>
+</tbody>
+</table>
+<h2 id="gas-collector">Gas Collector<a class="headerlink" href="#gas-collector" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Air</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Nether Air</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Ender Air</td>
+</tr>
+</tbody>
+</table>
+<h2 id="air-scrubber">Air Scrubber<a class="headerlink" href="#air-scrubber" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Circuit</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Carbon Monoxide</td>
+</tr>
+</tbody>
+</table>
+<h2 id="machines-that-do-not-use-circuits">Machines that do not use circuits<a class="headerlink" href="#machines-that-do-not-use-circuits" title="Permanent link">¶</a></h2>
+<p>These machines have no circuit recipes:</p>
+<ul>
+<li><strong>Heating:</strong> Electric Furnace, Electric Blaster, Electric Smoker, Arc Furnace, Alloy Smelter</li>
+<li><strong>Shaping:</strong> Extruder, Fluid Solidifier, Forming Press, Lathe, Cutter, Compressor, Forge Hammer, Laser Engraver, Polarizer</li>
+<li><strong>Separating:</strong> Macerator, Centrifuge, Thermal Centrifuge, Electrolyzer, Electromagnetic Separator, Sifter, Extractor</li>
+<li><strong>Fluids and chemistry:</strong> Autoclave, Chemical Bath, Canner, Brewery, Fermenter</li>
+<li><strong>Other:</strong> Circuit Assembler, ME Assembler, Scanner, Rock Crusher</li>
+</ul>
+</article>
+</div>
+<script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button class="md-top md-icon" data-md-component="top" hidden="" type="button">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav aria-label="Footer" class="md-footer__inner md-grid">
+<a aria-label="Previous: Circuits" class="md-footer__link md-footer__link--prev" href="../Circuits/">
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+                Previous
+              </span>
+<div class="md-ellipsis">
+                Circuits
+              </div>
+</div>
+</a>
+<a aria-label="Next: Heating Coils" class="md-footer__link md-footer__link--next" href="../Heating-Coils/">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+                Next
+              </span>
+<div class="md-ellipsis">
+                Heating Coils
+              </div>
+</div>
+<div class="md-footer__button md-icon">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" rel="noopener" target="_blank">
+      Material for MkDocs
+    </a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.expand", "navigation.footer", "navigation.top", "navigation.indexes", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.tabs.link", "content.code.copy", "navigation.indexes", "navigation.instant", "navigation.instant.prefetch"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+<script src="../../../assets/javascripts/panzoom.min.js"></script>
+<script src="../../../assets/javascripts/zoompan.js"></script>
+</body>
+</html>
